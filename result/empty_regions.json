@@ -1,0 +1,122 @@
+[
+ {
+  "n_expected_indep": 5219.4,
+  "n_real": 0,
+  "marital-status": "Never-married",
+  "relationship": "Husband"
+ },
+ {
+  "n_expected_indep": 5214.6,
+  "n_real": 1,
+  "relationship": "Husband",
+  "sex": "Female"
+ },
+ {
+  "n_expected_indep": 2127.3,
+  "n_real": 0,
+  "marital-status": "Divorced",
+  "relationship": "Husband"
+ },
+ {
+  "n_expected_indep": 1878.7,
+  "n_real": 0,
+  "marital-status": "Married-civ-spouse",
+  "relationship": "Unmarried"
+ },
+ {
+  "n_expected_indep": 1568.1,
+  "n_real": 0,
+  "workclass": "Private",
+  "occupation": "?"
+ },
+ {
+  "n_expected_indep": 1242.5,
+  "n_real": 2,
+  "relationship": "Wife",
+  "sex": "Male"
+ },
+ {
+  "n_expected_indep": 614.1,
+  "n_real": 0,
+  "marital-status": "Never-married",
+  "relationship": "Wife"
+ },
+ {
+  "n_expected_indep": 501.8,
+  "n_real": 0,
+  "marital-status": "Separated",
+  "relationship": "Husband"
+ },
+ {
+  "n_expected_indep": 496.2,
+  "n_real": 0,
+  "marital-status": "Widowed",
+  "relationship": "Husband"
+ },
+ {
+  "n_expected_indep": 282.7,
+  "n_real": 0,
+  "workclass": "?",
+  "occupation": "Prof-specialty"
+ },
+ {
+  "n_expected_indep": 282.6,
+  "n_real": 0,
+  "workclass": "?",
+  "occupation": "Craft-repair"
+ },
+ {
+  "n_expected_indep": 281.1,
+  "n_real": 0,
+  "workclass": "?",
+  "occupation": "Exec-managerial"
+ },
+ {
+  "n_expected_indep": 256.4,
+  "n_real": 0,
+  "workclass": "?",
+  "occupation": "Adm-clerical"
+ },
+ {
+  "n_expected_indep": 251.6,
+  "n_real": 0,
+  "workclass": "?",
+  "occupation": "Sales"
+ },
+ {
+  "n_expected_indep": 250.3,
+  "n_real": 0,
+  "marital-status": "Divorced",
+  "relationship": "Wife"
+ },
+ {
+  "n_expected_indep": 227.2,
+  "n_real": 0,
+  "workclass": "?",
+  "occupation": "Other-service"
+ },
+ {
+  "n_expected_indep": 195.8,
+  "n_real": 0,
+  "marital-status": "Married-spouse-absent",
+  "relationship": "Husband"
+ },
+ {
+  "n_expected_indep": 179.7,
+  "n_real": 0,
+  "workclass": "Self-emp-not-inc",
+  "occupation": "?"
+ },
+ {
+  "n_expected_indep": 143.9,
+  "n_real": 0,
+  "workclass": "Local-gov",
+  "occupation": "?"
+ },
+ {
+  "n_expected_indep": 139.4,
+  "n_real": 0,
+  "workclass": "?",
+  "occupation": "Machine-op-inspct"
+ }
+]

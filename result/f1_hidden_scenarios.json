@@ -1,0 +1,204 @@
+[
+ {
+  "id": "hide_0",
+  "role": "tune",
+  "share": 0.0153,
+  "n_rows": 599,
+  "conditions": {
+   "relationship": [
+    "Husband"
+   ],
+   "capital-gain": [
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "hours-per-week": [
+    "b4",
+    "b5"
+   ]
+  }
+ },
+ {
+  "id": "hide_1",
+  "role": "eval",
+  "share": 0.0201,
+  "n_rows": 786,
+  "conditions": {
+   "age": [
+    "b0",
+    "b1",
+    "b2"
+   ],
+   "relationship": [
+    "Husband"
+   ],
+   "hours-per-week": [
+    "b3",
+    "b4",
+    "b5"
+   ]
+  }
+ },
+ {
+  "id": "hide_2",
+  "role": "eval",
+  "share": 0.0245,
+  "n_rows": 956,
+  "conditions": {
+   "relationship": [
+    "Husband"
+   ],
+   "capital-gain": [
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "hours-per-week": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+   ]
+  }
+ },
+ {
+  "id": "hide_3",
+  "role": "eval",
+  "share": 0.028,
+  "n_rows": 1093,
+  "conditions": {
+   "age": [
+    "b0",
+    "b1",
+    "b2"
+   ],
+   "relationship": [
+    "Not-in-family",
+    "Other-relative",
+    "Own-child",
+    "Unmarried",
+    "Wife"
+   ],
+   "hours-per-week": [
+    "b4",
+    "b5"
+   ]
+  }
+ },
+ {
+  "id": "hide_4",
+  "role": "tune",
+  "share": 0.032,
+  "n_rows": 1249,
+  "conditions": {
+   "age": [
+    "b0",
+    "b1",
+    "b2"
+   ],
+   "relationship": [
+    "Husband"
+   ],
+   "hours-per-week": [
+    "b0",
+    "b1",
+    "b2"
+   ]
+  }
+ },
+ {
+  "id": "hide_5",
+  "role": "eval",
+  "share": 0.0323,
+  "n_rows": 1264,
+  "conditions": {
+   "age": [
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9"
+   ],
+   "relationship": [
+    "Wife"
+   ]
+  }
+ },
+ {
+  "id": "hide_6",
+  "role": "eval",
+  "share": 0.0341,
+  "n_rows": 1332,
+  "conditions": {
+   "age": [
+    "b3"
+   ],
+   "relationship": [
+    "Husband"
+   ]
+  }
+ },
+ {
+  "id": "hide_7",
+  "role": "eval",
+  "share": 0.0342,
+  "n_rows": 1336,
+  "conditions": {
+   "age": [
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9"
+   ],
+   "relationship": [
+    "Not-in-family",
+    "Other-relative",
+    "Own-child",
+    "Unmarried",
+    "Wife"
+   ],
+   "hours-per-week": [
+    "b4",
+    "b5"
+   ]
+  }
+ },
+ {
+  "id": "hide_8",
+  "role": "tune",
+  "share": 0.0476,
+  "n_rows": 1859,
+  "conditions": {
+   "age": [
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "relationship": [
+    "Husband"
+   ],
+   "income": [
+    ">50K"
+   ]
+  }
+ },
+ {
+  "id": "hide_9",
+  "role": "eval",
+  "share": 0.0482,
+  "n_rows": 1882,
+  "conditions": {
+   "age": [
+    "b6"
+   ],
+   "relationship": [
+    "Husband"
+   ]
+  }
+ }
+]

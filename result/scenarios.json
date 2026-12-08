@@ -1,0 +1,689 @@
+[
+ {
+  "id": "obs_0",
+  "share": 0.2329,
+  "n": 9100,
+  "conditions": {
+   "age": [
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "relationship": [
+    "Not-in-family",
+    "Other-relative",
+    "Unmarried",
+    "Wife"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b2": 0.23,
+    "b1": 0.23,
+    "b4": 0.21
+   },
+   "workclass": {
+    "Private": 0.78,
+    "?": 0.06,
+    "Local-gov": 0.05
+   },
+   "education": {
+    "HS-grad": 0.32,
+    "Some-college": 0.23,
+    "Bachelors": 0.19
+   },
+   "marital-status": {
+    "Never-married": 0.65,
+    "Divorced": 0.17,
+    "Married-civ-spouse": 0.1
+   },
+   "occupation": {
+    "Adm-clerical": 0.15,
+    "Other-service": 0.14,
+    "Prof-specialty": 0.12
+   },
+   "relationship": {
+    "Not-in-family": 0.61,
+    "Unmarried": 0.2,
+    "Other-relative": 0.09
+   },
+   "race": {
+    "White": 0.81,
+    "Black": 0.13,
+    "Asian-Pac-Islander": 0.04
+   },
+   "sex": {
+    "Female": 0.53,
+    "Male": 0.47
+   },
+   "capital-gain": {
+    "b0": 0.95,
+    "b1": 0.02,
+    "b2": 0.02
+   },
+   "capital-loss": {
+    "b0": 0.97,
+    "b1": 0.01,
+    "b2": 0.01
+   },
+   "hours-per-week": {
+    "b2": 0.52,
+    "b1": 0.15,
+    "b4": 0.1
+   },
+   "native-country": {
+    "United-States": 0.87,
+    "Mexico": 0.03,
+    "?": 0.02
+   },
+   "income": {
+    "<=50K": 0.92,
+    ">50K": 0.08
+   }
+  }
+ },
+ {
+  "id": "obs_1",
+  "share": 0.1413,
+  "n": 5522,
+  "conditions": {
+   "age": [
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "relationship": [
+    "Own-child"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b0": 0.57,
+    "b1": 0.22,
+    "b2": 0.11
+   },
+   "workclass": {
+    "Private": 0.76,
+    "?": 0.12,
+    "Local-gov": 0.04
+   },
+   "education": {
+    "Some-college": 0.35,
+    "HS-grad": 0.29,
+    "Bachelors": 0.1
+   },
+   "marital-status": {
+    "Never-married": 0.92,
+    "Divorced": 0.03,
+    "Married-civ-spouse": 0.02
+   },
+   "occupation": {
+    "Other-service": 0.18,
+    "Adm-clerical": 0.15,
+    "Sales": 0.14
+   },
+   "relationship": {
+    "Own-child": 1.0,
+    "Husband": 0.0,
+    "Not-in-family": 0.0
+   },
+   "race": {
+    "White": 0.84,
+    "Black": 0.11,
+    "Asian-Pac-Islander": 0.03
+   },
+   "sex": {
+    "Male": 0.56,
+    "Female": 0.44
+   },
+   "capital-gain": {
+    "b0": 0.97,
+    "b1": 0.02,
+    "b2": 0.0
+   },
+   "capital-loss": {
+    "b0": 0.98,
+    "b1": 0.01,
+    "b2": 0.01
+   },
+   "hours-per-week": {
+    "b2": 0.42,
+    "b0": 0.28,
+    "b1": 0.2
+   },
+   "native-country": {
+    "United-States": 0.93,
+    "?": 0.01,
+    "Mexico": 0.01
+   },
+   "income": {
+    "<=50K": 0.99,
+    ">50K": 0.01
+   }
+  }
+ },
+ {
+  "id": "obs_2",
+  "share": 0.1879,
+  "n": 7340,
+  "conditions": {
+   "age": [
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9"
+   ],
+   "relationship": [
+    "Not-in-family",
+    "Other-relative",
+    "Own-child",
+    "Unmarried",
+    "Wife"
+   ],
+   "hours-per-week": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b7": 0.22,
+    "b5": 0.22,
+    "b9": 0.2
+   },
+   "workclass": {
+    "Private": 0.66,
+    "Local-gov": 0.09,
+    "Self-emp-not-inc": 0.07
+   },
+   "education": {
+    "HS-grad": 0.36,
+    "Some-college": 0.21,
+    "Bachelors": 0.13
+   },
+   "marital-status": {
+    "Divorced": 0.4,
+    "Never-married": 0.22,
+    "Widowed": 0.14
+   },
+   "occupation": {
+    "Adm-clerical": 0.19,
+    "Other-service": 0.14,
+    "Prof-specialty": 0.14
+   },
+   "relationship": {
+    "Not-in-family": 0.5,
+    "Unmarried": 0.27,
+    "Wife": 0.12
+   },
+   "race": {
+    "White": 0.81,
+    "Black": 0.15,
+    "Asian-Pac-Islander": 0.03
+   },
+   "sex": {
+    "Female": 0.68,
+    "Male": 0.32
+   },
+   "capital-gain": {
+    "b0": 0.93,
+    "b1": 0.03,
+    "b2": 0.02
+   },
+   "capital-loss": {
+    "b0": 0.96,
+    "b1": 0.02,
+    "b4": 0.01
+   },
+   "hours-per-week": {
+    "b2": 0.61,
+    "b1": 0.15,
+    "b0": 0.13
+   },
+   "native-country": {
+    "United-States": 0.9,
+    "?": 0.02,
+    "Mexico": 0.01
+   },
+   "income": {
+    "<=50K": 0.86,
+    ">50K": 0.14
+   }
+  }
+ },
+ {
+  "id": "obs_3",
+  "share": 0.0342,
+  "n": 1336,
+  "conditions": {
+   "age": [
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9"
+   ],
+   "relationship": [
+    "Not-in-family",
+    "Other-relative",
+    "Own-child",
+    "Unmarried",
+    "Wife"
+   ],
+   "hours-per-week": [
+    "b4",
+    "b5"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b7": 0.26,
+    "b5": 0.26,
+    "b6": 0.21
+   },
+   "workclass": {
+    "Private": 0.6,
+    "Self-emp-not-inc": 0.15,
+    "Local-gov": 0.09
+   },
+   "education": {
+    "HS-grad": 0.24,
+    "Bachelors": 0.21,
+    "Some-college": 0.2
+   },
+   "marital-status": {
+    "Divorced": 0.46,
+    "Never-married": 0.26,
+    "Married-civ-spouse": 0.11
+   },
+   "occupation": {
+    "Exec-managerial": 0.24,
+    "Prof-specialty": 0.23,
+    "Sales": 0.14
+   },
+   "relationship": {
+    "Not-in-family": 0.62,
+    "Unmarried": 0.22,
+    "Wife": 0.1
+   },
+   "race": {
+    "White": 0.88,
+    "Black": 0.08,
+    "Asian-Pac-Islander": 0.02
+   },
+   "sex": {
+    "Male": 0.51,
+    "Female": 0.49
+   },
+   "capital-gain": {
+    "b0": 0.87,
+    "b4": 0.05,
+    "b3": 0.03
+   },
+   "capital-loss": {
+    "b0": 0.94,
+    "b4": 0.03,
+    "b1": 0.02
+   },
+   "hours-per-week": {
+    "b4": 0.58,
+    "b5": 0.42,
+    "b0": 0.0
+   },
+   "native-country": {
+    "United-States": 0.91,
+    "?": 0.02,
+    "Canada": 0.01
+   },
+   "income": {
+    "<=50K": 0.68,
+    ">50K": 0.32
+   }
+  }
+ },
+ {
+  "id": "obs_4",
+  "share": 0.2602,
+  "n": 10168,
+  "conditions": {
+   "relationship": [
+    "Husband"
+   ],
+   "capital-gain": [
+    "b0",
+    "b1"
+   ],
+   "hours-per-week": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b9": 0.15,
+    "b7": 0.15,
+    "b8": 0.13
+   },
+   "workclass": {
+    "Private": 0.67,
+    "Self-emp-not-inc": 0.09,
+    "Local-gov": 0.07
+   },
+   "education": {
+    "HS-grad": 0.35,
+    "Some-college": 0.18,
+    "Bachelors": 0.16
+   },
+   "marital-status": {
+    "Married-civ-spouse": 1.0,
+    "Married-AF-spouse": 0.0,
+    "Divorced": 0.0
+   },
+   "occupation": {
+    "Craft-repair": 0.22,
+    "Exec-managerial": 0.13,
+    "Prof-specialty": 0.12
+   },
+   "relationship": {
+    "Husband": 1.0,
+    "Not-in-family": 0.0,
+    "Other-relative": 0.0
+   },
+   "race": {
+    "White": 0.89,
+    "Black": 0.06,
+    "Asian-Pac-Islander": 0.03
+   },
+   "sex": {
+    "Male": 1.0,
+    "Female": 0.0
+   },
+   "capital-gain": {
+    "b0": 0.97,
+    "b1": 0.03,
+    "b2": 0.0
+   },
+   "capital-loss": {
+    "b0": 0.94,
+    "b3": 0.02,
+    "b2": 0.02
+   },
+   "hours-per-week": {
+    "b2": 0.69,
+    "b3": 0.17,
+    "b1": 0.08
+   },
+   "native-country": {
+    "United-States": 0.89,
+    "Mexico": 0.02,
+    "?": 0.02
+   },
+   "income": {
+    "<=50K": 0.64,
+    ">50K": 0.36
+   }
+  }
+ },
+ {
+  "id": "obs_5",
+  "share": 0.0245,
+  "n": 956,
+  "conditions": {
+   "relationship": [
+    "Husband"
+   ],
+   "capital-gain": [
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "hours-per-week": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b9": 0.2,
+    "b7": 0.19,
+    "b8": 0.14
+   },
+   "workclass": {
+    "Private": 0.63,
+    "Self-emp-inc": 0.08,
+    "Self-emp-not-inc": 0.08
+   },
+   "education": {
+    "HS-grad": 0.26,
+    "Bachelors": 0.26,
+    "Some-college": 0.18
+   },
+   "marital-status": {
+    "Married-civ-spouse": 1.0,
+    "Divorced": 0.0,
+    "Married-AF-spouse": 0.0
+   },
+   "occupation": {
+    "Prof-specialty": 0.2,
+    "Exec-managerial": 0.19,
+    "Craft-repair": 0.15
+   },
+   "relationship": {
+    "Husband": 1.0,
+    "Not-in-family": 0.0,
+    "Other-relative": 0.0
+   },
+   "race": {
+    "White": 0.91,
+    "Black": 0.05,
+    "Asian-Pac-Islander": 0.03
+   },
+   "sex": {
+    "Male": 1.0,
+    "Female": 0.0
+   },
+   "capital-gain": {
+    "b2": 0.52,
+    "b4": 0.26,
+    "b3": 0.22
+   },
+   "capital-loss": {
+    "b0": 1.0,
+    "b1": 0.0,
+    "b2": 0.0
+   },
+   "hours-per-week": {
+    "b2": 0.68,
+    "b3": 0.21,
+    "b1": 0.06
+   },
+   "native-country": {
+    "United-States": 0.91,
+    "?": 0.02,
+    "Mexico": 0.01
+   },
+   "income": {
+    ">50K": 0.79,
+    "<=50K": 0.21
+   }
+  }
+ },
+ {
+  "id": "obs_6",
+  "share": 0.1037,
+  "n": 4052,
+  "conditions": {
+   "relationship": [
+    "Husband"
+   ],
+   "capital-gain": [
+    "b0",
+    "b1"
+   ],
+   "hours-per-week": [
+    "b4",
+    "b5"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b7": 0.17,
+    "b4": 0.15,
+    "b5": 0.14
+   },
+   "workclass": {
+    "Private": 0.6,
+    "Self-emp-not-inc": 0.19,
+    "Self-emp-inc": 0.11
+   },
+   "education": {
+    "HS-grad": 0.3,
+    "Bachelors": 0.22,
+    "Some-college": 0.19
+   },
+   "marital-status": {
+    "Married-civ-spouse": 1.0,
+    "Married-AF-spouse": 0.0,
+    "Divorced": 0.0
+   },
+   "occupation": {
+    "Exec-managerial": 0.23,
+    "Sales": 0.17,
+    "Prof-specialty": 0.16
+   },
+   "relationship": {
+    "Husband": 1.0,
+    "Not-in-family": 0.0,
+    "Other-relative": 0.0
+   },
+   "race": {
+    "White": 0.93,
+    "Black": 0.03,
+    "Asian-Pac-Islander": 0.03
+   },
+   "sex": {
+    "Male": 1.0,
+    "Female": 0.0
+   },
+   "capital-gain": {
+    "b0": 0.98,
+    "b1": 0.02,
+    "b2": 0.0
+   },
+   "capital-loss": {
+    "b0": 0.91,
+    "b3": 0.04,
+    "b2": 0.02
+   },
+   "hours-per-week": {
+    "b4": 0.57,
+    "b5": 0.43,
+    "b0": 0.0
+   },
+   "native-country": {
+    "United-States": 0.92,
+    "?": 0.02,
+    "Mexico": 0.01
+   },
+   "income": {
+    ">50K": 0.52,
+    "<=50K": 0.48
+   }
+  }
+ },
+ {
+  "id": "obs_7",
+  "share": 0.0153,
+  "n": 599,
+  "conditions": {
+   "relationship": [
+    "Husband"
+   ],
+   "capital-gain": [
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "hours-per-week": [
+    "b4",
+    "b5"
+   ]
+  },
+  "profile": {
+   "age": {
+    "b7": 0.21,
+    "b5": 0.16,
+    "b6": 0.15
+   },
+   "workclass": {
+    "Private": 0.58,
+    "Self-emp-inc": 0.17,
+    "Self-emp-not-inc": 0.14
+   },
+   "education": {
+    "Bachelors": 0.29,
+    "HS-grad": 0.16,
+    "Masters": 0.15
+   },
+   "marital-status": {
+    "Married-civ-spouse": 1.0,
+    "Married-AF-spouse": 0.0,
+    "Divorced": 0.0
+   },
+   "occupation": {
+    "Exec-managerial": 0.33,
+    "Prof-specialty": 0.26,
+    "Sales": 0.14
+   },
+   "relationship": {
+    "Husband": 1.0,
+    "Not-in-family": 0.0,
+    "Other-relative": 0.0
+   },
+   "race": {
+    "White": 0.94,
+    "Black": 0.03,
+    "Asian-Pac-Islander": 0.02
+   },
+   "sex": {
+    "Male": 1.0,
+    "Female": 0.0
+   },
+   "capital-gain": {
+    "b4": 0.48,
+    "b2": 0.32,
+    "b3": 0.2
+   },
+   "capital-loss": {
+    "b0": 1.0,
+    "b1": 0.0,
+    "b2": 0.0
+   },
+   "hours-per-week": {
+    "b4": 0.59,
+    "b5": 0.41,
+    "b0": 0.0
+   },
+   "native-country": {
+    "United-States": 0.91,
+    "?": 0.02,
+    "Mexico": 0.01
+   },
+   "income": {
+    ">50K": 0.91,
+    "<=50K": 0.09
+   }
+  }
+ }
+]
