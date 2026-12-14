@@ -1,6 +1,6 @@
-# SJDE 연구 설계와 전체 파이프라인
+# SJDS 연구 설계와 전체 파이프라인
 
-**Scenario-Guided Joint Distribution Extrapolation** · 가칭 SJDE
+**Scenario-Guided Joint Distribution Synthesis (SJDS)** · 시나리오 기반 결합분포 합성
 
 2026년 12월 14일 | 연구 설계 기준 문서
 

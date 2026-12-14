@@ -1,16 +1,18 @@
-# Scenario-Guided Joint Distribution Extrapolation (SJDE)
+# Scenario-Guided Joint Distribution Synthesis (SJDS)
+
+**시나리오 기반 결합분포 합성**
 
 > 새로운 시나리오가 등장하면 기존 데이터에서 어떤 변수 관계를 유지하고, 어떤 관계를 얼마나 바꿔야 할까요?
 
 관측하지 못한 집단과 기존 집단이 함께 포함된 **전체 합성 테이블**을 만드는 연구입니다. 새 집단이 차지할 비중과 그 안의 변수 관계를 따로 추정하거나 가정한 뒤, 두 요소가 전체 결합분포와 예측 성능에 미치는 영향을 평가합니다.
 
-[연구 설계 전문과 11단계 흐름도](docs/SJDE_Research_Pipeline.md) · [Adult 탐색 실험](result/1214/Report_1214.md) · [관련 PoC A~D](result/1214/poc.md) · [저장한 합성 표](#생성한-테이블)
+[연구 설계 전문과 11단계 흐름도](docs/SJDS_Research_Pipeline.md) · [Adult 탐색 실험](result/1214/Report_1214.md) · [관련 PoC A~D](result/1214/poc.md) · [저장한 합성 표](#생성한-테이블)
 
 **12월 14일 기준**으로 시나리오 탐색, 참조 집단 활용, 비중별 샘플링을 실험했습니다. 관계 변화 가설을 통계량으로 표현하고 변화 강도를 보정하는 단계가 다음 검증 대상입니다. 아래 CSV는 설계의 출발점이 된 탐색 결과입니다.
 
 ## 연구 목적
 
-예를 들어 60세까지만 관측한 자료에 61~75세가 포함된 표를 만든다고 가정합니다. 새 연령대의 행 수를 정해도 65세와 75세의 근로시간이 어떻게 달라지는지는 알 수 없습니다. SJDE는 연령 분포와 연령에 따른 근로시간·직업·소득의 관계를 각각 모델링하고 검증합니다.
+예를 들어 60세까지만 관측한 자료에 61~75세가 포함된 표를 만든다고 가정합니다. 새 연령대의 행 수를 정해도 65세와 75세의 근로시간이 어떻게 달라지는지는 알 수 없습니다. SJDS는 연령 분포와 연령에 따른 근로시간·직업·소득의 관계를 각각 모델링하고 검증합니다.
 
 | 유형 | 관측 데이터에서 빠진 부분 | Adult 예시 |
 |---|---|---|
@@ -31,7 +33,7 @@
 
 | 경로 | 내용 |
 |---|---|
-| [docs/SJDE_Research_Pipeline.md](docs/SJDE_Research_Pipeline.md) | 설계 기준 문서, 수식, 시나리오 명세, 평가 계획 |
+| [docs/SJDS_Research_Pipeline.md](docs/SJDS_Research_Pipeline.md) | 설계 기준 문서, 수식, 시나리오 명세, 평가 계획 |
 | [data/adult/](data/adult/) | Adult 48,842행과 탐색 실험의 Sonnet 후보 조건 210개 |
 | [code/evaluate.py](code/evaluate.py) | 저장된 표 6개 검사 및 연령별 추세 오차 계산 |
 | [code/baselines/tablelab.py](code/baselines/tablelab.py) | 독립적인 8열 Type 1 비교 실험 |

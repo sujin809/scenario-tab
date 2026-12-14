@@ -1,4 +1,4 @@
-"""Audit the published Adult samples and calculate SJDE Step 11 trend errors."""
+"""Audit the published Adult samples and calculate SJDS Step 11 trend errors."""
 import csv
 from math import isclose, isfinite
 from pathlib import Path
