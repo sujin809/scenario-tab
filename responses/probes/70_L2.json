@@ -1,0 +1,29 @@
+{
+  "prompt": "Forecast shifts in the cross-sectional US Adult dataset. Observed ages through 60. Compare age 66-70 to reference 56-60. Do not use memorized Adult statistics. Variables: age, weekly work hours H, income above $50K I, professional/managerial occupation P vs rest. Predict each SIGNED target-minus-reference change, in order:\n1 mean H; 2 SD H; 3 share H<35; 4 share H>40; 5 share I; 6 gap in I rates (H>40 minus H<=40); 7 mean H gap (P minus rest); 8 excess short-share change beyond linear projection from reference and the immediately preceding 5-year band (a bend).\nMinimum meaningful absolute changes respectively: 1 hour, 1 hour, .04, .04, .04, .06, 2 hours, .04. Use + for meaningful increase, - decrease, 0 for preserve/insufficient evidence. Avoid speculative changes. For H by age choose linear, bend or flat and give approximate age of onset of bend or null. Output ONLY a JSON object with keys signs (array of eight strings, each one of \"+\",\"-\",\"0\"), shape (string), onset (integer or null), reason (20 words max).\nObserved pooled statistics 1-5: 41.003, 11.881, 0.153, 0.304, 0.239. Share P 0.252.\nPooled gaps 6-7: 0.227, 4.067. Pearson correlations age with H, I, P: 0.237, 0.307, 0.158",
+  "answer": "{\n  \"signs\": [\"-\", \"-\", \"0\", \"0\", \"+\", \"+\", \"0\", \"0\"],\n  \"shape\": \"linear\",\n  \"onset\": null,\n  \"reason\": \"Age positively correlates with income and occupation; work hours decline linearly after 60; no strong bend or gap changes.\"\n}",
+  "usage": {
+    "prompt_tokens": 355,
+    "completion_tokens": 71,
+    "total_tokens": 426,
+    "cost": 0.0002556,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0002556,
+      "upstream_inference_prompt_cost": 0.000142,
+      "upstream_inference_completions_cost": 0.0001136
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "model": "openai/gpt-4.1-mini",
+  "provider": "OpenAI"
+}

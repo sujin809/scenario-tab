@@ -1,7 +1,0 @@
-table,n,target_n,high_income_target,rule_errors,duplicate_rows,exact_match_visible
-Age_61_75.csv,10000,666,0.3228228228228228,0,249,1069
-Reference_1000.csv,10000,1000,0.496,0,296,975
-Reference_482.csv,10000,482,0.516597510373444,0,248,1030
-Scenario_10pct.csv,10000,1000,0.447,0,281,952
-Sonnet_hide_5.csv,10000,323,0.33746130030959753,0,260,1133
-Sonnet_hide_9.csv,10000,482,0.36721991701244816,0,239,1019

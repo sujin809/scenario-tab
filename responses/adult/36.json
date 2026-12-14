@@ -1,0 +1,29 @@
+{
+  "prompt": "US Adult cross-sectional table. Forecast ages 37 through 41 using observed ages through 36 only. No memorized target statistics. Variables include age, weekly hours H, sex, income above 50K (high), occupation (pro=professional or managerial, other=rest), education. Short means H<35, middle 35-40, long H>40.\nObserved age bands. Entries: mean H, short, middle, long, exactly 40, below 20, at least 50, high, pro, high AND long, pro AND short. Shares use all rows as denominator.\n27-31 n=5038: 42.139,0.099,0.585,0.316,0.519,0.021,0.207,0.160,0.234,0.080,0.015\n32-36 n=5294: 43.173,0.080,0.561,0.359,0.497,0.019,0.246,0.251,0.269,0.139,0.015\nB2 already extrapolates short and long log odds versus middle, preserving within-band joint profiles from the final 5 observed ages. Forecast short,middle,long:\n37-41: 0.069,0.541,0.390\nPropose up to TWO distinct, ranked, testable additional shifts relative to B2. Choose the variable relationship and statistic yourself. Avoid restating a trend B2 already incorporates. Prefer evidence from the observed bands. Abstain if unsupported. Keep the age counts fixed. We fit coefficients separately. Each term is distance beyond 36 times a standardized statistic. Statistic = measure multiplied by group indicator (joint share or hours contribution over ALL rows). Direction is for the statistic relative to B2, not a coefficient. Allowed measure values: hours,short,middle,long,forty,veryshort (H<20),overtime (H>=50). Allowed group: all,pro,other,high,low,male,female. Use group all for marginal effects. No thresholds on age in this round.\nRespond in English as JSON object with key terms (array of objects with measure, group, direction 'up' or 'down', rationale and uncertainty) and preserve (list of relationships to retain). Empty terms allowed. Keep under 350 tokens.",
+  "answer": "{\n  \"key_terms\": [\n    {\n      \"measure\": \"forty\",\n      \"group\": \"high\",\n      \"direction\": \"down\",\n      \"rationale\": \"Observed share exactly 40 hours declines from 0.519 (27-31) to 0.497 (32-36), while high income share rises sharply from 0.160 to 0.251. This suggests a relative reduction in exactly 40 hours among high earners beyond 36, not captured by B2 which focuses on short/long hours.\",\n      \"uncertainty\": \"Moderate, as the decline is small but consistent and relates to a subgroup with rising income share.\"\n    },\n    {\n      \"measure\": \"high\",\n      \"group\": \"pro\",\n      \"direction\": \"up\",\n      \"rationale\": \"The joint share of high income AND professional rises from 0.080 to 0.139 between bands, indicating increasing concentration of high earners in professional roles beyond 36. B2 does not explicitly model this joint increase, so adding a positive shift here may improve forecast accuracy.\",\n      \"uncertainty\": \"Moderate, given the clear increase but potential collinearity with occupation and income marginal trends.\"\n    }\n  ],\n  \"preserve\": [\n    \"short, middle, long hours log odds shifts from B2\",\n    \"within-band joint profiles for occupation, sex, education, and income\"\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 497,
+    "completion_tokens": 298,
+    "total_tokens": 795,
+    "cost": 0.0006756,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0006756,
+      "upstream_inference_prompt_cost": 0.0001988,
+      "upstream_inference_completions_cost": 0.0004768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "model": "openai/gpt-4.1-mini",
+  "provider": "OpenAI"
+}

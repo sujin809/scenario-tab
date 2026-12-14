@@ -1,0 +1,29 @@
+{
+  "prompt": "US Adult cross-sectional table. Forecast ages 61 through 75 using observed ages through 60 only. No memorized target statistics. Variables include age, weekly hours H, sex, income above 50K (high), occupation (pro=professional or managerial, other=rest), education. Short means H<35, middle 35-40, long H>40.\nObserved age bands. Entries: mean H, short, middle, long, exactly 40, below 20, at least 50, high, pro, high AND long, pro AND short. Shares use all rows as denominator.\n51-55 n=2818: 42.762,0.092,0.574,0.334,0.505,0.023,0.230,0.382,0.303,0.175,0.015\n56-60 n=2114: 41.730,0.121,0.573,0.306,0.509,0.037,0.211,0.345,0.272,0.145,0.025\nB2 already extrapolates short and long log odds versus middle, preserving within-band joint profiles from the final 5 observed ages. Forecast short,middle,long:\n61-65: 0.165,0.558,0.277\n66-70: 0.217,0.537,0.247\n71-75: 0.279,0.506,0.215\nPropose up to TWO distinct, ranked, testable additional shifts relative to B2. Choose the variable relationship and statistic yourself. Avoid restating a trend B2 already incorporates. Prefer evidence from the observed bands. Abstain if unsupported. Keep the age counts fixed. We fit coefficients separately. Each term is distance beyond 60 times a standardized statistic. Statistic = measure multiplied by group indicator (joint share or hours contribution over ALL rows). Direction is for the statistic relative to B2, not a coefficient. Allowed measure values: hours,short,middle,long,forty,veryshort (H<20),overtime (H>=50). Allowed group: all,pro,other,high,low,male,female. Use group all for marginal effects. No thresholds on age in this round.\nRespond in English as JSON object with key terms (array of objects with measure, group, direction 'up' or 'down', rationale and uncertainty) and preserve (list of relationships to retain). Empty terms allowed. Keep under 350 tokens.",
+  "answer": "{\n  \"key terms\": [\n    {\n      \"measure\": \"overtime\",\n      \"group\": \"high\",\n      \"direction\": \"down\",\n      \"rationale\": \"Observed decline in high earners working \u226550 hours from 0.230 (51-55) to 0.211 (56-60) suggests further reduction beyond 60, reflecting possible retirement or reduced overtime among high earners.\",\n      \"uncertainty\": \"Moderate; sample sizes for overtime high earners are smaller and changes could be cohort-specific.\"\n    },\n    {\n      \"measure\": \"veryshort\",\n      \"group\": \"low\",\n      \"direction\": \"up\",\n      \"rationale\": \"Increase in very short hours (<20) from 0.023 (51-55) to 0.037 (56-60) indicates a trend toward more low-hour work among lower income adults, likely continuing with age due to partial retirement or health constraints.\",\n      \"uncertainty\": \"Moderate; low income group heterogeneity and potential reporting bias in very short hours.\"\n    }\n  ],\n  \"preserve\": [\n    \"short, middle, long hours log odds shifts from B2\",\n    \"within-band joint profiles for occupation, sex, income, education\"\n  ]\n}",
+  "usage": {
+    "prompt_tokens": 531,
+    "completion_tokens": 264,
+    "total_tokens": 795,
+    "cost": 0.0006348,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0006348,
+      "upstream_inference_prompt_cost": 0.0002124,
+      "upstream_inference_completions_cost": 0.0004224
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "model": "openai/gpt-4.1-mini",
+  "provider": "OpenAI"
+}

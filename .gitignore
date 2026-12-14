@@ -1,9 +1,12 @@
-.DS_Store
 .env
+.env.*
 .venv/
+data/
+outputs/
 __pycache__/
 *.py[cod]
 *.egg-info/
-build/
-dist/
-work/
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+*.zip

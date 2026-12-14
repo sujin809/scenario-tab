@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 328" role="img" aria-labelledby="title">
+<title id="title">SJDS. 시나리오 검증, 기본 분포 추정, 관계 보정, 전체 표 합성과 평가</title>
+<defs><marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#486379"/></marker></defs>
+<rect width="1120" height="328" rx="14" fill="#f6f9fc"/>
+<g font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#17344c">
+<g transform="translate(21,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
+<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">01　/　① – ③</text>
+<text x="18" y="68" font-size="21" font-weight="700">시나리오 발견</text>
+<path d="M18 83H230" stroke="#dfe8ee"/>
+<text x="18" y="112" font-size="17">관측 자료 프로파일링</text>
+<text x="18" y="142" font-size="17">LLM 후보 제안</text>
+<text x="18" y="172" font-size="17">Gate 1 · 조건 검증</text></g>
+<path d="M271 120h22" stroke="#486379" stroke-width="2" marker-end="url(#end)"/>
+<g transform="translate(297,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
+<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">02　/　④ – ⑤</text>
+<text x="18" y="68" font-size="21" font-weight="700">기본 분포 구성</text>
+<path d="M18 83H230" stroke="#dfe8ee"/>
+<text x="18" y="112" font-size="17">참조 집단 선정</text>
+<text x="18" y="142" font-size="17">조건부 분포 추정</text>
+<text x="18" y="172" font-size="17">연령과 집단 내 특성</text></g>
+<path d="M547 120h22" stroke="#486379" stroke-width="2" marker-end="url(#end)"/>
+<g transform="translate(573,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
+<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">03　/　⑥ – ⑧</text>
+<text x="18" y="68" font-size="21" font-weight="700">관계 보정</text>
+<path d="M18 83H230" stroke="#dfe8ee"/>
+<text x="18" y="112" font-size="17">변화 가설과 계수 추정</text>
+<text x="18" y="142" font-size="17">조건부 확률 재가중</text>
+<text x="18" y="172" font-size="17">Gate 2 · 조합 검증</text></g>
+<path d="M823 120h22" stroke="#486379" stroke-width="2" marker-end="url(#end)"/>
+<g transform="translate(849,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
+<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">04　/　⑨ – ⑪</text>
+<text x="18" y="68" font-size="21" font-weight="700">목표 분포와 표본 추출</text>
+<path d="M18 83H230" stroke="#dfe8ee"/>
+<text x="18" y="112" font-size="17">기존·신규 집단 혼합</text>
+<text x="18" y="142" font-size="17">전체 테이블 생성</text>
+<text x="18" y="172" font-size="17">분포와 예측 효용 평가</text></g>
+<rect x="21" y="239" width="1076" height="66" rx="9" fill="#123249"/>
+<text x="40" y="280" font-size="18" font-weight="700" fill="white">Adult · 복원 실험</text>
+<text x="238" y="280" font-size="18" fill="white">기존 집단  8,849</text><text x="412" y="280" font-size="18" fill="#9ce8dd">+　42–45세 Husband  485</text><text x="670" y="280" font-size="18" fill="#9ce8dd">+　61–75세  666</text><text x="868" y="280" font-size="19" font-weight="700" fill="white">=　10,000행 × 13열</text></g></svg>
