@@ -1,39 +1,300 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 328" role="img" aria-labelledby="title">
-<title id="title">SJDS. 시나리오 검증, 기본 분포 추정, 관계 보정, 전체 표 합성과 평가</title>
-<defs><marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#486379"/></marker></defs>
-<rect width="1120" height="328" rx="14" fill="#f6f9fc"/>
-<g font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#17344c">
-<g transform="translate(21,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
-<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">01　/　① – ③</text>
-<text x="18" y="68" font-size="21" font-weight="700">시나리오 발견</text>
-<path d="M18 83H230" stroke="#dfe8ee"/>
-<text x="18" y="112" font-size="17">관측 자료 프로파일링</text>
-<text x="18" y="142" font-size="17">LLM 후보 제안</text>
-<text x="18" y="172" font-size="17">Gate 1 · 조건 검증</text></g>
-<path d="M271 120h22" stroke="#486379" stroke-width="2" marker-end="url(#end)"/>
-<g transform="translate(297,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
-<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">02　/　④ – ⑤</text>
-<text x="18" y="68" font-size="21" font-weight="700">기본 분포 구성</text>
-<path d="M18 83H230" stroke="#dfe8ee"/>
-<text x="18" y="112" font-size="17">참조 집단 선정</text>
-<text x="18" y="142" font-size="17">조건부 분포 추정</text>
-<text x="18" y="172" font-size="17">연령과 집단 내 특성</text></g>
-<path d="M547 120h22" stroke="#486379" stroke-width="2" marker-end="url(#end)"/>
-<g transform="translate(573,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
-<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">03　/　⑥ – ⑧</text>
-<text x="18" y="68" font-size="21" font-weight="700">관계 보정</text>
-<path d="M18 83H230" stroke="#dfe8ee"/>
-<text x="18" y="112" font-size="17">변화 가설과 계수 추정</text>
-<text x="18" y="142" font-size="17">조건부 확률 재가중</text>
-<text x="18" y="172" font-size="17">Gate 2 · 조합 검증</text></g>
-<path d="M823 120h22" stroke="#486379" stroke-width="2" marker-end="url(#end)"/>
-<g transform="translate(849,24)"><rect width="248" height="192" rx="10" fill="white" stroke="#cedce6"/>
-<text x="18" y="32" font-size="15" fill="#08796f" font-weight="700">04　/　⑨ – ⑪</text>
-<text x="18" y="68" font-size="21" font-weight="700">목표 분포와 표본 추출</text>
-<path d="M18 83H230" stroke="#dfe8ee"/>
-<text x="18" y="112" font-size="17">기존·신규 집단 혼합</text>
-<text x="18" y="142" font-size="17">전체 테이블 생성</text>
-<text x="18" y="172" font-size="17">분포와 예측 효용 평가</text></g>
-<rect x="21" y="239" width="1076" height="66" rx="9" fill="#123249"/>
-<text x="40" y="280" font-size="18" font-weight="700" fill="white">Adult · 복원 실험</text>
-<text x="238" y="280" font-size="18" fill="white">기존 집단  8,849</text><text x="412" y="280" font-size="18" fill="#9ce8dd">+　42–45세 Husband  485</text><text x="670" y="280" font-size="18" fill="#9ce8dd">+　61–75세  666</text><text x="868" y="280" font-size="19" font-weight="700" fill="white">=　10,000행 × 13열</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="820" viewBox="0 0 1840 820" role="img" aria-labelledby="title description">
+<title id="title">SJDS · 시나리오 기반 결합분포 합성</title>
+<desc id="description">관측 자료에서 시나리오를 제안하고 검증한다. 참조 집단에서 구한 기본 분포를 가설과 제약으로 보정한 뒤 기존 집단과 혼합하여 전체 표를 추출하고 평가한다.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="27" y="42" text-anchor="start" font-size="27" font-weight="700" font-style="normal" fill="#344F76">a</text>
+<text x="58" y="42" text-anchor="start" font-size="26" font-weight="700" font-style="normal" fill="#1B273D">관측 데이터</text>
+<path d="M25 60H263" stroke="#CDD5DF" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<text x="302" y="42" text-anchor="start" font-size="27" font-weight="700" font-style="normal" fill="#344F76">b</text>
+<text x="333" y="42" text-anchor="start" font-size="26" font-weight="700" font-style="normal" fill="#1B273D">시나리오 발견</text>
+<path d="M300 60H605" stroke="#CDD5DF" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<text x="645" y="42" text-anchor="start" font-size="27" font-weight="700" font-style="normal" fill="#344F76">c</text>
+<text x="676" y="42" text-anchor="start" font-size="26" font-weight="700" font-style="normal" fill="#1B273D">기본 결합분포</text>
+<path d="M643 60H992" stroke="#CDD5DF" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<text x="1032" y="42" text-anchor="start" font-size="27" font-weight="700" font-style="normal" fill="#344F76">d</text>
+<text x="1063" y="42" text-anchor="start" font-size="26" font-weight="700" font-style="normal" fill="#1B273D">관계 보정과 분포 결합</text>
+<path d="M1030 60H1482" stroke="#CDD5DF" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<text x="1522" y="42" text-anchor="start" font-size="27" font-weight="700" font-style="normal" fill="#344F76">e</text>
+<text x="1553" y="42" text-anchor="start" font-size="26" font-weight="700" font-style="normal" fill="#1B273D">표 생성과 평가</text>
+<path d="M1520 60H1815" stroke="#CDD5DF" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
+<text x="144" y="119" text-anchor="middle" font-size="22" font-weight="700" font-style="normal" fill="#1B273D">관측 테이블 X</text>
+<rect x="42" y="142.0" width="204" height="33.0" rx="0" stroke="#CDD5DF" fill="#EBF0F6" stroke-width="1"/>
+<text x="67.5" y="164.5" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">x₁</text>
+<text x="118.5" y="164.5" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">x₂</text>
+<text x="169.5" y="164.5" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">x₃</text>
+<text x="220.5" y="164.5" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">…</text>
+<rect x="42" y="175.0" width="204" height="33.0" rx="0" stroke="#CDD5DF" fill="#FFFFFF" stroke-width="1"/>
+<text x="67.5" y="197.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="118.5" y="197.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="169.5" y="197.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="220.5" y="197.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="42" y="208.0" width="204" height="33.0" rx="0" stroke="#CDD5DF" fill="#FFFFFF" stroke-width="1"/>
+<text x="67.5" y="230.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="118.5" y="230.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="169.5" y="230.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="220.5" y="230.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="42" y="241.0" width="204" height="33.0" rx="0" stroke="#CDD5DF" fill="#FFFFFF" stroke-width="1"/>
+<text x="67.5" y="263.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="118.5" y="263.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="169.5" y="263.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="220.5" y="263.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="42" y="274.0" width="204" height="33.0" rx="0" stroke="#CDD5DF" fill="#FFFFFF" stroke-width="1"/>
+<text x="67.5" y="296.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="118.5" y="296.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="169.5" y="296.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="220.5" y="296.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="42" y="307.0" width="204" height="33.0" rx="0" stroke="#CDD5DF" fill="#FFFFFF" stroke-width="1"/>
+<text x="67.5" y="329.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="118.5" y="329.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="169.5" y="329.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="220.5" y="329.5" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<path d="M93.0 142v198" stroke="#CDD5DF" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M144.0 142v198" stroke="#CDD5DF" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M195.0 142v198" stroke="#CDD5DF" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<rect x="42" y="142" width="204" height="198" rx="4" stroke="#A5B1C0" fill="none" stroke-width="1.2"/>
+<path d="M144 340 L144 386" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M144.0 386.0 L147.6 378.0 L140.4 378.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="26" y="388" width="236" height="150" rx="7" stroke="#344F76" fill="#F5F7FC" stroke-width="1.65"/>
+<circle cx="55" cy="419" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="55" y="425" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">1</text>
+<text x="78" y="426" text-anchor="start" font-size="20" font-weight="700" font-style="normal" fill="#1B273D">데이터 프로파일링</text>
+<text x="144" y="463" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">변수 정의와 제약</text>
+<text x="144" y="492" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">주변분포 · 결합 빈도</text>
+<text x="144" y="520" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">의존관계 · 조건부 추세</text>
+<path d="M262 436 L280 436 L280 182 L316 182" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M316.0 182.0 L308.0 178.4 L308.0 185.6Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<path d="M144 539 L144 596" stroke="#B86845" stroke-width="1.8" fill="none" stroke-dasharray="7 6"/>
+<path d="M144.0 596.0 L147.6 588.0 L140.4 588.0Z" stroke="#B86845" stroke-width="1" fill="#B86845" stroke-dasharray="none"/>
+<rect x="40" y="598" width="210" height="78" rx="7" stroke="#B86845" fill="#FFF1E8" stroke-width="1.65"/>
+<text x="145" y="630" text-anchor="middle" font-size="20" font-weight="700" font-style="normal" fill="#1B273D">기존 집단 분포</text>
+<text x="145" y="658" text-anchor="middle" font-size="22" font-weight="700" font-style="normal" fill="#B86845">Q₀</text>
+<path d="M145 677 L145 729 L1039 729" stroke="#B86845" stroke-width="1.8" fill="none" stroke-dasharray="8 6"/>
+<path d="M1039.0 729.0 L1031.0 725.4 L1031.0 732.6Z" stroke="#B86845" stroke-width="1" fill="#B86845" stroke-dasharray="none"/>
+<rect x="351" y="79" width="199" height="40" rx="20" stroke="#8995A8" fill="#F7F9FC" stroke-width="1.3"/>
+<text x="450" y="106" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#344F76">외부 지식 · 통계</text>
+<path d="M450 120 L450 141" stroke="#344F76" stroke-width="1.8" fill="none" stroke-dasharray="6 5"/>
+<path d="M450.0 141.0 L453.6 133.0 L446.4 133.0Z" stroke="#344F76" stroke-width="1" fill="#344F76" stroke-dasharray="none"/>
+<path d="M550 99 L1254 99 L1254 137" stroke="#344F76" stroke-width="1.8" fill="none" stroke-dasharray="7 6"/>
+<path d="M1254.0 137.0 L1257.6 129.0 L1250.4 129.0Z" stroke="#344F76" stroke-width="1" fill="#344F76" stroke-dasharray="none"/>
+<rect x="717" y="79" width="320" height="38" rx="7" stroke="#FFFFFF" fill="#FFFFFF" stroke-width="1.65"/>
+<text x="877" y="105" text-anchor="middle" font-size="18" font-weight="400" font-style="normal" fill="#344F76">외부 근거로 변화 가설을 검토</text>
+<rect x="317" y="143" width="267" height="84" rx="7" stroke="#A8B2C0" fill="#FFFFFF" stroke-width="1.65"/>
+<g transform="translate(365,161)">
+<path d="M0 0 V-14" stroke="#344F76" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<circle cx="0" cy="-14" r="3.2" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<rect x="-40" y="12" width="80" height="23" rx="5" stroke="#344F76" fill="#D0DBE8" stroke-width="1.65"/>
+<rect x="-34" y="0" width="68" height="48" rx="7" stroke="#344F76" fill="#FFDF9C" stroke-width="1.65"/>
+<rect x="-26" y="7" width="52" height="33" rx="6" stroke="#344F76" fill="#FFF5DB" stroke-width="1.65"/>
+<rect x="-14" y="16" width="4" height="10" rx="2" stroke="#344F76" fill="#344F76" stroke-width="1.65"/>
+<rect x="10" y="16" width="4" height="10" rx="2" stroke="#344F76" fill="#344F76" stroke-width="1.65"/>
+<path d="M-6 28 Q0 34 6 28" stroke="#344F76" stroke-width="1.6" fill="none" stroke-dasharray="none"/>
+</g>
+<circle cx="424" cy="171" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="424" y="177" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">2</text>
+<text x="447" y="178" text-anchor="start" font-size="21" font-weight="700" font-style="normal" fill="#1B273D">LLM</text>
+<text x="411" y="207" text-anchor="start" font-size="21" font-weight="700" font-style="normal" fill="#1B273D">시나리오 생성</text>
+<path d="M450 228 L450 256" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M450.0 256.0 L453.6 248.0 L446.4 248.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="325" y="257" width="272" height="142" rx="7" stroke="#DCC1AE" fill="#FFFFFF" stroke-width="1.65"/>
+<rect x="318" y="264" width="272" height="142" rx="7" stroke="#DCC1AE" fill="#FFFFFF" stroke-width="1.65"/>
+<rect x="311" y="271" width="272" height="142" rx="7" stroke="#B86845" fill="#FFFFFF" stroke-width="1.65"/>
+<text x="447" y="304" text-anchor="middle" font-size="21" font-weight="700" font-style="normal" fill="#1B273D">후보 시나리오 s</text>
+<path d="M312 318H582" stroke="#B86845" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<text x="447" y="351" text-anchor="middle" font-size="20" font-weight="700" font-style="normal" fill="#344F76">Type 1   미관측 조합</text>
+<text x="447" y="388" text-anchor="middle" font-size="20" font-weight="700" font-style="normal" fill="#344F76">Type 2   수치 범위 확장</text>
+<path d="M450 414 L450 458" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M450.0 458.0 L453.6 450.0 L446.4 450.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="310" y="460" width="280" height="99" rx="7" stroke="#227F68" fill="#E9F5EF" stroke-width="1.65"/>
+<circle cx="350" cy="492" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="350" y="498" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">3</text>
+<text x="373" y="499" text-anchor="start" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">Gate 1 · 시나리오 검증</text>
+<text x="450" y="535" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">신규성 · 논리 · 개연성</text>
+<path d="M590 489 L620 489 L620 191 L657 191" stroke="#227F68" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M657.0 191.0 L649.0 187.4 L649.0 194.6Z" stroke="#227F68" stroke-width="1" fill="#227F68" stroke-dasharray="none"/>
+<text x="632" y="181" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#227F68">통과</text>
+<path d="M590 522 L603 522 L603 183 L585 183" stroke="#B86845" stroke-width="1.8" fill="none" stroke-dasharray="5 5"/>
+<path d="M585.0 183.0 L593.0 186.6 L593.0 179.4Z" stroke="#B86845" stroke-width="1" fill="#B86845" stroke-dasharray="none"/>
+<text x="598" y="151" text-anchor="middle" font-size="15" font-weight="700" font-style="normal" fill="#B86845">수정</text>
+<path d="M450 559 L450 590" stroke="#4F5E70" stroke-width="1.8" fill="none" stroke-dasharray="5 5"/>
+<path d="M450.0 590.0 L453.6 582.0 L446.4 582.0Z" stroke="#4F5E70" stroke-width="1" fill="#4F5E70" stroke-dasharray="none"/>
+<rect x="314" y="592" width="272" height="86" rx="7" stroke="#CDD5DF" fill="#FAFBFD" stroke-width="1.65"/>
+<text x="450" y="627" text-anchor="middle" font-size="18" font-weight="400" font-style="normal" fill="#4F5E70">보류 → 추가 근거 확보</text>
+<text x="450" y="658" text-anchor="middle" font-size="18" font-weight="400" font-style="normal" fill="#4F5E70">탈락 → 후보 제외</text>
+<rect x="658" y="142" width="316" height="98" rx="7" stroke="#344F76" fill="#F5F7FC" stroke-width="1.65"/>
+<circle cx="699" cy="174" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="699" y="180" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">4</text>
+<text x="722" y="181" text-anchor="start" font-size="22" font-weight="700" font-style="normal" fill="#1B273D">참조 데이터 선정</text>
+<text x="816" y="216" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">조건 유사성 · 추세 안정성</text>
+<path d="M816 241 L816 279" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M816.0 279.0 L819.6 271.0 L812.4 271.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<circle cx="699" cy="303" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="699" y="309" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">5</text>
+<text x="722" y="310" text-anchor="start" font-size="22" font-weight="700" font-style="normal" fill="#1B273D">기본 결합분포 구성</text>
+<g transform="translate(652,327)">
+<path d="M16 189 L116 124 L116 24" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M48 198 L148 133 L148 33" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M80 207 L180 142 L180 42" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M112 216 L212 151 L212 51" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M144 225 L244 160 L244 60" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M176 234 L276 169 L276 69" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M208 243 L308 178 L308 78" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M116 24 L116 124 L308 178" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M96 37 L96 137 L288 191" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M76 50 L76 150 L268 204" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M56 63 L56 163 L248 217" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M36 76 L36 176 L228 230" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M16 89 L16 189 L208 243" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M16 164 L116 99 L308 153" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M16 139 L116 74 L308 128" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M16 114 L116 49 L308 103" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M16 89 L116 24 L308 78" stroke="#C9D3DF" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M116 124 L317.6 180.7" stroke="#344F76" stroke-width="1.35" fill="none" stroke-dasharray="none"/>
+<path d="M317.6 180.7 L310.8 175.1 L308.9 182.0Z" stroke="#344F76" stroke-width="1" fill="#344F76" stroke-dasharray="none"/>
+<path d="M116 124 L8.0 194.2" stroke="#344F76" stroke-width="1.35" fill="none" stroke-dasharray="none"/>
+<path d="M8.0 194.2 L16.7 192.8 L12.8 186.8Z" stroke="#344F76" stroke-width="1" fill="#344F76" stroke-dasharray="none"/>
+<path d="M116 124 L116 9.0" stroke="#344F76" stroke-width="1.35" fill="none" stroke-dasharray="none"/>
+<path d="M116.0 9.0 L112.4 17.0 L119.6 17.0Z" stroke="#344F76" stroke-width="1" fill="#344F76" stroke-dasharray="none"/>
+<ellipse cx="82" cy="101" rx="43" ry="48" transform="rotate(18 82 101)" stroke="#B86845" stroke-width="1.6" stroke-dasharray="6 5" fill="#FFF1E8"/>
+<circle cx="69" cy="84" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="91" cy="76" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="96" cy="115" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="83" cy="103" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="70" cy="122" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<ellipse cx="242" cy="123" rx="36" ry="52" transform="rotate(15 242 123)" stroke="#B86845" stroke-width="1.6" stroke-dasharray="6 5" fill="#FFF1E8"/>
+<circle cx="229" cy="106" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="251" cy="98" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="256" cy="137" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="243" cy="125" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<circle cx="230" cy="144" r="4" fill="#FFDAA2" stroke="#344F76" stroke-width="1.5"/>
+<ellipse cx="155" cy="189" rx="62" ry="23" transform="rotate(16 155 189)" stroke="#227F68" stroke-width="1.6" stroke-dasharray="6 5" fill="#E9F5EF"/>
+<path d="M118 175l5 5 -5 5 -5 -5Z" stroke="#227F68" stroke-width="1" fill="#8BCAB6" stroke-dasharray="none"/>
+<path d="M137 185l5 5 -5 5 -5 -5Z" stroke="#227F68" stroke-width="1" fill="#8BCAB6" stroke-dasharray="none"/>
+<path d="M159 178l5 5 -5 5 -5 -5Z" stroke="#227F68" stroke-width="1" fill="#8BCAB6" stroke-dasharray="none"/>
+<path d="M173 192l5 5 -5 5 -5 -5Z" stroke="#227F68" stroke-width="1" fill="#8BCAB6" stroke-dasharray="none"/>
+<path d="M190 194l5 5 -5 5 -5 -5Z" stroke="#227F68" stroke-width="1" fill="#8BCAB6" stroke-dasharray="none"/>
+<text x="62" y="37" text-anchor="middle" font-size="17" font-weight="700" font-style="normal" fill="#B86845">기존 집단</text>
+<text x="246" y="226" text-anchor="middle" font-size="17" font-weight="700" font-style="normal" fill="#227F68">새 집단</text>
+</g>
+<text x="823" y="582" text-anchor="middle" font-size="18" font-weight="400" font-style="normal" fill="#4F5E70">조건 분포 × 나머지 변수의 조건부 분포</text>
+<path d="M977 303 L1009 303 L1009 188 L1040 188" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1040.0 188.0 L1032.0 184.4 L1032.0 191.6Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="674" y="621" width="288" height="70" rx="7" stroke="#227F68" fill="#F6FBF8" stroke-width="1.65"/>
+<text x="801" y="649" text-anchor="middle" font-size="20" font-weight="700" font-style="normal" fill="#227F68">시나리오별 비중</text>
+<text x="881" y="649" text-anchor="middle" font-size="20" font-weight="700" font-style="normal" fill="#227F68">π</text>
+<text x="892" y="654" text-anchor="middle" font-size="14" font-weight="700" font-style="normal" fill="#227F68">s</text>
+<text x="818" y="677" text-anchor="middle" font-size="17" font-weight="400" font-style="normal" fill="#4F5E70">외부 통계 또는 명시적 가정</text>
+<path d="M963 656 L1006 656 L1006 693 L1039 693" stroke="#227F68" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+<path d="M1039.0 693.0 L1031.0 689.4 L1031.0 696.6Z" stroke="#227F68" stroke-width="1" fill="#227F68" stroke-dasharray="none"/>
+<rect x="1041" y="139" width="428" height="108" rx="7" stroke="#736596" fill="#F4F1FA" stroke-width="1.65"/>
+<circle cx="1085" cy="167" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="1085" y="173" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">6</text>
+<text x="1108" y="174" text-anchor="start" font-size="21" font-weight="700" font-style="normal" fill="#1B273D">LLM 관계 가설과 통계량 선정</text>
+<text x="1255" y="207" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">유지할 관계와 변화할 관계 구분</text>
+<text x="1255" y="233" text-anchor="middle" font-size="18" font-weight="400" font-style="normal" fill="#4F5E70">방향 · 함수 형태 · 적용 조건</text>
+<path d="M1255 248 L1255 268 L1146 268 L1146 290" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1146.0 290.0 L1149.6 282.0 L1142.4 282.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<path d="M1255 268 L1366 268 L1366 290" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1366.0 290.0 L1369.6 282.0 L1362.4 282.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="1042" y="292" width="204" height="80" rx="7" stroke="#344F76" fill="#F4F7FA" stroke-width="1.65"/>
+<text x="1144" y="322" text-anchor="middle" font-size="18" font-weight="700" font-style="normal" fill="#344F76">근거 충분</text>
+<text x="1144" y="354" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">변화 계수 추정</text>
+<rect x="1265" y="292" width="204" height="80" rx="7" stroke="#B86845" fill="#FFF1E8" stroke-width="1.65"/>
+<text x="1367" y="322" text-anchor="middle" font-size="18" font-weight="700" font-style="normal" fill="#B86845">근거 제한적</text>
+<text x="1367" y="354" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">가정별 계수 범위 설정</text>
+<path d="M1146 373 L1146 392 L1366 392 L1366 373" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1255 392 L1255 412" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1255.0 412.0 L1258.6 404.0 L1251.4 404.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="1041" y="414" width="428" height="89" rx="7" stroke="#344F76" fill="#F6F8FC" stroke-width="1.65"/>
+<circle cx="1102" cy="440" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="1102" y="446" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">7</text>
+<text x="1125" y="447" text-anchor="start" font-size="21" font-weight="700" font-style="normal" fill="#1B273D">변화 강도 반영과 분포 보정</text>
+<text x="1255" y="482" text-anchor="middle" font-size="20" font-weight="400" font-style="normal" fill="#1B273D">관계별 계수 λ를 적용한 뒤 정규화</text>
+<path d="M1255 504 L1255 528" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1255.0 528.0 L1258.6 520.0 L1251.4 520.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="1041" y="530" width="428" height="74" rx="7" stroke="#227F68" fill="#E9F5EF" stroke-width="1.65"/>
+<circle cx="1083" cy="554" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="1083" y="560" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">8</text>
+<text x="1106" y="561" text-anchor="start" font-size="20" font-weight="700" font-style="normal" fill="#1B273D">Gate 2 · 조합 검증과 확률 조정</text>
+<text x="1255" y="589" text-anchor="middle" font-size="18" font-weight="400" font-style="normal" fill="#1B273D">제약 위반 제거 · 유지 대상 관계 재검사</text>
+<path d="M1255 605 L1255 647" stroke="#227F68" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1255.0 647.0 L1258.6 639.0 L1251.4 639.0Z" stroke="#227F68" stroke-width="1" fill="#227F68" stroke-dasharray="none"/>
+<text x="1270" y="632" text-anchor="start" font-size="17" font-weight="400" font-style="normal" fill="#227F68">시나리오별 최종 분포</text>
+<text x="1426" y="632" text-anchor="middle" font-size="18" font-weight="700" font-style="normal" fill="#227F68">Q</text>
+<text x="1437" y="637" text-anchor="middle" font-size="13" font-weight="700" font-style="normal" fill="#227F68">s</text>
+<rect x="1041" y="649" width="428" height="109" rx="7" stroke="#227F68" fill="#F4FAF7" stroke-width="1.65"/>
+<circle cx="1143" cy="677" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="1143" y="683" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">9</text>
+<text x="1166" y="684" text-anchor="start" font-size="22" font-weight="700" font-style="normal" fill="#1B273D">전체 목표 분포 구성</text>
+<text x="1113" y="731" text-anchor="middle" font-size="25" font-weight="700" font-style="normal" fill="#1B273D">P</text>
+<text x="1138" y="737" text-anchor="middle" font-size="14" font-weight="700" font-style="normal" fill="#1B273D">target</text>
+<text x="1189" y="731" text-anchor="middle" font-size="23" font-weight="700" font-style="normal" fill="#1B273D">(x) =</text>
+<text x="1263" y="731" text-anchor="middle" font-size="23" font-weight="700" font-style="normal" fill="#B86845">π₀ Q₀(x)</text>
+<text x="1333" y="731" text-anchor="middle" font-size="24" font-weight="700" font-style="normal" fill="#1B273D">+ Σ</text>
+<text x="1351" y="738" text-anchor="middle" font-size="14" font-weight="700" font-style="normal" fill="#1B273D">s</text>
+<text x="1371" y="731" text-anchor="middle" font-size="24" font-weight="700" font-style="normal" fill="#227F68">π</text>
+<text x="1384" y="737" text-anchor="middle" font-size="14" font-weight="700" font-style="normal" fill="#227F68">s</text>
+<text x="1404" y="731" text-anchor="middle" font-size="24" font-weight="700" font-style="normal" fill="#227F68">Q</text>
+<text x="1418" y="737" text-anchor="middle" font-size="14" font-weight="700" font-style="normal" fill="#227F68">s</text>
+<text x="1436" y="731" text-anchor="middle" font-size="23" font-weight="700" font-style="normal" fill="#227F68">(x)</text>
+<path d="M1470 706 L1496 706 L1496 186 L1533 186" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1533.0 186.0 L1525.0 182.4 L1525.0 189.6Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="1535" y="141" width="270" height="92" rx="7" stroke="#736596" fill="#F4F1FA" stroke-width="1.65"/>
+<circle cx="1593" cy="170" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="1593" y="176" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">10</text>
+<text x="1616" y="177" text-anchor="start" font-size="21" font-weight="700" font-style="normal" fill="#1B273D">테이블 샘플링</text>
+<text x="1670" y="211" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">집단별 배정과 행 추출</text>
+<path d="M1670 234 L1670 276" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1670.0 276.0 L1673.6 268.0 L1666.4 268.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<text x="1670" y="305" text-anchor="middle" font-size="22" font-weight="700" font-style="normal" fill="#1B273D">합성 테이블 X′</text>
+<rect x="1552" y="328.0" width="236" height="32.0" rx="0" stroke="#CDD5DF" fill="#EBF0F6" stroke-width="1"/>
+<text x="1581.5" y="350.0" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">x₁</text>
+<text x="1640.5" y="350.0" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">x₂</text>
+<text x="1699.5" y="350.0" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">x₃</text>
+<text x="1758.5" y="350.0" text-anchor="middle" font-size="19" font-weight="700" font-style="normal" fill="#1B273D">…</text>
+<rect x="1552" y="360.0" width="236" height="32.0" rx="0" stroke="#CDD5DF" fill="#FFF1E8" stroke-width="1"/>
+<text x="1581.5" y="382.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1640.5" y="382.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1699.5" y="382.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1758.5" y="382.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="1552" y="392.0" width="236" height="32.0" rx="0" stroke="#CDD5DF" fill="#FFF1E8" stroke-width="1"/>
+<text x="1581.5" y="414.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1640.5" y="414.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1699.5" y="414.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1758.5" y="414.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="1552" y="424.0" width="236" height="32.0" rx="0" stroke="#CDD5DF" fill="#FFF1E8" stroke-width="1"/>
+<text x="1581.5" y="446.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1640.5" y="446.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1699.5" y="446.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1758.5" y="446.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="1552" y="456.0" width="236" height="32.0" rx="0" stroke="#CDD5DF" fill="#E9F5EF" stroke-width="1"/>
+<text x="1581.5" y="478.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1640.5" y="478.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1699.5" y="478.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1758.5" y="478.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<rect x="1552" y="488.0" width="236" height="32.0" rx="0" stroke="#CDD5DF" fill="#E9F5EF" stroke-width="1"/>
+<text x="1581.5" y="510.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1640.5" y="510.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1699.5" y="510.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<text x="1758.5" y="510.0" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#4F5E70">···</text>
+<path d="M1611.0 328v192" stroke="#CDD5DF" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M1670.0 328v192" stroke="#CDD5DF" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M1729.0 328v192" stroke="#CDD5DF" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<rect x="1552" y="328" width="236" height="192" rx="4" stroke="#A5B1C0" fill="none" stroke-width="1.2"/>
+<rect x="1554" y="539" width="16" height="16" rx="2" stroke="#B86845" fill="#FFF1E8" stroke-width="1.65"/>
+<text x="1578" y="553" text-anchor="start" font-size="17" font-weight="400" font-style="normal" fill="#1B273D">기존 집단</text>
+<rect x="1684" y="539" width="16" height="16" rx="2" stroke="#227F68" fill="#E9F5EF" stroke-width="1.65"/>
+<text x="1709" y="553" text-anchor="start" font-size="17" font-weight="400" font-style="normal" fill="#1B273D">새 집단</text>
+<path d="M1670 522 L1670 594" stroke="#1B273D" stroke-width="1.8" fill="none" stroke-dasharray="none"/>
+<path d="M1670.0 594.0 L1673.6 586.0 L1666.4 586.0Z" stroke="#1B273D" stroke-width="1" fill="#1B273D" stroke-dasharray="none"/>
+<rect x="1535" y="596" width="270" height="162" rx="7" stroke="#344F76" fill="#F5F7FC" stroke-width="1.65"/>
+<circle cx="1640" cy="625" r="13" fill="#344F76" stroke="#344F76" stroke-width="1.5"/>
+<text x="1640" y="631" text-anchor="middle" font-size="16" font-weight="700" font-style="normal" fill="#FFFFFF">11</text>
+<text x="1663" y="632" text-anchor="start" font-size="22" font-weight="700" font-style="normal" fill="#1B273D">평가</text>
+<text x="1670" y="668" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">집단 비중 · 결합분포</text>
+<text x="1670" y="701" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">관계 복원 · 제약 충족</text>
+<text x="1670" y="734" text-anchor="middle" font-size="19" font-weight="400" font-style="normal" fill="#1B273D">예측과 의사결정 효용</text>
+<path d="M25 778H1815" stroke="#CDD5DF" stroke-width="1.1" fill="none" stroke-dasharray="none"/>
+<text x="26" y="805" text-anchor="start" font-size="17" font-weight="700" font-style="normal" fill="#344F76">SJDS   /   Scenario-Guided Joint Distribution Synthesis</text>
+<text x="1813" y="805" text-anchor="end" font-size="17" font-weight="400" font-style="normal" fill="#4F5E70">실선   처리 순서      ·      점선   보조 정보 및 분기</text>
+</g></svg>
