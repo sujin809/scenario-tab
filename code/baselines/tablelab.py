@@ -42,7 +42,7 @@ def read():
 
 def export(filename, records):
     with (OUT / filename).open('w', encoding='utf-8-sig', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=list(records[0]))
+        w = csv.DictWriter(f, fieldnames=list(records[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(records)
 
