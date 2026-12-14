@@ -1,0 +1,211 @@
+hide,rep,proposal,conditions,status,n,ind_expected
+hide_1,0,1,"{""workclass"": [""Never-worked""], ""age"": [""<= 22"", ""22 < x <= 26""], ""marital-status"": [""Never-married""]}",observed,7.0,0.7383425319645253
+hide_1,0,2,"{""workclass"": [""Without-pay""], ""age"": [""> 58"", ""51 < x <= 58""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,4.0,0.6073216452883446
+hide_1,0,3,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,5.0,2.0478260804343122
+hide_1,0,4,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Honduras""]}",observed,36.0,1.5969767109460806
+hide_1,0,5,"{""relationship"": [""Husband""], ""age"": [""<= 22"", ""22 < x <= 26""], ""marital-status"": [""Married-civ-spouse""]}",observed,515.0,1464.359369708446
+hide_1,0,6,"{""marital-status"": [""Widowed""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,30.0,480.37153603050643
+hide_1,0,7,"{""relationship"": [""Wife""], ""hours-per-week"": [""48 < x <= 55"", ""> 55""], ""income"": ["">50K""]}",observed,119.0,83.55107491377505
+hide_1,0,8,"{""education"": [""Doctorate"", ""Prof-school"", ""Masters""], ""income"": [""<=50K""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""], ""sex"": [""Female""]}",observed,128.0,180.61633152757955
+hide_1,0,9,"{""race"": [""Black"", ""Amer-Indian-Eskimo""], ""occupation"": [""Exec-managerial"", ""Prof-specialty""], ""income"": ["">50K""], ""sex"": [""Female""]}",observed,55.0,81.56430435502062
+hide_1,0,10,"{""workclass"": [""Self-emp-inc"", ""Self-emp-not-inc""], ""sex"": [""Female""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,116.0,455.3718189608518
+hide_1,1,1,"{""relationship"": [""Husband""], ""sex"": [""Female""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_1,1,2,"{""relationship"": [""Wife""], ""sex"": [""Male""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_1,1,3,"{""workclass"": [""Never-worked"", ""Without-pay""], ""age"": [""<= 22"", ""22 < x <= 26""], ""hours-per-week"": [""<= 24""]}",observed,5.0,0.5664071829175571
+hide_1,1,4,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,5.0,2.5900707651875834
+hide_1,1,5,"{""native-country"": [""Mexico"", ""Guatemala"", ""El-Salvador"", ""Honduras"", ""Nicaragua""], ""education"": [""1st-4th"", ""5th-6th"", ""7th-8th"", ""9th""], ""workclass"": [""Private""]}",observed,407.0,34.73868787744828
+hide_1,1,6,"{""age"": [""<= 22""], ""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Wife"", ""Husband""]}",observed,151.0,916.6049998722657
+hide_1,1,7,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""native-country"": [""Mexico"", ""Guatemala"", ""El-Salvador"", ""Philippines"", ""Jamaica"", ""Haiti""]}",observed,39.0,2.1958429775508606
+hide_1,1,8,"{""sex"": [""Female""], ""occupation"": [""Transport-moving"", ""Craft-repair"", ""Machine-op-inspct""], ""hours-per-week"": [""40 < x <= 48"", ""48 < x <= 55"", ""> 55""]}",observed,157.0,845.1250395518779
+hide_1,1,9,"{""age"": [""> 58""], ""relationship"": [""Own-child"", ""Other-relative""], ""workclass"": [""?""]}",observed,11.0,40.735483151310206
+hide_1,1,10,"{""workclass"": [""Self-emp-inc"", ""Self-emp-not-inc""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""], ""income"": ["">50K""], ""sex"": [""Female""]}",observed,55.0,75.87757930351066
+hide_1,2,1,"{""age"": [""> 58""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""], ""income"": ["">50K""], ""relationship"": [""Husband""]}",observed,163.0,74.24670412361804
+hide_1,2,2,"{""sex"": [""Female""], ""hours-per-week"": [""> 55""], ""occupation"": [""Exec-managerial"", ""Prof-specialty""]}",observed,229.0,255.56062834156367
+hide_1,2,3,"{""age"": [""<= 22""], ""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Own-child"", ""Other-relative""]}",observed,39.0,392.97840956233324
+hide_1,2,4,"{""workclass"": [""Federal-gov""], ""occupation"": [""Armed-Forces"", ""Protective-serv""], ""sex"": [""Male""]}",observed,46.0,14.689379087177597
+hide_1,2,5,"{""age"": [""<= 22""], ""workclass"": [""Never-worked"", ""?""], ""hours-per-week"": [""<= 24""]}",observed,210.0,28.45584493475873
+hide_1,2,6,"{""marital-status"": [""Widowed""], ""sex"": [""Male""], ""age"": [""> 58""], ""relationship"": [""Not-in-family"", ""Unmarried""]}",observed,133.0,29.09623318337419
+hide_1,2,7,"{""relationship"": [""Wife""], ""income"": ["">50K""], ""education"": [""Masters"", ""Doctorate"", ""Prof-school""]}",observed,154.0,37.13253411917567
+hide_1,2,8,"{""capital-gain"": [""> 13550.5""], ""income"": [""<=50K""]}",observed,9.0,598.1309582887142
+hide_1,2,9,"{""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Honduras""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate""], ""workclass"": [""Private""]}",observed,37.0,151.58006033380158
+hide_1,2,10,"{""race"": [""Black""], ""relationship"": [""Wife""], ""marital-status"": [""Married-civ-spouse""], ""hours-per-week"": [""35 < x <= 40"", ""40 < x <= 48""]}",observed,114.0,47.55225596253514
+hide_2,0,1,"{""workclass"": [""?""], ""occupation"": [""Adm-clerical"", ""Sales"", ""Other-service""]}",contradiction,,
+hide_2,0,2,"{""workclass"": [""Private""], ""occupation"": [""?""]}",contradiction,,
+hide_2,0,3,"{""workclass"": [""Self-emp-not-inc"", ""Local-gov""], ""occupation"": [""?""]}",contradiction,,
+hide_2,0,4,"{""relationship"": [""Husband""], ""sex"": [""Female""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_2,0,5,"{""relationship"": [""Wife""], ""sex"": [""Male""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_2,0,6,"{""relationship"": [""Husband""], ""marital-status"": [""Married-spouse-absent"", ""Separated""]}",contradiction,,
+hide_2,0,7,"{""relationship"": [""Unmarried""], ""marital-status"": [""Married-civ-spouse""], ""sex"": [""Female"", ""Male""]}",contradiction,,
+hide_2,0,8,"{""workclass"": [""Without-pay"", ""Never-worked""], ""age"": [""<= 22""], ""relationship"": [""Own-child""]}",observed,11.0,0.4865076965088544
+hide_2,0,9,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,6.0,2.3950829770617
+hide_2,0,10,"{""marital-status"": [""Widowed""], ""relationship"": [""Wife""]}",contradiction,,
+hide_2,1,1,"{""workclass"": [""Never-worked""], ""age"": [""<= 22"", ""22 < x <= 26""], ""occupation"": [""?""]}",observed,9.0,0.13187201444016095
+hide_2,1,2,"{""workclass"": [""?""], ""age"": [""> 58""], ""hours-per-week"": [""<= 24""], ""occupation"": [""?""]}",observed,262.0,1.2170346808011097
+hide_2,1,3,"{""workclass"": [""Without-pay""], ""occupation"": [""Farming-fishing"", ""Adm-clerical"", ""Sales""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,4.0,0.8331176339691516
+hide_2,1,4,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,6.0,2.3950829770617
+hide_2,1,5,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""workclass"": [""Private""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35"", ""35 < x <= 40""]}",observed,155.0,31.84371433185488
+hide_2,1,6,"{""relationship"": [""Wife""], ""sex"": [""Male""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_2,1,7,"{""marital-status"": [""Widowed""], ""age"": [""> 58""], ""workclass"": [""?""], ""hours-per-week"": [""<= 24""]}",observed,73.0,0.6725429958203974
+hide_2,1,8,"{""age"": [""<= 22""], ""education"": [""Some-college"", ""12th"", ""11th""], ""workclass"": [""?""], ""hours-per-week"": [""<= 24""]}",observed,144.0,7.703514341292717
+hide_2,1,9,"{""marital-status"": [""Married-spouse-absent""], ""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Honduras""], ""relationship"": [""Not-in-family"", ""Other-relative""]}",observed,43.0,3.572192441184667
+hide_2,1,10,"{""workclass"": [""?""], ""age"": [""41 < x <= 45"", ""45 < x <= 51"", ""51 < x <= 58""], ""hours-per-week"": [""<= 24""], ""income"": [""<=50K""]}",observed,58.0,51.037479685413004
+hide_2,2,1,"{""relationship"": [""Husband""], ""sex"": [""Female""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_2,2,2,"{""relationship"": [""Wife""], ""sex"": [""Male""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_2,2,3,"{""workclass"": [""Private""], ""occupation"": [""?""], ""hours-per-week"": [""35 < x <= 40"", ""40 < x <= 48"", ""<= 24""]}",contradiction,,
+hide_2,2,4,"{""workclass"": [""Self-emp-not-inc"", ""Local-gov"", ""State-gov""], ""occupation"": [""?""]}",contradiction,,
+hide_2,2,5,"{""workclass"": [""?""], ""occupation"": [""Sales"", ""Adm-clerical"", ""Craft-repair"", ""Other-service""]}",contradiction,,
+hide_2,2,6,"{""age"": [""> 58"", ""51 < x <= 58""], ""workclass"": [""?""], ""capital-gain"": [""> 13550.5"", ""7298.5 < x <= 13550.5""]}",observed,11.0,9.148808306441975
+hide_2,2,7,"{""occupation"": [""Armed-Forces""], ""workclass"": [""Federal-gov""], ""sex"": [""Male""]}",observed,11.0,0.20396269437417006
+hide_2,2,8,"{""workclass"": [""Never-worked"", ""Without-pay""], ""age"": [""<= 22"", ""22 < x <= 26""], ""hours-per-week"": [""<= 24""]}",observed,5.0,0.5812389485385242
+hide_2,2,9,"{""age"": [""<= 22""], ""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Wife""]}",observed,45.0,101.48016407966587
+hide_2,2,10,"{""occupation"": [""Priv-house-serv""], ""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Philippines""], ""sex"": [""Female""]}",observed,37.0,1.9713957909899824
+hide_3,0,1,"{""workclass"": [""Never-worked""], ""age"": [""<= 22"", ""22 < x <= 26""], ""occupation"": [""?""]}",observed,9.0,0.12241164593986857
+hide_3,0,2,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,5.0,2.5820786195777776
+hide_3,0,3,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""native-country"": [""Mexico"", ""Guatemala"", ""El-Salvador"", ""Honduras"", ""Nicaragua""]}",observed,37.0,1.5643653806318618
+hide_3,0,4,"{""age"": [""> 58""], ""hours-per-week"": [""<= 24""], ""marital-status"": [""Widowed""], ""sex"": [""Female""]}",observed,226.0,4.113191015887916
+hide_3,0,5,"{""workclass"": [""Without-pay""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,7.0,3.065402843601896
+hide_3,0,6,"{""age"": [""<= 22"", ""22 < x <= 26""], ""capital-gain"": [""> 13550.5""], ""income"": ["">50K""]}",observed,9.0,40.20223290382317
+hide_3,0,7,"{""marital-status"": [""Married-AF-spouse""], ""relationship"": [""Husband"", ""Wife""], ""sex"": [""Female"", ""Male""]}",observed,30.0,14.36382306477093
+hide_3,0,8,"{""education"": [""Doctorate"", ""Prof-school"", ""Masters""], ""age"": [""<= 26""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",schema_error,,
+hide_3,0,9,"{""race"": [""Black"", ""Amer-Indian-Eskimo"", ""Other""], ""occupation"": [""Exec-managerial"", ""Prof-specialty""], ""income"": ["">50K""], ""sex"": [""Female""]}",observed,59.0,87.23422814019696
+hide_3,0,10,"{""workclass"": [""Self-emp-inc"", ""Self-emp-not-inc""], ""sex"": [""Female""], ""hours-per-week"": [""> 55"", ""48 < x <= 55""]}",observed,150.0,254.54556651168363
+hide_3,1,1,"{""relationship"": [""Husband""], ""sex"": [""Female""]}",contradiction,,
+hide_3,1,2,"{""relationship"": [""Wife""], ""sex"": [""Male""]}",contradiction,,
+hide_3,1,3,"{""workclass"": [""Never-worked""], ""age"": [""<= 22"", ""22 < x <= 26""], ""hours-per-week"": [""<= 24""]}",observed,3.0,0.2202299317203894
+hide_3,1,4,"{""workclass"": [""Without-pay""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""], ""marital-status"": [""Married-civ-spouse""]}",observed,4.0,1.4395609562528546
+hide_3,1,5,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,5.0,2.5820786195777776
+hide_3,1,6,"{""marital-status"": [""Married-spouse-absent""], ""relationship"": [""Husband""]}",contradiction,,
+hide_3,1,7,"{""age"": [""<= 22""], ""education"": [""Masters"", ""Doctorate"", ""Prof-school""]}",observed,2.0,376.1620853080568
+hide_3,1,8,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Honduras""]}",observed,36.0,1.5073312261296585
+hide_3,1,9,"{""workclass"": [""?""], ""age"": [""> 58""], ""hours-per-week"": [""<= 24""], ""income"": [""<=50K""]}",observed,239.0,16.832434556720422
+hide_3,1,10,"{""marital-status"": [""Never-married""], ""relationship"": [""Husband"", ""Wife""]}",contradiction,,
+hide_3,2,1,"{""age"": [""<= 22"", ""22 < x <= 26""], ""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Wife""]}",observed,186.0,180.5087571546899
+hide_3,2,2,"{""age"": [""<= 22"", ""22 < x <= 26""], ""income"": ["">50K""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,14.0,425.88760360279423
+hide_3,2,3,"{""capital-gain"": [""> 13550.5""], ""income"": [""<=50K""]}",observed,9.0,594.3305687203792
+hide_3,2,4,"{""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""], ""marital-status"": [""Widowed"", ""Separated""]}",observed,251.0,741.0229067930491
+hide_3,2,5,"{""sex"": [""Female""], ""relationship"": [""Husband""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_3,2,6,"{""workclass"": [""Private""], ""occupation"": [""?""], ""age"": [""> 58"", ""51 < x <= 58""]}",contradiction,,
+hide_3,2,7,"{""workclass"": [""Never-worked"", ""Without-pay""], ""age"": [""<= 22"", ""22 < x <= 26""]}",observed,13.0,5.0603475513428124
+hide_3,2,8,"{""education"": [""Masters"", ""Doctorate"", ""Prof-school""], ""age"": [""<= 22"", ""22 < x <= 26""]}",observed,83.0,675.5563981042653
+hide_3,2,9,"{""occupation"": [""Armed-Forces"", ""Protective-serv""], ""workclass"": [""Federal-gov"", ""State-gov"", ""Local-gov""], ""sex"": [""Male""]}",observed,469.0,69.26229484296633
+hide_3,2,10,"{""relationship"": [""Wife""], ""hours-per-week"": [""48 < x <= 55"", ""> 55""], ""income"": ["">50K""]}",observed,101.0,78.0187620573562
+hide_5,0,1,"{""relationship"": [""Wife""], ""marital-status"": [""Married-civ-spouse""], ""age"": [""33 < x <= 37"", ""37 < x <= 41"", ""41 < x <= 45""]}",selected,0.0,75.67088493081899
+hide_5,0,2,"{""relationship"": [""Wife""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate"", ""Prof-school""]}",observed,169.0,145.89796080298342
+hide_5,0,3,"{""relationship"": [""Wife""], ""income"": ["">50K""]}",observed,203.0,135.59522864926342
+hide_5,0,4,"{""sex"": [""Female""], ""marital-status"": [""Married-civ-spouse""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,223.0,1070.4222545727905
+hide_5,0,5,"{""sex"": [""Female""], ""occupation"": [""Exec-managerial"", ""Prof-specialty""], ""income"": ["">50K""], ""age"": [""41 < x <= 45"", ""45 < x <= 51"", ""51 < x <= 58""]}",observed,151.0,188.83031087180387
+hide_5,0,6,"{""relationship"": [""Wife""], ""race"": [""Black""]}",observed,51.0,56.19529741595916
+hide_5,0,7,"{""relationship"": [""Wife""], ""workclass"": [""Local-gov"", ""State-gov"", ""Federal-gov""]}",observed,59.0,77.63061704885081
+hide_5,0,8,"{""age"": [""> 58""], ""workclass"": [""?""], ""hours-per-week"": [""<= 24""], ""marital-status"": [""Married-civ-spouse"", ""Widowed""]}",observed,220.0,9.541435353154977
+hide_5,0,9,"{""relationship"": [""Wife""], ""occupation"": [""Adm-clerical"", ""Sales"", ""Other-service""], ""hours-per-week"": [""24 < x <= 35"", ""35 < x <= 40""]}",observed,192.0,115.59181164050773
+hide_5,0,10,"{""sex"": [""Female""], ""marital-status"": [""Married-civ-spouse""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,472.0,1710.7774551234288
+hide_5,1,1,"{""workclass"": [""Never-worked""], ""age"": [""<= 22"", ""22 < x <= 26""], ""hours-per-week"": [""<= 24""]}",observed,3.0,0.2268281457381932
+hide_5,1,2,"{""workclass"": [""Without-pay""], ""relationship"": [""Own-child"", ""Other-relative""], ""age"": [""<= 22"", ""22 < x <= 26""]}",observed,4.0,0.6106001107374132
+hide_5,1,3,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,6.0,3.1700430425662436
+hide_5,1,4,"{""relationship"": [""Husband""], ""sex"": [""Female""]}",contradiction,,
+hide_5,1,5,"{""relationship"": [""Wife""], ""sex"": [""Male""]}",contradiction,,
+hide_5,1,6,"{""age"": [""> 58""], ""hours-per-week"": [""<= 24""], ""income"": ["">50K""], ""capital-gain"": [""> 13550.5"", ""7298.5 < x <= 13550.5""]}",observed,23.0,2.6740763439958317
+hide_5,1,7,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""native-country"": [""Mexico"", ""Guatemala"", ""El-Salvador"", ""Honduras""]}",observed,35.0,1.4021285365550489
+hide_5,1,8,"{""marital-status"": [""Widowed""], ""sex"": [""Male""], ""age"": [""> 58""], ""relationship"": [""Not-in-family"", ""Unmarried""]}",observed,133.0,30.18333185555801
+hide_5,1,9,"{""marital-status"": [""Married-civ-spouse""], ""age"": [""<= 22""], ""relationship"": [""Wife"", ""Husband""]}",observed,184.0,894.1804126498556
+hide_5,1,10,"{""workclass"": [""?""], ""age"": [""> 58""], ""hours-per-week"": [""<= 24""], ""marital-status"": [""Married-civ-spouse"", ""Widowed""]}",observed,220.0,9.541435353154977
+hide_5,2,1,"{""workclass"": [""Never-worked""], ""age"": [""<= 22"", ""22 < x <= 26""], ""hours-per-week"": [""<= 24""]}",observed,3.0,0.2268281457381932
+hide_5,2,2,"{""workclass"": [""Without-pay""], ""age"": [""> 58"", ""51 < x <= 58""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,4.0,0.5286343358098414
+hide_5,2,3,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,6.0,2.539496102539576
+hide_5,2,4,"{""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Own-child""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,72.0,884.6014196476559
+hide_5,2,5,"{""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Not-in-family"", ""Other-relative""], ""sex"": [""Female""]}",observed,77.0,1533.7069719730723
+hide_5,2,6,"{""relationship"": [""Husband""], ""age"": [""<= 22"", ""22 < x <= 26""], ""marital-status"": [""Married-civ-spouse""]}",observed,775.0,1584.379047329648
+hide_5,2,7,"{""capital-gain"": [""> 13550.5""], ""income"": [""<=50K""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,5.0,189.62312050567954
+hide_5,2,8,"{""workclass"": [""?""], ""occupation"": [""Other-service"", ""Adm-clerical"", ""Sales""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",contradiction,,
+hide_5,2,9,"{""marital-status"": [""Widowed""], ""sex"": [""Male""], ""age"": [""> 58"", ""51 < x <= 58""], ""relationship"": [""Not-in-family"", ""Unmarried""]}",observed,174.0,57.8210815064304
+hide_5,2,10,"{""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala""], ""education"": [""Bachelors"", ""Masters"", ""Some-college""], ""income"": ["">50K""]}",observed,18.0,93.81099714373383
+hide_6,0,1,"{""relationship"": [""Wife""], ""income"": ["">50K""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate"", ""Prof-school""]}",observed,406.0,107.54616023973962
+hide_6,0,2,"{""sex"": [""Female""], ""occupation"": [""Exec-managerial""], ""income"": ["">50K""], ""workclass"": [""Private"", ""Self-emp-inc""]}",observed,248.0,273.99256912900296
+hide_6,0,3,"{""age"": [""<= 22""], ""workclass"": [""Never-worked"", ""Without-pay""], ""hours-per-week"": [""<= 24""]}",observed,5.0,0.32523582046113897
+hide_6,0,4,"{""occupation"": [""Armed-Forces"", ""Protective-serv""], ""workclass"": [""Federal-gov"", ""Local-gov"", ""State-gov""], ""sex"": [""Male""]}",observed,445.0,65.57074251712486
+hide_6,0,5,"{""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Honduras"", ""Dominican-Republic""], ""education"": [""1st-4th"", ""5th-6th"", ""7th-8th"", ""9th""], ""hours-per-week"": [""35 < x <= 40"", ""40 < x <= 48""]}",observed,320.0,29.424015041358103
+hide_6,0,6,"{""age"": [""> 58""], ""marital-status"": [""Widowed""], ""sex"": [""Female""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,330.0,8.969951208220422
+hide_6,0,7,"{""age"": [""<= 22"", ""22 < x <= 26""], ""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Wife""]}",observed,195.0,186.23801070549223
+hide_6,0,8,"{""race"": [""Black""], ""workclass"": [""Federal-gov"", ""State-gov"", ""Local-gov""], ""occupation"": [""Adm-clerical"", ""Prof-specialty"", ""Tech-support""]}",observed,357.0,133.30412252348282
+hide_6,0,9,"{""native-country"": [""India"", ""China"", ""Philippines"", ""Taiwan"", ""Japan"", ""Vietnam"", ""Hong""], ""occupation"": [""Prof-specialty"", ""Tech-support""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate""]}",observed,123.0,23.568304882863178
+hide_6,0,10,"{""workclass"": [""Self-emp-not-inc"", ""Self-emp-inc""], ""sex"": [""Female""], ""hours-per-week"": [""48 < x <= 55"", ""> 55""]}",observed,169.0,287.3170126990578
+hide_6,1,1,"{""relationship"": [""Husband""], ""age"": [""30 < x <= 33""]}",selected,0.0,689.2197610026232
+hide_6,1,2,"{""relationship"": [""Husband""], ""sex"": [""Female""]}",contradiction,,
+hide_6,1,3,"{""relationship"": [""Wife""], ""sex"": [""Male""]}",contradiction,,
+hide_6,1,4,"{""workclass"": [""Never-worked""], ""age"": [""<= 22""], ""hours-per-week"": [""<= 24""]}",observed,3.0,0.1300943281844556
+hide_6,1,5,"{""workclass"": [""Without-pay""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""], ""age"": [""> 58""]}",observed,4.0,0.3199004299321638
+hide_6,1,6,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,6.0,2.419054533827336
+hide_6,1,7,"{""marital-status"": [""Married-spouse-absent""], ""relationship"": [""Husband""], ""sex"": [""Male""]}",contradiction,,
+hide_6,1,8,"{""workclass"": [""?""], ""hours-per-week"": [""40 < x <= 48"", ""48 < x <= 55"", ""> 55""]}",observed,257.0,647.4620174346201
+hide_6,1,9,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Philippines""]}",observed,37.0,1.932526408603136
+hide_6,1,10,"{""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Own-child"", ""Other-relative""], ""age"": [""<= 22"", ""22 < x <= 26""]}",observed,82.0,724.6826041568238
+hide_6,2,1,"{""age"": [""30 < x <= 33""], ""relationship"": [""Husband""], ""marital-status"": [""Married-civ-spouse""]}",selected,0.0,302.3428728215847
+hide_6,2,2,"{""relationship"": [""Husband""], ""marital-status"": [""Married-spouse-absent""]}",contradiction,,
+hide_6,2,3,"{""relationship"": [""Husband""], ""sex"": [""Female""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_6,2,4,"{""relationship"": [""Wife""], ""sex"": [""Male""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_6,2,5,"{""workclass"": [""Never-worked""], ""age"": [""<= 22""], ""hours-per-week"": [""<= 24""]}",observed,3.0,0.1300943281844556
+hide_6,2,6,"{""workclass"": [""Without-pay""], ""age"": [""> 58"", ""51 < x <= 58""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""]}",observed,4.0,0.6199102276475298
+hide_6,2,7,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,6.0,2.419054533827336
+hide_6,2,8,"{""marital-status"": [""Married-AF-spouse""], ""relationship"": [""Wife""], ""sex"": [""Female""]}",observed,21.0,0.5217240964967627
+hide_6,2,9,"{""education"": [""Preschool"", ""1st-4th"", ""5th-6th"", ""7th-8th""], ""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala""], ""workclass"": [""Private""]}",observed,338.0,22.841054523870746
+hide_6,2,10,"{""relationship"": [""Husband""], ""marital-status"": [""Separated""], ""income"": [""<=50K""]}",contradiction,,
+hide_7,0,1,"{""workclass"": [""Never-worked""], ""age"": [""<= 22"", ""22 < x <= 26""]}",observed,9.0,2.28767522590561
+hide_7,0,2,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,6.0,2.8184277043831902
+hide_7,0,3,"{""workclass"": [""Without-pay""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35"", ""35 < x <= 40""]}",observed,11.0,10.230383973288815
+hide_7,0,4,"{""relationship"": [""Wife""], ""sex"": [""Male""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_7,0,5,"{""relationship"": [""Husband""], ""sex"": [""Female""], ""marital-status"": [""Married-civ-spouse""]}",contradiction,,
+hide_7,0,6,"{""occupation"": [""Priv-house-serv""], ""sex"": [""Female""], ""native-country"": [""Mexico"", ""El-Salvador"", ""Guatemala"", ""Philippines"", ""Jamaica""]}",observed,36.0,1.926954488083677
+hide_7,0,7,"{""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Own-child"", ""Other-relative""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30""]}",observed,142.0,1121.3533888671202
+hide_7,0,8,"{""marital-status"": [""Widowed"", ""Divorced""], ""relationship"": [""Own-child""], ""age"": [""45 < x <= 51"", ""51 < x <= 58"", ""> 58""]}",observed,67.0,264.0339856021227
+hide_7,0,9,"{""workclass"": [""?""], ""income"": ["">50K""], ""capital-gain"": [""7298.5 < x <= 13550.5"", ""> 13550.5""]}",observed,30.0,17.108410965863985
+hide_7,0,10,"{""marital-status"": [""Married-AF-spouse""], ""occupation"": [""Armed-Forces""], ""relationship"": [""Husband"", ""Wife""]}",defer,0.0,0.003930787178325508
+hide_7,1,1,"{""sex"": [""Female""], ""income"": ["">50K""], ""occupation"": [""Exec-managerial"", ""Prof-specialty""], ""age"": [""37 < x <= 41"", ""41 < x <= 45"", ""45 < x <= 51"", ""51 < x <= 58""]}",observed,320.0,264.544438299202
+hide_7,1,2,"{""relationship"": [""Wife""], ""income"": ["">50K""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,203.0,169.1927302438756
+hide_7,1,3,"{""workclass"": [""Never-worked"", ""Without-pay""], ""age"": [""<= 22"", ""22 < x <= 26""], ""hours-per-week"": [""<= 24""]}",observed,5.0,0.5771656011554213
+hide_7,1,4,"{""occupation"": [""Armed-Forces"", ""Protective-serv""], ""sex"": [""Male""], ""marital-status"": [""Married-civ-spouse"", ""Married-AF-spouse""]}",observed,461.0,247.4085302029578
+hide_7,1,5,"{""age"": [""> 58""], ""hours-per-week"": [""<= 24"", ""24 < x <= 35""], ""workclass"": [""?""], ""income"": [""<=50K""]}",observed,318.0,34.970546076297076
+hide_7,1,6,"{""sex"": [""Female""], ""occupation"": [""Craft-repair"", ""Transport-moving"", ""Machine-op-inspct""], ""hours-per-week"": [""40 < x <= 48"", ""48 < x <= 55"", ""> 55""]}",observed,117.0,790.9036766955521
+hide_7,1,7,"{""marital-status"": [""Widowed""], ""sex"": [""Male""], ""age"": [""> 58""]}",observed,123.0,70.91370596867993
+hide_7,1,8,"{""native-country"": [""Mexico"", ""Guatemala"", ""El-Salvador"", ""Honduras"", ""Nicaragua""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate"", ""Prof-school""]}",observed,59.0,238.37952142459656
+hide_7,1,9,"{""relationship"": [""Own-child""], ""age"": [""33 < x <= 37"", ""37 < x <= 41"", ""41 < x <= 45"", ""45 < x <= 51"", ""51 < x <= 58"", ""> 58""], ""marital-status"": [""Never-married""]}",observed,448.0,1159.458597357522
+hide_7,1,10,"{""race"": [""Black""], ""marital-status"": [""Married-civ-spouse""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate"", ""Prof-school""], ""income"": ["">50K""]}",observed,114.0,97.13733178200796
+hide_7,2,1,"{""relationship"": [""Husband""], ""sex"": [""Female""]}",contradiction,,
+hide_7,2,2,"{""relationship"": [""Wife""], ""sex"": [""Male""]}",contradiction,,
+hide_7,2,3,"{""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Own-child""], ""age"": [""<= 22"", ""22 < x <= 26""]}",observed,39.0,641.706813510993
+hide_7,2,4,"{""marital-status"": [""Married-civ-spouse""], ""relationship"": [""Other-relative"", ""Not-in-family""]}",observed,165.0,4917.670721043008
+hide_7,2,5,"{""marital-status"": [""Separated"", ""Widowed"", ""Divorced""], ""relationship"": [""Wife""]}",contradiction,,
+hide_7,2,6,"{""workclass"": [""Never-worked"", ""Without-pay""], ""age"": [""<= 22"", ""22 < x <= 26""], ""hours-per-week"": [""<= 24""]}",observed,5.0,0.5771656011554213
+hide_7,2,7,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,6.0,2.8184277043831902
+hide_7,2,8,"{""workclass"": [""?""], ""occupation"": [""Adm-clerical"", ""Sales"", ""Craft-repair"", ""Other-service""]}",contradiction,,
+hide_7,2,9,"{""age"": [""> 58""], ""hours-per-week"": [""<= 24""], ""income"": ["">50K""], ""capital-gain"": [""0.5 < x <= 3411.5"", ""3411.5 < x <= 7298.5"", ""7298.5 < x <= 13550.5"", ""> 13550.5""]}",observed,31.0,7.044362338843263
+hide_7,2,10,"{""education"": [""Doctorate"", ""Prof-school"", ""Masters""], ""age"": [""<= 22"", ""22 < x <= 26""], ""income"": ["">50K""]}",observed,12.0,161.39249551441824
+hide_9,0,1,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""]}",selected,0.0,613.3824312333629
+hide_9,0,2,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""hours-per-week"": [""40 < x <= 48"", ""48 < x <= 55"", ""> 55""]}",candidate,0.0,175.21913767909567
+hide_9,0,3,"{""age"": [""41 < x <= 45""], ""marital-status"": [""Married-civ-spouse""], ""income"": ["">50K""]}",observed,106.0,158.02282478727938
+hide_9,0,4,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""occupation"": [""Exec-managerial"", ""Prof-specialty""]}",candidate,0.0,150.31506219948022
+hide_9,0,5,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""education"": [""HS-grad"", ""Some-college""], ""income"": [""<=50K""]}",candidate,0.0,261.6087084136649
+hide_9,0,6,"{""age"": [""41 < x <= 45""], ""relationship"": [""Wife""], ""marital-status"": [""Married-civ-spouse""]}",observed,184.0,35.26396089998684
+hide_9,0,7,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""workclass"": [""Private""]}",candidate,0.0,427.7728514667454
+hide_9,0,8,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""race"": [""Black"", ""Asian-Pac-Islander"", ""Amer-Indian-Eskimo"", ""Other""]}",candidate,0.0,89.58870066574244
+hide_9,0,9,"{""workclass"": [""Never-worked"", ""Without-pay""], ""age"": [""<= 22"", ""22 < x <= 26""]}",observed,13.0,5.803151300045711
+hide_9,0,10,"{""occupation"": [""Armed-Forces""], ""sex"": [""Male""], ""age"": [""<= 22"", ""22 < x <= 26"", ""26 < x <= 30"", ""30 < x <= 33""]}",observed,6.0,2.7643412742843227
+hide_9,1,1,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""]}",selected,0.0,613.3824312333629
+hide_9,1,2,"{""age"": [""41 < x <= 45""], ""marital-status"": [""Married-civ-spouse""], ""sex"": [""Male""]}",observed,4.0,461.22448860300676
+hide_9,1,3,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""income"": ["">50K""]}",candidate,0.0,137.17032832050438
+hide_9,1,4,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""hours-per-week"": [""40 < x <= 48"", ""48 < x <= 55"", ""> 55""]}",candidate,0.0,175.21913767909567
+hide_9,1,5,"{""workclass"": [""Private""], ""occupation"": [""?""]}",contradiction,,
+hide_9,1,6,"{""workclass"": [""Self-emp-not-inc"", ""Local-gov"", ""State-gov"", ""Federal-gov""], ""occupation"": [""?""]}",contradiction,,
+hide_9,1,7,"{""age"": [""41 < x <= 45""], ""marital-status"": [""Married-civ-spouse""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate"", ""Prof-school""]}",observed,62.0,171.2088101669081
+hide_9,1,8,"{""age"": [""41 < x <= 45""], ""occupation"": [""Exec-managerial"", ""Prof-specialty""], ""relationship"": [""Husband""]}",candidate,0.0,150.31506219948022
+hide_9,1,9,"{""age"": [""41 < x <= 45""], ""workclass"": [""Self-emp-inc"", ""Self-emp-not-inc""], ""sex"": [""Male""]}",observed,101.0,117.86367749992489
+hide_9,1,10,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""workclass"": [""Private""], ""education"": [""HS-grad"", ""Some-college""]}",candidate,0.0,234.99844393313106
+hide_9,2,1,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""]}",selected,0.0,613.3824312333629
+hide_9,2,2,"{""age"": [""41 < x <= 45""], ""marital-status"": [""Married-civ-spouse""], ""income"": ["">50K""]}",observed,106.0,158.02282478727938
+hide_9,2,3,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""hours-per-week"": [""40 < x <= 48"", ""48 < x <= 55"", ""> 55""]}",candidate,0.0,175.21913767909567
+hide_9,2,4,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""education"": [""Bachelors"", ""Masters"", ""Doctorate"", ""Prof-school""]}",candidate,0.0,148.6163073819965
+hide_9,2,5,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""occupation"": [""Craft-repair"", ""Transport-moving"", ""Machine-op-inspct""]}",candidate,0.0,142.57995531210298
+hide_9,2,6,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""workclass"": [""Private""]}",candidate,0.0,427.7728514667454
+hide_9,2,7,"{""age"": [""41 < x <= 45""], ""marital-status"": [""Married-civ-spouse""], ""sex"": [""Male""], ""education"": [""HS-grad"", ""Some-college""]}",observed,1.0,253.37521246129526
+hide_9,2,8,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""workclass"": [""Self-emp-not-inc"", ""Self-emp-inc""]}",candidate,0.0,67.45540974279945
+hide_9,2,9,"{""age"": [""41 < x <= 45""], ""relationship"": [""Husband""], ""income"": [""<=50K""]}",candidate,0.0,476.2121029128585
+hide_9,2,10,"{""age"": [""41 < x <= 45""], ""relationship"": [""Wife""], ""marital-status"": [""Married-civ-spouse""]}",observed,184.0,35.26396089998684
