@@ -7,3 +7,14 @@ __pycache__/
 build/
 dist/
 work/
+.env.*
+*.log
+data/default.xls
+*/tables/
+*/points.csv
+adult/*.csv
+credit/*.csv
+credit/cards.json
+adult/orders*.json
+adult/*.png
+credit/*.png

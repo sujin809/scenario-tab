@@ -1,0 +1,104 @@
+{
+  "name": "UCI Adult (1994 US Census extract)",
+  "description": "One row per adult person from the 1994 US Current Population Survey. Cross-sectional; demographic, education, work and income attributes.",
+  "target": "income",
+  "drop": [
+    "fnlwgt",
+    "education-num"
+  ],
+  "raw_columns": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "education-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country",
+    "income"
+  ],
+  "missing_token": "?",
+  "columns": {
+    "age": {
+      "description": "Age of the person",
+      "unit": "years",
+      "domain": [
+        0,
+        120
+      ]
+    },
+    "workclass": {
+      "description": "Employer type (private, government level, self-employed, unpaid)"
+    },
+    "education": {
+      "description": "Highest education level attained"
+    },
+    "marital-status": {
+      "description": "Marital status"
+    },
+    "occupation": {
+      "description": "Occupation group"
+    },
+    "relationship": {
+      "description": "Role of the person within the household relative to the household head"
+    },
+    "race": {
+      "description": "Race category as recorded by the survey"
+    },
+    "sex": {
+      "description": "Sex as recorded by the survey"
+    },
+    "capital-gain": {
+      "description": "Capital gains in the year",
+      "unit": "USD",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "capital-loss": {
+      "description": "Capital losses in the year",
+      "unit": "USD",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "hours-per-week": {
+      "description": "Usual hours worked per week",
+      "unit": "hours",
+      "domain": [
+        0,
+        168
+      ]
+    },
+    "native-country": {
+      "description": "Country of birth"
+    },
+    "income": {
+      "description": "Annual income class",
+      "categories": [
+        "<=50K",
+        ">50K"
+      ]
+    }
+  },
+  "rules": [
+    "relationship == 'Wife' and sex != 'Female'",
+    "relationship == 'Husband' and sex != 'Male'",
+    "relationship in ['Husband', 'Wife'] and `marital-status` not in ['Married-civ-spouse', 'Married-AF-spouse']",
+    "relationship == 'Unmarried' and `marital-status` in ['Married-civ-spouse', 'Married-AF-spouse']",
+    "workclass in ['?', 'Never-worked'] and occupation != '?'",
+    "workclass not in ['?', 'Never-worked'] and occupation == '?'",
+    "`capital-gain` > 0 and `capital-loss` > 0"
+  ],
+  "file": "data/adult/adult-all.csv",
+  "format": "csv_noheader",
+  "n_train": 39073
+}
