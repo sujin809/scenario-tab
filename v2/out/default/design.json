@@ -1,0 +1,222 @@
+{
+  "axis": "AGE",
+  "cut": 49,
+  "high": 57,
+  "group": "MARRIAGE",
+  "groups": [
+    "married",
+    "single"
+  ],
+  "core": "LIMIT_BAL",
+  "target": "default",
+  "windows": {
+    "10": 0.19640321733824434,
+    "15": 0.2819420710187209,
+    "20": 0.40547444850933123
+  },
+  "window": 10,
+  "type1": [
+    {
+      "uid": "s1",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s2",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "paid in full"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "paid in full"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s3",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "no consumption"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "no consumption"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s4",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "1 month(s) delay"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "2 month(s) delay"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s5",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "2 month(s) delay"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "2 month(s) delay"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s6",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "1 month(s) delay"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "no consumption"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s7",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "2 month(s) delay"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s8",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "paid in full"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s9",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "1 month(s) delay"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "paid in full"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s10",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "paid in full"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s11",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "paid in full"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "2 month(s) delay"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s12",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "3 month(s) delay"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "2 month(s) delay"
+          ]
+        }
+      }
+    }
+  ],
+  "type2": [
+    {
+      "LIMIT_BAL": 100000,
+      "PAY_3": "paid in full",
+      "PAY_6": "2 month(s) delay"
+    },
+    {
+      "LIMIT_BAL": 100000,
+      "PAY_0": "2 month(s) delay",
+      "PAY_4": "paid in full"
+    },
+    {
+      "PAY_2": "paid in full",
+      "PAY_5": "2 month(s) delay",
+      "PAY_AMT3": 1000
+    }
+  ],
+  "pair_support": [
+    104,
+    97,
+    70
+  ]
+}

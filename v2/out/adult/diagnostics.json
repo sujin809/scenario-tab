@@ -1,0 +1,11 @@
+{
+  "coverage": {
+    "1-2": 0.0494,
+    "2-1": 0.1056,
+    "2-3": 0.0253,
+    "3-2": 0.0141
+  },
+  "adjacent": [],
+  "test_unseen": null,
+  "tail_unseen": null
+}

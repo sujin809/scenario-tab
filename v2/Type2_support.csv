@@ -1,0 +1,7 @@
+dataset,scenario,condition,single_min,pair_min,train,test
+adult,1,"{""education"": ""11th"", ""relationship"": ""Husband"", ""hours-per-week"": 20}",1213,99,0,3
+adult,2,"{""occupation"": ""Craft-repair"", ""race"": ""Asian-Pac-Islander"", ""hours-per-week"": 50}",1136,77,0,1
+adult,3,"{""education"": ""Assoc-acdm"", ""occupation"": ""Other-service"", ""hours-per-week"": 45}",1236,73,0,0
+default,1,"{""LIMIT_BAL"": 100000, ""PAY_3"": ""paid in full"", ""PAY_6"": ""2 month(s) delay""}",759,104,0,1
+default,2,"{""LIMIT_BAL"": 100000, ""PAY_0"": ""2 month(s) delay"", ""PAY_4"": ""paid in full""}",759,97,0,1
+default,3,"{""PAY_2"": ""paid in full"", ""PAY_5"": ""2 month(s) delay"", ""PAY_AMT3"": 1000}",798,70,0,0

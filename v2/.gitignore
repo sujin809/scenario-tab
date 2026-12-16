@@ -1,0 +1,14 @@
+lib/
+tab-ddpm/
+out/*/tables/
+*.log
+*.long
+*.eval
+*.ddpm
+*.maplog
+*.tvae
+preview.png
+out/*/small.png
+
+*.zip
+out/*/mixed.csv
