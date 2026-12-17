@@ -1,0 +1,66 @@
+[
+  {
+    "conditions": {
+      "Region": "2",
+      "Browser": "4",
+      "ProductRelated": 1
+    },
+    "reason": "Region 2 with browser 4 and 1 product",
+    "stats": {
+      "support": 0,
+      "pairs": [
+        37,
+        42,
+        31
+      ],
+      "min_single": 500
+    },
+    "origin": "LLM",
+    "uid": "T2_0_13",
+    "response": "T2_0.response.json",
+    "index": 13,
+    "sha256": "7273d8cb1cada23ef1db205e887f981a9d925a20b30aead5e575d3507dbc88e3"
+  },
+  {
+    "conditions": {
+      "Month": "Oct",
+      "Browser": "4",
+      "Region": "6"
+    },
+    "stats": {
+      "support": 0,
+      "pairs": [
+        21,
+        25,
+        28
+      ],
+      "min_single": 384
+    },
+    "origin": "LLM",
+    "uid": "graph0_0",
+    "response": "graph0.response.json",
+    "index": 0,
+    "sha256": "62c794caf0926f6fbaab68104677a1b94e90847081f1a03ae0c7086e55657485"
+  },
+  {
+    "conditions": {
+      "Informational": 1,
+      "Month": "Oct",
+      "Region": "7"
+    },
+    "stats": {
+      "support": 0,
+      "pairs": [
+        30,
+        38,
+        27
+      ],
+      "min_single": 384
+    },
+    "origin": "LLM",
+    "uid": "graph0_12",
+    "response": "graph0.response.json",
+    "index": 12,
+    "sha256": "62c794caf0926f6fbaab68104677a1b94e90847081f1a03ae0c7086e55657485"
+  }
+]

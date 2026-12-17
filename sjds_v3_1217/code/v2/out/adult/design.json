@@ -1,0 +1,222 @@
+{
+  "axis": "age",
+  "cut": 58,
+  "high": 66,
+  "group": "marital-status",
+  "groups": [
+    "Married-civ-spouse",
+    "Divorced"
+  ],
+  "core": "hours-per-week",
+  "target": "income",
+  "windows": {
+    "10": 0.13442463934769672,
+    "15": 0.146686331620164,
+    "20": 0.16160776717289288
+  },
+  "window": 10,
+  "type1": [
+    {
+      "uid": "s1",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Married-civ-spouse"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Husband"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s2",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Never-married"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Not-in-family"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s3",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Never-married"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Own-child"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s4",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Divorced"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Not-in-family"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s5",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Divorced"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Unmarried"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s6",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Married-civ-spouse"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Wife"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s7",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Never-married"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Unmarried"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s8",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Never-married"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Other-relative"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s9",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Separated"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Unmarried"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s10",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Separated"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Not-in-family"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s11",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Divorced"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Own-child"
+          ]
+        }
+      }
+    },
+    {
+      "uid": "s12",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Widowed"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Unmarried"
+          ]
+        }
+      }
+    }
+  ],
+  "type2": [
+    {
+      "education": "11th",
+      "relationship": "Husband",
+      "hours-per-week": 20
+    },
+    {
+      "occupation": "Craft-repair",
+      "race": "Asian-Pac-Islander",
+      "hours-per-week": 50
+    },
+    {
+      "education": "Assoc-acdm",
+      "occupation": "Other-service",
+      "hours-per-week": 45
+    }
+  ],
+  "pair_support": [
+    99,
+    77,
+    73
+  ]
+}

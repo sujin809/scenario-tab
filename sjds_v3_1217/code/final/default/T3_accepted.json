@@ -1,0 +1,54 @@
+[
+  {
+    "conditions": {
+      "SEX": "female"
+    },
+    "axis": "AGE",
+    "range": [
+      50,
+      57
+    ],
+    "core": "LIMIT_BAL",
+    "shifts": [
+      {
+        "variable": "LIMIT_BAL",
+        "direction": 1,
+        "reason": "Among females, credit limit tends to increase with age due to longer credit history and stable income, suggesting a positive departure from statistical extrapolation of LIMIT_BAL beyond age 49."
+      }
+    ],
+    "stats": {
+      "boundary_support": 2935
+    },
+    "origin": "LLM",
+    "uid": "T3_0_0",
+    "response": "T3_0.response.json",
+    "index": 0,
+    "sha256": "9e1f4220e5cfb49a5e23825174025d241bbe52c45f07d2cc28cde2b1b0fa3232"
+  },
+  {
+    "conditions": {
+      "SEX": "male"
+    },
+    "axis": "AGE",
+    "range": [
+      50,
+      57
+    ],
+    "core": "LIMIT_BAL",
+    "shifts": [
+      {
+        "variable": "LIMIT_BAL",
+        "direction": -1,
+        "reason": "For males, credit limits may plateau or slightly decrease after 49 due to risk aversion or approaching retirement, indicating a negative residual departure from statistical extrapolation of LIMIT_BAL beyond age 49."
+      }
+    ],
+    "stats": {
+      "boundary_support": 2229
+    },
+    "origin": "LLM",
+    "uid": "T3_0_1",
+    "response": "T3_0.response.json",
+    "index": 1,
+    "sha256": "9e1f4220e5cfb49a5e23825174025d241bbe52c45f07d2cc28cde2b1b0fa3232"
+  }
+]

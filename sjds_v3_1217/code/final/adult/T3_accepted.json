@@ -1,0 +1,54 @@
+[
+  {
+    "conditions": {
+      "workclass": "Private"
+    },
+    "axis": "age",
+    "range": [
+      59,
+      66
+    ],
+    "core": "hours-per-week",
+    "shifts": [
+      {
+        "variable": "hours-per-week",
+        "direction": 1,
+        "reason": "Private sector employees often maintain or increase work hours with age to sustain income, reflecting positive residual departure from statistical extrapolation of hours decline."
+      }
+    ],
+    "stats": {
+      "boundary_support": 3386
+    },
+    "origin": "LLM",
+    "uid": "T3_0_0",
+    "response": "T3_0.response.json",
+    "index": 0,
+    "sha256": "423a30cf95c8128e1b63207b7e0514bda390a2b51e684ad65c853e9723dfc771"
+  },
+  {
+    "conditions": {
+      "workclass": "Self-emp-not-inc"
+    },
+    "axis": "age",
+    "range": [
+      59,
+      66
+    ],
+    "core": "hours-per-week",
+    "shifts": [
+      {
+        "variable": "hours-per-week",
+        "direction": -1,
+        "reason": "Self-employed not incorporated individuals may reduce hours as they age due to health or scaling down business, causing a negative residual departure from statistical extrapolation."
+      }
+    ],
+    "stats": {
+      "boundary_support": 636
+    },
+    "origin": "LLM",
+    "uid": "T3_0_1",
+    "response": "T3_0.response.json",
+    "index": 1,
+    "sha256": "423a30cf95c8128e1b63207b7e0514bda390a2b51e684ad65c853e9723dfc771"
+  }
+]

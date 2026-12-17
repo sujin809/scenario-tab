@@ -1,0 +1,46 @@
+[
+  {
+    "conditions": {
+      "PAY_2": "paid in full",
+      "PAY_5": "2 month(s) delay",
+      "PAY_AMT3": 1000
+    },
+    "stats": {
+      "support": 0,
+      "pairs": [
+        79,
+        74,
+        70
+      ],
+      "min_single": 798
+    },
+    "origin": "LLM",
+    "uid": "family0_19_9",
+    "option": 9,
+    "response": "family0.response.json",
+    "index": 19,
+    "sha256": "e3afb6361c84ec601fc6c5f4466231a0d31e7021a928d0b8a625d79814be070f"
+  },
+  {
+    "conditions": {
+      "PAY_0": "2 month(s) delay",
+      "PAY_4": "paid in full",
+      "LIMIT_BAL": 100000
+    },
+    "stats": {
+      "support": 0,
+      "pairs": [
+        97,
+        121,
+        113
+      ],
+      "min_single": 759
+    },
+    "origin": "LLM",
+    "uid": "conditional0_17_6",
+    "option": 6,
+    "response": "conditional0.response.json",
+    "index": 17,
+    "sha256": "37aedc61fbb81202f278d37600851ab645aaa4f1ba064e21b531eb8c6aaf3d78"
+  }
+]

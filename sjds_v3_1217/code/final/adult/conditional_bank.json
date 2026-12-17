@@ -1,0 +1,45 @@
+[
+  {
+    "conditions": {
+      "education": "Bachelors",
+      "marital-status": "Separated",
+      "occupation": "Handlers-cleaners"
+    },
+    "stats": {
+      "support": 0,
+      "pairs": [
+        103,
+        60,
+        52
+      ],
+      "min_single": 1174
+    },
+    "origin": "LLM",
+    "uid": "graph1_31",
+    "response": "graph1.response.json",
+    "index": 31,
+    "sha256": "ad87b45fe5a58ef6f390cb34f0ad0e915ef725a102e2154ccd8bd706cccbc708"
+  },
+  {
+    "conditions": {
+      "workclass": "Self-emp-not-inc",
+      "hours-per-week": 45,
+      "relationship": "Wife"
+    },
+    "stats": {
+      "support": 0,
+      "pairs": [
+        159,
+        128,
+        67
+      ],
+      "min_single": 1742
+    },
+    "origin": "LLM",
+    "uid": "family0_34_10",
+    "option": 10,
+    "response": "family0.response.json",
+    "index": 34,
+    "sha256": "3d3609a30225fd941a1b3ae97e85e171f1270ea7526aabb325c1e190c3e9e560"
+  }
+]

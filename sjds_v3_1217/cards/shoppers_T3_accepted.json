@@ -1,0 +1,54 @@
+[
+  {
+    "conditions": {
+      "Informational": 0
+    },
+    "axis": "Administrative",
+    "range": [
+      8,
+      15
+    ],
+    "core": "Administrative_Duration",
+    "shifts": [
+      {
+        "variable": "Administrative_Duration",
+        "direction": 1,
+        "reason": "For sessions with zero informational pages visited, users spending more time on administrative pages beyond observed maximum likely increases complexity or engagement, leading to higher revenue than statistical extrapolation predicts."
+      }
+    ],
+    "stats": {
+      "boundary_support": 7407
+    },
+    "origin": "LLM",
+    "uid": "T3_0_0",
+    "response": "T3_0.response.json",
+    "index": 0,
+    "sha256": "badf9502d2fd91de36f7aa2315805e0e7435fe4434189458c66f67acc2cc1b09"
+  },
+  {
+    "conditions": {
+      "Informational": 1
+    },
+    "axis": "Administrative",
+    "range": [
+      8,
+      15
+    ],
+    "core": "Administrative_Duration",
+    "shifts": [
+      {
+        "variable": "Administrative_Duration",
+        "direction": -1,
+        "reason": "For sessions with one informational page visited, additional administrative page visits with longer durations may reflect user confusion or inefficiency, causing revenue to be lower than statistical extrapolation suggests."
+      }
+    ],
+    "stats": {
+      "boundary_support": 688
+    },
+    "origin": "LLM",
+    "uid": "T3_0_1",
+    "response": "T3_0.response.json",
+    "index": 1,
+    "sha256": "badf9502d2fd91de36f7aa2315805e0e7435fe4434189458c66f67acc2cc1b09"
+  }
+]

@@ -1,0 +1,1323 @@
+{
+  "path": "../scenario-tab-1215/responses/1215/type1_default_gpt41mini.json",
+  "sha256": "756a5e25b5cf515b3bfda6ad64575cdc492289f00cf7ed8887003aba3552ef90",
+  "scenarios": [
+    {
+      "id": "S9",
+      "name": "Multiple months delay in repayment",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "3 month(s) delay",
+            "4 month(s) delay"
+          ]
+        }
+      },
+      "description": "Cardholders delayed repayment 3 to 4 months in September",
+      "expected_share": 0.014,
+      "uid": "r2_S9",
+      "n": 284,
+      "type": 1,
+      "response": 2,
+      "index": 8,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S12",
+      "name": "Young Single High School Education",
+      "conditions": {
+        "AGE": {
+          "range": [
+            21,
+            30
+          ]
+        },
+        "MARRIAGE": {
+          "in": [
+            "single"
+          ]
+        },
+        "EDUCATION": {
+          "in": [
+            "high school"
+          ]
+        }
+      },
+      "description": "Single young card holders with high school education.",
+      "expected_share": 0.055,
+      "uid": "r1_S12",
+      "n": 613,
+      "type": 1,
+      "response": 1,
+      "index": 11,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S3",
+      "name": "High Credit Limit Revolving Male Customers",
+      "conditions": {
+        "SEX": {
+          "in": [
+            "male"
+          ]
+        },
+        "LIMIT_BAL": {
+          "range": [
+            300000,
+            800000
+          ]
+        },
+        "PAY_0": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        }
+      },
+      "description": "Male card holders with high credit limits and minimum monthly repayments in September.",
+      "expected_share": 0.08,
+      "uid": "r1_S3",
+      "n": 618,
+      "type": 1,
+      "response": 1,
+      "index": 2,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S6",
+      "name": "High school educated young adults",
+      "conditions": {
+        "EDUCATION": {
+          "in": [
+            "high school"
+          ]
+        },
+        "AGE": {
+          "range": [
+            21,
+            30
+          ]
+        }
+      },
+      "description": "Young adults aged 21-30 with high school education",
+      "expected_share": 0.06,
+      "uid": "r0_S6",
+      "n": 860,
+      "type": 1,
+      "response": 0,
+      "index": 5,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S1",
+      "name": "Young females with low credit limits",
+      "conditions": {
+        "SEX": {
+          "in": [
+            "female"
+          ]
+        },
+        "AGE": {
+          "range": [
+            21,
+            30
+          ]
+        },
+        "LIMIT_BAL": {
+          "range": [
+            10000,
+            40000
+          ]
+        }
+      },
+      "description": "Female card holders aged 21-30 having credit limits below 40,000 NT dollars",
+      "expected_share": 0.1,
+      "uid": "r0_S1",
+      "n": 943,
+      "type": 1,
+      "response": 0,
+      "index": 0,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S9",
+      "name": "Minimum Payment Delay 2 to 3 Months",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "2 month(s) delay",
+            "3 month(s) delay"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "2 month(s) delay",
+            "3 month(s) delay"
+          ]
+        }
+      },
+      "description": "Card holders with 2 to 3 months payment delay in September and August.",
+      "expected_share": 0.05,
+      "uid": "r1_S9",
+      "n": 1414,
+      "type": 1,
+      "response": 1,
+      "index": 8,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S3",
+      "name": "High credit limit male cardholders",
+      "conditions": {
+        "SEX": {
+          "in": [
+            "male"
+          ]
+        },
+        "LIMIT_BAL": {
+          "range": [
+            300000,
+            800000
+          ]
+        }
+      },
+      "description": "Male cardholders with credit limit above 300,000 NT dollars",
+      "expected_share": 0.1,
+      "uid": "r2_S3",
+      "n": 1485,
+      "type": 1,
+      "response": 2,
+      "index": 2,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S7",
+      "name": "No Consumption Payment Status in Two Months",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "no consumption"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "no consumption"
+          ]
+        }
+      },
+      "description": "Card holders with no consumption reported in September and August.",
+      "expected_share": 0.06,
+      "uid": "r1_S7",
+      "n": 1869,
+      "type": 1,
+      "response": 1,
+      "index": 6,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S5",
+      "name": "Female graduate school with revolving credit",
+      "conditions": {
+        "SEX": {
+          "in": [
+            "female"
+          ]
+        },
+        "EDUCATION": {
+          "in": [
+            "graduate school"
+          ]
+        },
+        "PAY_0": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        }
+      },
+      "description": "Female graduate school educated card holders making minimum payments in September",
+      "expected_share": 0.05,
+      "uid": "r0_S5",
+      "n": 1895,
+      "type": 1,
+      "response": 0,
+      "index": 4,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S7",
+      "name": "Cardholders with 2 months payment delay",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "2 month(s) delay"
+          ]
+        }
+      },
+      "description": "Card holders who delayed payment by 2 months in September 2005",
+      "expected_share": 0.09,
+      "uid": "r0_S7",
+      "n": 1923,
+      "type": 1,
+      "response": 0,
+      "index": 6,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S10",
+      "name": "Single cardholders with low credit limit",
+      "conditions": {
+        "MARRIAGE": {
+          "in": [
+            "single"
+          ]
+        },
+        "LIMIT_BAL": {
+          "range": [
+            10000,
+            40000
+          ]
+        }
+      },
+      "description": "Single cardholders with credit limits 10,000 to 40,000 NT dollars",
+      "expected_share": 0.06,
+      "uid": "r2_S10",
+      "n": 1950,
+      "type": 1,
+      "response": 2,
+      "index": 9,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S2",
+      "name": "University educated males, mid age",
+      "conditions": {
+        "SEX": {
+          "in": [
+            "male"
+          ]
+        },
+        "EDUCATION": {
+          "in": [
+            "university"
+          ]
+        },
+        "AGE": {
+          "range": [
+            31,
+            45
+          ]
+        }
+      },
+      "description": "Male university educated card holders aged between 31 and 45 years",
+      "expected_share": 0.08,
+      "uid": "r0_S2",
+      "n": 2074,
+      "type": 1,
+      "response": 0,
+      "index": 1,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S3",
+      "name": "Married cardholders with high credit limits",
+      "conditions": {
+        "MARRIAGE": {
+          "in": [
+            "married"
+          ]
+        },
+        "LIMIT_BAL": {
+          "range": [
+            250000,
+            800000
+          ]
+        }
+      },
+      "description": "Married individuals with credit limits between 250,000 and 800,000 NT dollars",
+      "expected_share": 0.07,
+      "uid": "r0_S3",
+      "n": 2580,
+      "type": 1,
+      "response": 0,
+      "index": 2,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S1",
+      "name": "Young Female University Students",
+      "conditions": {
+        "SEX": {
+          "in": [
+            "female"
+          ]
+        },
+        "EDUCATION": {
+          "in": [
+            "university"
+          ]
+        },
+        "AGE": {
+          "range": [
+            21,
+            30
+          ]
+        }
+      },
+      "description": "Female university-educated card holders aged 21 to 30 years.",
+      "expected_share": 0.12,
+      "uid": "r1_S1",
+      "n": 2867,
+      "type": 1,
+      "response": 1,
+      "index": 0,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S11",
+      "name": "Full Payment in August and September",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "paid in full"
+          ]
+        },
+        "PAY_2": {
+          "in": [
+            "paid in full"
+          ]
+        }
+      },
+      "description": "Card holders who paid their full balances both in September and August.",
+      "expected_share": 0.09,
+      "uid": "r1_S11",
+      "n": 3386,
+      "type": 1,
+      "response": 1,
+      "index": 10,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S1",
+      "name": "Middle-aged female university educated",
+      "conditions": {
+        "SEX": {
+          "in": [
+            "female"
+          ]
+        },
+        "AGE": {
+          "range": [
+            30,
+            45
+          ]
+        },
+        "EDUCATION": {
+          "in": [
+            "university"
+          ]
+        }
+      },
+      "description": "Female cardholders aged 30-45 with university education",
+      "expected_share": 0.12,
+      "uid": "r2_S1",
+      "n": 3523,
+      "type": 1,
+      "response": 2,
+      "index": 0,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S9",
+      "name": "Cardholders who paid nothing in September 2005",
+      "conditions": {
+        "PAY_AMT1": {
+          "range": [
+            0,
+            0
+          ]
+        }
+      },
+      "description": "Card holders who made no payment in September 2005",
+      "expected_share": 0.05,
+      "uid": "r0_S9",
+      "n": 3815,
+      "type": 1,
+      "response": 0,
+      "index": 8,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S12",
+      "name": "Cardholders paying in full August",
+      "conditions": {
+        "PAY_2": {
+          "in": [
+            "paid in full"
+          ]
+        }
+      },
+      "description": "Cardholders who paid their full August 2005 statement",
+      "expected_share": 0.2,
+      "uid": "r2_S12",
+      "n": 4399,
+      "type": 1,
+      "response": 2,
+      "index": 11,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S7",
+      "name": "Bill amounts median range in September",
+      "conditions": {
+        "BILL_AMT1": {
+          "range": [
+            10000,
+            40000
+          ]
+        }
+      },
+      "description": "Cardholders with bill statement September 2005 between 10,000 and 40,000 NT dollars",
+      "expected_share": 0.1,
+      "uid": "r2_S7",
+      "n": 5516,
+      "type": 1,
+      "response": 2,
+      "index": 6,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S10",
+      "name": "Single cardholders with credit limit below median",
+      "conditions": {
+        "MARRIAGE": {
+          "in": [
+            "single"
+          ]
+        },
+        "LIMIT_BAL": {
+          "range": [
+            10000,
+            140000
+          ]
+        }
+      },
+      "description": "Single card holders with credit limits up to the median value",
+      "expected_share": 0.15,
+      "uid": "r0_S10",
+      "n": 6648,
+      "type": 1,
+      "response": 0,
+      "index": 9,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S6",
+      "name": "Low Credit Limit Revolving Credit Holders",
+      "conditions": {
+        "LIMIT_BAL": {
+          "range": [
+            10000,
+            200000
+          ]
+        },
+        "PAY_0": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        }
+      },
+      "description": "Card holders with credit limits up to 200,000 NT dollars who made minimum repayments in September.",
+      "expected_share": 0.09,
+      "uid": "r1_S6",
+      "n": 7651,
+      "type": 1,
+      "response": 1,
+      "index": 5,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S8",
+      "name": "Low payment amounts in September",
+      "conditions": {
+        "PAY_AMT1": {
+          "range": [
+            0,
+            2000
+          ]
+        }
+      },
+      "description": "Cardholders who paid between 0 and 2,000 NT dollars in September 2005",
+      "expected_share": 0.3,
+      "uid": "r2_S8",
+      "n": 10466,
+      "type": 1,
+      "response": 2,
+      "index": 7,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S5",
+      "name": "Cardholders with revolving credit in September",
+      "conditions": {
+        "PAY_0": {
+          "in": [
+            "revolving credit (minimum paid)"
+          ]
+        }
+      },
+      "description": "Cardholders who made minimum payments in September 2005",
+      "expected_share": 0.49,
+      "uid": "r2_S5",
+      "n": 10747,
+      "type": 1,
+      "response": 2,
+      "index": 4,
+      "model": "openai/gpt-4.1-mini"
+    }
+  ],
+  "log": [
+    {
+      "id": "r2_S9",
+      "n": 130,
+      "support": 284,
+      "order": [
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT2",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT3",
+        "PAY_AMT6",
+        "PAY_AMT1",
+        "LIMIT_BAL",
+        "AGE",
+        "default",
+        "EDUCATION",
+        "MARRIAGE",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r1_S12",
+      "n": 276,
+      "support": 602,
+      "order": [
+        "AGE",
+        "MARRIAGE",
+        "EDUCATION",
+        "LIMIT_BAL",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_6",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "PAY_AMT2",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "default",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r1_S3",
+      "n": 282,
+      "support": 616,
+      "order": [
+        "SEX",
+        "LIMIT_BAL",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "BILL_AMT2",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "BILL_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "EDUCATION",
+        "AGE",
+        "default",
+        "MARRIAGE"
+      ]
+    },
+    {
+      "id": "r0_S6",
+      "n": 110,
+      "support": 240,
+      "order": [
+        "EDUCATION",
+        "AGE",
+        "MARRIAGE",
+        "LIMIT_BAL",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT5",
+        "PAY_AMT4",
+        "PAY_AMT3",
+        "PAY_AMT6",
+        "default",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r0_S1",
+      "n": 369,
+      "support": 806,
+      "order": [
+        "SEX",
+        "AGE",
+        "LIMIT_BAL",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT3",
+        "PAY_AMT6",
+        "default",
+        "EDUCATION",
+        "MARRIAGE"
+      ]
+    },
+    {
+      "id": "r1_S9",
+      "n": 472,
+      "support": 1032,
+      "order": [
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT3",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "AGE",
+        "EDUCATION",
+        "MARRIAGE",
+        "default",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r2_S3",
+      "n": 379,
+      "support": 827,
+      "order": [
+        "SEX",
+        "LIMIT_BAL",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT2",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "PAY_6",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "default",
+        "EDUCATION",
+        "AGE",
+        "MARRIAGE"
+      ]
+    },
+    {
+      "id": "r1_S7",
+      "n": 733,
+      "support": 1601,
+      "order": [
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT5",
+        "BILL_AMT4",
+        "BILL_AMT6",
+        "BILL_AMT3",
+        "PAY_AMT2",
+        "BILL_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT1",
+        "BILL_AMT1",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "default",
+        "AGE",
+        "MARRIAGE",
+        "EDUCATION",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r0_S5",
+      "n": 806,
+      "support": 1761,
+      "order": [
+        "SEX",
+        "EDUCATION",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT2",
+        "BILL_AMT6",
+        "BILL_AMT1",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "AGE",
+        "default",
+        "MARRIAGE"
+      ]
+    },
+    {
+      "id": "r0_S7",
+      "n": 276,
+      "support": 602,
+      "order": [
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "default",
+        "AGE",
+        "EDUCATION",
+        "MARRIAGE",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r2_S10",
+      "n": 411,
+      "support": 898,
+      "order": [
+        "MARRIAGE",
+        "LIMIT_BAL",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3",
+        "PAY_6",
+        "PAY_2",
+        "PAY_0",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT4",
+        "PAY_AMT3",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "AGE",
+        "EDUCATION",
+        "default",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r0_S2",
+      "n": 603,
+      "support": 1318,
+      "order": [
+        "SEX",
+        "EDUCATION",
+        "AGE",
+        "MARRIAGE",
+        "LIMIT_BAL",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_3",
+        "PAY_2",
+        "PAY_4",
+        "PAY_0",
+        "PAY_5",
+        "PAY_6",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT3",
+        "PAY_AMT6",
+        "default"
+      ]
+    },
+    {
+      "id": "r0_S3",
+      "n": 512,
+      "support": 1118,
+      "order": [
+        "MARRIAGE",
+        "LIMIT_BAL",
+        "SEX",
+        "EDUCATION",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT2",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "AGE",
+        "default"
+      ]
+    },
+    {
+      "id": "r1_S1",
+      "n": 844,
+      "support": 1844,
+      "order": [
+        "SEX",
+        "EDUCATION",
+        "AGE",
+        "LIMIT_BAL",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_2",
+        "PAY_0",
+        "PAY_5",
+        "PAY_6",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "default",
+        "MARRIAGE"
+      ]
+    },
+    {
+      "id": "r1_S11",
+      "n": 929,
+      "support": 2030,
+      "order": [
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "PAY_AMT2",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "BILL_AMT2",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "BILL_AMT1",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "default",
+        "AGE",
+        "MARRIAGE",
+        "EDUCATION",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r2_S1",
+      "n": 807,
+      "support": 1763,
+      "order": [
+        "SEX",
+        "AGE",
+        "EDUCATION",
+        "MARRIAGE",
+        "LIMIT_BAL",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT3",
+        "PAY_AMT6",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "default"
+      ]
+    },
+    {
+      "id": "r0_S9",
+      "n": 417,
+      "support": 912,
+      "order": [
+        "PAY_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_3",
+        "PAY_4",
+        "PAY_2",
+        "PAY_5",
+        "PAY_6",
+        "PAY_AMT2",
+        "PAY_0",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "EDUCATION",
+        "AGE",
+        "MARRIAGE",
+        "default",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r2_S12",
+      "n": 168,
+      "support": 368,
+      "order": [
+        "PAY_2",
+        "PAY_0",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "AGE",
+        "EDUCATION",
+        "MARRIAGE",
+        "default",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r2_S7",
+      "n": 387,
+      "support": 846,
+      "order": [
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_6",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "PAY_AMT2",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "default",
+        "AGE",
+        "EDUCATION",
+        "MARRIAGE",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r0_S10",
+      "n": 362,
+      "support": 790,
+      "order": [
+        "MARRIAGE",
+        "LIMIT_BAL",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT3",
+        "PAY_AMT6",
+        "PAY_6",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "AGE",
+        "EDUCATION",
+        "default",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r1_S6",
+      "n": 455,
+      "support": 995,
+      "order": [
+        "LIMIT_BAL",
+        "PAY_0",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "PAY_6",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3",
+        "PAY_2",
+        "MARRIAGE",
+        "AGE",
+        "EDUCATION",
+        "SEX",
+        "default"
+      ]
+    },
+    {
+      "id": "r2_S8",
+      "n": 69,
+      "support": 150,
+      "order": [
+        "PAY_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "PAY_2",
+        "PAY_0",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "AGE",
+        "EDUCATION",
+        "default",
+        "MARRIAGE",
+        "SEX"
+      ]
+    },
+    {
+      "id": "r2_S5",
+      "n": 142,
+      "support": 310,
+      "order": [
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT3",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT6",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT1",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "default",
+        "AGE",
+        "EDUCATION",
+        "SEX",
+        "MARRIAGE"
+      ]
+    },
+    {
+      "id": "s0",
+      "n": 61,
+      "support": 134,
+      "order": [
+        "BILL_AMT3",
+        "BILL_AMT2",
+        "BILL_AMT1",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_5",
+        "PAY_4",
+        "PAY_6",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0",
+        "PAY_AMT2",
+        "PAY_AMT1",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "LIMIT_BAL",
+        "default",
+        "AGE",
+        "EDUCATION",
+        "MARRIAGE",
+        "SEX"
+      ]
+    }
+  ]
+}

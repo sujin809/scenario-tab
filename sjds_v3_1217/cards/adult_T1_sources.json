@@ -1,0 +1,970 @@
+{
+  "path": "../scenario-tab-1215/responses/1215/type1_adult_gpt41mini.json",
+  "sha256": "6a3850bb69c4c5433e141b773684db920647a438652691a02638a04b8bbba086",
+  "scenarios": [
+    {
+      "id": "S6",
+      "name": "Asian-Pac-Islanders from Philippines",
+      "conditions": {
+        "race": {
+          "in": [
+            "Asian-Pac-Islander"
+          ]
+        },
+        "native-country": {
+          "in": [
+            "Philippines"
+          ]
+        }
+      },
+      "description": "Adults identifying as Asian-Pacific Islander born in the Philippines",
+      "expected_share": 0.005,
+      "uid": "r0_S6",
+      "n": 197,
+      "type": 1,
+      "response": 0,
+      "index": 5,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S10",
+      "name": "Government local workers in protective services",
+      "conditions": {
+        "workclass": {
+          "in": [
+            "Local-gov"
+          ]
+        },
+        "occupation": {
+          "in": [
+            "Protective-serv"
+          ]
+        }
+      },
+      "description": "Adults employed by local government in protective services",
+      "expected_share": 0.009,
+      "uid": "r0_S10",
+      "n": 331,
+      "type": 1,
+      "response": 0,
+      "index": 9,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S3",
+      "name": "Self-employed in farming-fishing",
+      "conditions": {
+        "workclass": {
+          "in": [
+            "Self-emp-not-inc"
+          ]
+        },
+        "occupation": {
+          "in": [
+            "Farming-fishing"
+          ]
+        }
+      },
+      "description": "Adults self-employed without incorporation working in farming or fishing",
+      "expected_share": 0.01,
+      "uid": "r0_S3",
+      "n": 400,
+      "type": 1,
+      "response": 0,
+      "index": 2,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S4",
+      "name": "Self-employed males in professional specialty",
+      "conditions": {
+        "sex": {
+          "in": [
+            "Male"
+          ]
+        },
+        "workclass": {
+          "in": [
+            "Self-emp-inc",
+            "Self-emp-not-inc"
+          ]
+        },
+        "occupation": {
+          "in": [
+            "Prof-specialty"
+          ]
+        }
+      },
+      "description": "Self-employed males working in professional specialty jobs",
+      "expected_share": 0.02,
+      "uid": "r2_S4",
+      "n": 440,
+      "type": 1,
+      "response": 2,
+      "index": 3,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S12",
+      "name": "High school graduates in sales",
+      "conditions": {
+        "education": {
+          "in": [
+            "HS-grad"
+          ]
+        },
+        "occupation": {
+          "in": [
+            "Sales"
+          ]
+        }
+      },
+      "description": "Adults with high school education employed in sales occupations",
+      "expected_share": 0.03,
+      "uid": "r0_S12",
+      "n": 1112,
+      "type": 1,
+      "response": 0,
+      "index": 11,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S4",
+      "name": "Bachelor degree holders in executive roles",
+      "conditions": {
+        "education": {
+          "in": [
+            "Bachelors"
+          ]
+        },
+        "occupation": {
+          "in": [
+            "Exec-managerial"
+          ]
+        }
+      },
+      "description": "Adults with bachelor\u2019s degrees working in executive or managerial positions",
+      "expected_share": 0.05,
+      "uid": "r0_S4",
+      "n": 1533,
+      "type": 1,
+      "response": 0,
+      "index": 3,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S10",
+      "name": "Unmarried females with some college",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Never-married",
+            "Separated",
+            "Widowed"
+          ]
+        },
+        "sex": {
+          "in": [
+            "Female"
+          ]
+        },
+        "education": {
+          "in": [
+            "Some-college"
+          ]
+        }
+      },
+      "description": "Unmarried females with some college education",
+      "expected_share": 0.04,
+      "uid": "r1_S10",
+      "n": 1977,
+      "type": 1,
+      "response": 1,
+      "index": 9,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S5",
+      "name": "Employees in government local level",
+      "conditions": {
+        "workclass": {
+          "in": [
+            "Local-gov"
+          ]
+        }
+      },
+      "description": "Adults working in local government roles",
+      "expected_share": 0.064,
+      "uid": "r2_S5",
+      "n": 2258,
+      "type": 1,
+      "response": 2,
+      "index": 4,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S11",
+      "name": "Females unmarried",
+      "conditions": {
+        "relationship": {
+          "in": [
+            "Unmarried"
+          ]
+        },
+        "sex": {
+          "in": [
+            "Female"
+          ]
+        }
+      },
+      "description": "Female adults with unmarried relationship roles",
+      "expected_share": 0.08,
+      "uid": "r0_S11",
+      "n": 2900,
+      "type": 1,
+      "response": 0,
+      "index": 10,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S7",
+      "name": "Never married males not in family",
+      "conditions": {
+        "relationship": {
+          "in": [
+            "Not-in-family"
+          ]
+        },
+        "marital-status": {
+          "in": [
+            "Never-married"
+          ]
+        },
+        "sex": {
+          "in": [
+            "Male"
+          ]
+        }
+      },
+      "description": "Unmarried males living alone or with no family relationship",
+      "expected_share": 0.06,
+      "uid": "r1_S7",
+      "n": 3191,
+      "type": 1,
+      "response": 1,
+      "index": 6,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S6",
+      "name": "Private sector sales workers",
+      "conditions": {
+        "workclass": {
+          "in": [
+            "Private"
+          ]
+        },
+        "occupation": {
+          "in": [
+            "Sales"
+          ]
+        }
+      },
+      "description": "Adults working in sales occupations within the private sector",
+      "expected_share": 0.07,
+      "uid": "r1_S6",
+      "n": 3272,
+      "type": 1,
+      "response": 1,
+      "index": 5,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S2",
+      "name": "Never-married young adults",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Never-married"
+          ]
+        },
+        "age": {
+          "range": [
+            17,
+            23
+          ]
+        }
+      },
+      "description": "Young adults under 23 who have never been married",
+      "expected_share": 0.05,
+      "uid": "r1_S2",
+      "n": 5212,
+      "type": 1,
+      "response": 1,
+      "index": 1,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S3",
+      "name": "High-education professional workers",
+      "conditions": {
+        "education": {
+          "in": [
+            "Bachelors",
+            "Masters",
+            "Doctorate",
+            "Prof-school"
+          ]
+        },
+        "occupation": {
+          "in": [
+            "Prof-specialty",
+            "Exec-managerial"
+          ]
+        }
+      },
+      "description": "Adults with college or higher education working in professional or executive occupations",
+      "expected_share": 0.15,
+      "uid": "r1_S3",
+      "n": 5592,
+      "type": 1,
+      "response": 1,
+      "index": 2,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S1",
+      "name": "Married husbands with high income",
+      "conditions": {
+        "relationship": {
+          "in": [
+            "Husband"
+          ]
+        },
+        "marital-status": {
+          "in": [
+            "Married-civ-spouse"
+          ]
+        },
+        "income": {
+          "in": [
+            ">50K"
+          ]
+        }
+      },
+      "description": "Male heads of household married and earning more than 50K annually",
+      "expected_share": 0.2,
+      "uid": "r1_S1",
+      "n": 6290,
+      "type": 1,
+      "response": 1,
+      "index": 0,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S8",
+      "name": "High weekly hours workers",
+      "conditions": {
+        "hours-per-week": {
+          "range": [
+            50,
+            99
+          ]
+        }
+      },
+      "description": "Adults working 50 hours or more per week",
+      "expected_share": 0.1,
+      "uid": "r1_S8",
+      "n": 7253,
+      "type": 1,
+      "response": 1,
+      "index": 7,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S9",
+      "name": "Part-time workers under 40 hours",
+      "conditions": {
+        "hours-per-week": {
+          "range": [
+            1,
+            39
+          ]
+        }
+      },
+      "description": "Adults working less than full-time hours, under 40 hours weekly",
+      "expected_share": 0.1,
+      "uid": "r0_S9",
+      "n": 7824,
+      "type": 1,
+      "response": 0,
+      "index": 8,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S1",
+      "name": "Married civ spouses working private",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Married-civ-spouse"
+          ]
+        },
+        "workclass": {
+          "in": [
+            "Private"
+          ]
+        }
+      },
+      "description": "Adults married civil spouse working in private sector",
+      "expected_share": 0.3,
+      "uid": "r0_S1",
+      "n": 10615,
+      "type": 1,
+      "response": 0,
+      "index": 0,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S2",
+      "name": "Never-married younger adults",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Never-married"
+          ]
+        },
+        "age": {
+          "range": [
+            17,
+            37
+          ]
+        }
+      },
+      "description": "Never-married adults aged between 17 and 37",
+      "expected_share": 0.15,
+      "uid": "r0_S2",
+      "n": 11001,
+      "type": 1,
+      "response": 0,
+      "index": 1,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S7",
+      "name": "White male husbands",
+      "conditions": {
+        "race": {
+          "in": [
+            "White"
+          ]
+        },
+        "relationship": {
+          "in": [
+            "Husband"
+          ]
+        },
+        "sex": {
+          "in": [
+            "Male"
+          ]
+        }
+      },
+      "description": "White males with relationship role as husband",
+      "expected_share": 0.2,
+      "uid": "r0_S7",
+      "n": 12364,
+      "type": 1,
+      "response": 0,
+      "index": 6,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S12",
+      "name": "Married spouses with no capital gains",
+      "conditions": {
+        "marital-status": {
+          "in": [
+            "Married-civ-spouse"
+          ]
+        },
+        "capital-gain": {
+          "range": [
+            0,
+            0
+          ]
+        }
+      },
+      "description": "Married individuals reporting zero capital gains",
+      "expected_share": 0.2,
+      "uid": "r1_S12",
+      "n": 13910,
+      "type": 1,
+      "response": 1,
+      "index": 11,
+      "model": "openai/gpt-4.1-mini"
+    },
+    {
+      "id": "S8",
+      "name": "Adults working 40 hours per week median",
+      "conditions": {
+        "hours-per-week": {
+          "range": [
+            35,
+            45
+          ]
+        }
+      },
+      "description": "Adults working about 40 hours per week",
+      "expected_share": 0.3,
+      "uid": "r2_S8",
+      "n": 21959,
+      "type": 1,
+      "response": 2,
+      "index": 7,
+      "model": "openai/gpt-4.1-mini"
+    }
+  ],
+  "log": [
+    {
+      "id": "r0_S6",
+      "n": 56,
+      "support": 197,
+      "order": [
+        "race",
+        "native-country",
+        "education",
+        "occupation",
+        "workclass",
+        "income",
+        "relationship",
+        "marital-status",
+        "sex",
+        "age",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S10",
+      "n": 93,
+      "support": 330,
+      "order": [
+        "workclass",
+        "occupation",
+        "education",
+        "income",
+        "relationship",
+        "marital-status",
+        "sex",
+        "age",
+        "hours-per-week",
+        "native-country",
+        "race",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S3",
+      "n": 113,
+      "support": 400,
+      "order": [
+        "workclass",
+        "occupation",
+        "education",
+        "native-country",
+        "race",
+        "relationship",
+        "marital-status",
+        "sex",
+        "age",
+        "income",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r2_S4",
+      "n": 123,
+      "support": 436,
+      "order": [
+        "sex",
+        "workclass",
+        "occupation",
+        "relationship",
+        "marital-status",
+        "income",
+        "age",
+        "education",
+        "hours-per-week",
+        "native-country",
+        "race",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S12",
+      "n": 314,
+      "support": 1111,
+      "order": [
+        "education",
+        "occupation",
+        "workclass",
+        "sex",
+        "relationship",
+        "marital-status",
+        "income",
+        "age",
+        "hours-per-week",
+        "native-country",
+        "race",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S4",
+      "n": 430,
+      "support": 1523,
+      "order": [
+        "education",
+        "occupation",
+        "workclass",
+        "native-country",
+        "race",
+        "relationship",
+        "marital-status",
+        "sex",
+        "income",
+        "age",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S10",
+      "n": 555,
+      "support": 1963,
+      "order": [
+        "marital-status",
+        "sex",
+        "education",
+        "relationship",
+        "age",
+        "hours-per-week",
+        "occupation",
+        "workclass",
+        "native-country",
+        "race",
+        "income",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r2_S5",
+      "n": 509,
+      "support": 1803,
+      "order": [
+        "workclass",
+        "occupation",
+        "education",
+        "native-country",
+        "race",
+        "relationship",
+        "marital-status",
+        "sex",
+        "income",
+        "age",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S11",
+      "n": 608,
+      "support": 2150,
+      "order": [
+        "relationship",
+        "sex",
+        "marital-status",
+        "age",
+        "education",
+        "native-country",
+        "occupation",
+        "workclass",
+        "race",
+        "income",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S7",
+      "n": 774,
+      "support": 2738,
+      "order": [
+        "relationship",
+        "marital-status",
+        "sex",
+        "income",
+        "occupation",
+        "education",
+        "workclass",
+        "native-country",
+        "race",
+        "age",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S6",
+      "n": 475,
+      "support": 1681,
+      "order": [
+        "workclass",
+        "occupation",
+        "education",
+        "age",
+        "marital-status",
+        "relationship",
+        "sex",
+        "income",
+        "hours-per-week",
+        "native-country",
+        "race",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S2",
+      "n": 791,
+      "support": 2799,
+      "order": [
+        "marital-status",
+        "age",
+        "relationship",
+        "sex",
+        "education",
+        "occupation",
+        "workclass",
+        "native-country",
+        "hours-per-week",
+        "race",
+        "income",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S3",
+      "n": 656,
+      "support": 2322,
+      "order": [
+        "education",
+        "occupation",
+        "workclass",
+        "native-country",
+        "race",
+        "hours-per-week",
+        "relationship",
+        "marital-status",
+        "sex",
+        "income",
+        "age",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S1",
+      "n": 881,
+      "support": 3117,
+      "order": [
+        "relationship",
+        "marital-status",
+        "income",
+        "sex",
+        "age",
+        "occupation",
+        "workclass",
+        "education",
+        "native-country",
+        "race",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S8",
+      "n": 609,
+      "support": 2156,
+      "order": [
+        "hours-per-week",
+        "relationship",
+        "marital-status",
+        "sex",
+        "income",
+        "occupation",
+        "workclass",
+        "native-country",
+        "education",
+        "race",
+        "age",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S9",
+      "n": 644,
+      "support": 2280,
+      "order": [
+        "hours-per-week",
+        "workclass",
+        "occupation",
+        "sex",
+        "relationship",
+        "marital-status",
+        "income",
+        "native-country",
+        "education",
+        "age",
+        "race",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S1",
+      "n": 1051,
+      "support": 3719,
+      "order": [
+        "marital-status",
+        "workclass",
+        "relationship",
+        "sex",
+        "income",
+        "occupation",
+        "education",
+        "native-country",
+        "race",
+        "age",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S2",
+      "n": 364,
+      "support": 1288,
+      "order": [
+        "marital-status",
+        "age",
+        "relationship",
+        "sex",
+        "occupation",
+        "education",
+        "native-country",
+        "workclass",
+        "race",
+        "income",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r0_S7",
+      "n": 172,
+      "support": 609,
+      "order": [
+        "race",
+        "relationship",
+        "sex",
+        "marital-status",
+        "income",
+        "age",
+        "workclass",
+        "occupation",
+        "education",
+        "native-country",
+        "hours-per-week",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r1_S12",
+      "n": 62,
+      "support": 220,
+      "order": [
+        "marital-status",
+        "capital-gain",
+        "relationship",
+        "sex",
+        "income",
+        "occupation",
+        "workclass",
+        "age",
+        "education",
+        "native-country",
+        "race",
+        "hours-per-week",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "r2_S8",
+      "n": 693,
+      "support": 2453,
+      "order": [
+        "hours-per-week",
+        "occupation",
+        "workclass",
+        "sex",
+        "relationship",
+        "marital-status",
+        "native-country",
+        "education",
+        "age",
+        "income",
+        "race",
+        "capital-gain",
+        "capital-loss"
+      ]
+    },
+    {
+      "id": "s0",
+      "n": 27,
+      "support": 95,
+      "order": [
+        "relationship",
+        "marital-status",
+        "sex",
+        "income",
+        "age",
+        "occupation",
+        "education",
+        "workclass",
+        "hours-per-week",
+        "native-country",
+        "race",
+        "capital-gain",
+        "capital-loss"
+      ]
+    }
+  ]
+}
