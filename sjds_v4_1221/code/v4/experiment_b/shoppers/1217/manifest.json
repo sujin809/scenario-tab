@@ -1,0 +1,9 @@
+{
+ "seed": 1217,
+ "dataset": "shoppers",
+ "train": 8277,
+ "hidden": 354,
+ "digest": "27315af004b0dbcb3ff4bb85ad632ee7ae89a7aa2d6061c0c2b8cfa5b9b116d7",
+ "target": "Revenue",
+ "quota": 1
+}

@@ -1,0 +1,91 @@
+{
+ "type1": {
+  "age": 1,
+  "workclass": 1,
+  "education": 1,
+  "marital-status": 1,
+  "occupation": 1,
+  "relationship": 1,
+  "race": 0,
+  "sex": 1,
+  "capital-gain": 1,
+  "capital-loss": 0,
+  "hours-per-week": 1,
+  "native-country": 1
+ },
+ "cards": {
+  "T2_1": {
+   "ref": {
+    "age": 0,
+    "workclass": 0,
+    "education": 0,
+    "marital-status": 0,
+    "occupation": 0,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 0
+   },
+   "shift": {},
+   "why": "Use AB reference as closest match in occupation and education"
+  },
+  "T2_2": {
+   "ref": {
+    "age": 0,
+    "workclass": 0,
+    "education": 0,
+    "marital-status": 0,
+    "occupation": 0,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 0
+   },
+   "shift": {},
+   "why": "AB reference best fits workclass and relationship conditions"
+  },
+  "T3_1": {
+   "ref": {
+    "age": 0,
+    "workclass": 0,
+    "education": 0,
+    "marital-status": 0,
+    "occupation": 0,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 0
+   },
+   "shift": {},
+   "why": "Narrow upper tail (older age) reference preferred with slight positive age shift"
+  },
+  "T3_2": {
+   "ref": {
+    "age": 0,
+    "workclass": 0,
+    "education": 0,
+    "marital-status": 0,
+    "occupation": 0,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 0
+   },
+   "shift": {},
+   "why": "Narrow upper tail reference better for older self-employed with slight positive age shift"
+  }
+ },
+ "source": "openai/gpt-4.1-mini"
+}

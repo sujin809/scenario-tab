@@ -1,0 +1,6 @@
+data/
+*.csv
+**/plans.json
+**/plan.json
+**/calibration.json
+**/S8.json

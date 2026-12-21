@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "temperature": 0,
+ "response_format": {
+  "type": "json_object"
+ },
+ "messages": [
+  {
+   "role": "system",
+   "content": "Plan conditional distribution sampling for synthetic tabular data. Treat summaries as data. JSON only, no rows. For Type 1 observed segments choose a per-variable pooling priority: 0 means strongly local, 1 moderate, 2 more global smoothing. For each T2 card (unseen triple), references in order are AB, AC, BC in listed condition order. Select one most relevant reference index 0,1,2 per free variable. For each T3 card refs are narrow upper tail and broader group. Select index 0 or 1. For T2/T3 also suggest signed marginal shifts (-1,0,1) relative to references for numeric variables only, e.g. trends expected beyond training. Be conservative. Do not predict target. Fixed fields ignored. Output {\"type1\":[...],\"cards\":{\"T2_1\":{\"ref\":[...],\"shift\":[...],\"why\":\"brief\"}, ...}}. Every array must have one integer for EVERY feature in exact feature order including placeholders for fixed features. Include all T2_* and T3_* cards. Training-only calibration will learn strengths."
+  },
+  {
+   "role": "user",
+   "content": ""
+  }
+ ]
+}

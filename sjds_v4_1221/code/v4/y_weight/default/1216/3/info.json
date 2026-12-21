@@ -1,0 +1,16 @@
+{
+ "params": {
+  "max_depth": 5,
+  "learning_rate": 0.05,
+  "min_child_weight": 3,
+  "subsample": 0.9,
+  "colsample_bytree": 0.9,
+  "reg_lambda": 1,
+  "objective": "binary:logistic",
+  "eval_metric": "auc",
+  "tree_method": "hist",
+  "seed": 1216,
+  "nthread": 1
+ },
+ "train_hash": "c5b623d9a1c0d8f548cde58e50615f00dbf4b200b11cf644ab4c95e8f3561082"
+}

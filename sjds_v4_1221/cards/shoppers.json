@@ -1,0 +1,142 @@
+{
+ "type1": {
+  "Administrative": 2,
+  "Administrative_Duration": 2,
+  "Informational": 1,
+  "Informational_Duration": 2,
+  "ProductRelated": 0,
+  "ProductRelated_Duration": 0,
+  "BounceRates": 1,
+  "ExitRates": 1,
+  "PageValues": 0,
+  "SpecialDay": 1,
+  "Month": 0,
+  "OperatingSystems": 1,
+  "Browser": 1,
+  "Region": 1,
+  "TrafficType": 1,
+  "VisitorType": 1,
+  "Weekend": 1
+ },
+ "cards": {
+  "T2_1": {
+   "ref": {
+    "Administrative": 0,
+    "Administrative_Duration": 0,
+    "Informational": 2,
+    "Informational_Duration": 2,
+    "ProductRelated": 0,
+    "ProductRelated_Duration": 0,
+    "BounceRates": 1,
+    "ExitRates": 1,
+    "PageValues": 0,
+    "SpecialDay": 0,
+    "Month": 0,
+    "OperatingSystems": 0,
+    "Browser": 0,
+    "Region": 0,
+    "TrafficType": 0,
+    "VisitorType": 0,
+    "Weekend": 0
+   },
+   "shift": {
+    "BounceRates": -1,
+    "ExitRates": -1
+   },
+   "why": "Region 2 and Browser 4 with ProductRelated=1 best matched by AB refs; BounceRates and ExitRates slightly lower than refs"
+  },
+  "T2_2": {
+   "ref": {
+    "Administrative": 0,
+    "Administrative_Duration": 0,
+    "Informational": 2,
+    "Informational_Duration": 2,
+    "ProductRelated": 0,
+    "ProductRelated_Duration": 0,
+    "BounceRates": 0,
+    "ExitRates": 0,
+    "PageValues": 1,
+    "SpecialDay": 0,
+    "Month": 0,
+    "OperatingSystems": 0,
+    "Browser": 0,
+    "Region": 0,
+    "TrafficType": 0,
+    "VisitorType": 0,
+    "Weekend": 0
+   },
+   "shift": {},
+   "why": "Month Oct, Browser 4, Region 6 best matched by AB refs; no strong numeric trend"
+  },
+  "T2_3": {
+   "ref": {
+    "Administrative": 0,
+    "Administrative_Duration": 0,
+    "Informational": 0,
+    "Informational_Duration": 0,
+    "ProductRelated": 0,
+    "ProductRelated_Duration": 0,
+    "BounceRates": 0,
+    "ExitRates": 0,
+    "PageValues": 1,
+    "SpecialDay": 0,
+    "Month": 0,
+    "OperatingSystems": 0,
+    "Browser": 0,
+    "Region": 0,
+    "TrafficType": 0,
+    "VisitorType": 0,
+    "Weekend": 0
+   },
+   "shift": {},
+   "why": "Informational=1, Month Oct, Region 7 best matched by AC refs; no numeric shifts"
+  },
+  "T3_1": {
+   "ref": {
+    "Administrative": 1,
+    "Administrative_Duration": 1,
+    "Informational": 0,
+    "Informational_Duration": 0,
+    "ProductRelated": 0,
+    "ProductRelated_Duration": 0,
+    "BounceRates": 0,
+    "ExitRates": 0,
+    "PageValues": 0,
+    "SpecialDay": 0,
+    "Month": 0,
+    "OperatingSystems": 0,
+    "Browser": 0,
+    "Region": 0,
+    "TrafficType": 0,
+    "VisitorType": 0,
+    "Weekend": 0
+   },
+   "shift": {},
+   "why": "Narrow upper tail (higher Administrative) vs broader group; moderate smoothing"
+  },
+  "T3_2": {
+   "ref": {
+    "Administrative": 1,
+    "Administrative_Duration": 1,
+    "Informational": 0,
+    "Informational_Duration": 0,
+    "ProductRelated": 0,
+    "ProductRelated_Duration": 0,
+    "BounceRates": 0,
+    "ExitRates": 0,
+    "PageValues": 0,
+    "SpecialDay": 0,
+    "Month": 0,
+    "OperatingSystems": 0,
+    "Browser": 0,
+    "Region": 0,
+    "TrafficType": 0,
+    "VisitorType": 0,
+    "Weekend": 0
+   },
+   "shift": {},
+   "why": "Narrow upper tail vs broader group for Informational=1 and Administrative range; no numeric shifts"
+  }
+ },
+ "source": "openai/gpt-4.1-mini"
+}

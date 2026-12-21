@@ -1,0 +1,9 @@
+{
+ "seed": 1216,
+ "dataset": "adult",
+ "train": 32954,
+ "hidden": 1235,
+ "digest": "5775b392a03e3f8318e43b46d73f4356cb85f7794af37233481c91bacc3992a3",
+ "target": "income",
+ "quota": 1
+}

@@ -1,0 +1,126 @@
+{
+  "name": "Online Shoppers Purchasing Intention (e-commerce sessions, one year)",
+  "description": "One row per browsing session on an online retail site over one year: page counts and durations by page type, Google Analytics metrics, visit context and whether a purchase happened.",
+  "file": "data/shoppers.csv",
+  "format": "csv",
+  "target": "Revenue",
+  "categorical": [
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend",
+    "Revenue"
+  ],
+  "columns": {
+    "Administrative": {
+      "description": "Number of administrative (account) pages visited in the session",
+      "unit": "pages",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "Administrative_Duration": {
+      "description": "Total time on administrative pages",
+      "unit": "seconds",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "Informational": {
+      "description": "Number of informational pages visited",
+      "unit": "pages",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "Informational_Duration": {
+      "description": "Total time on informational pages",
+      "unit": "seconds",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "ProductRelated": {
+      "description": "Number of product pages visited",
+      "unit": "pages",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "ProductRelated_Duration": {
+      "description": "Total time on product pages",
+      "unit": "seconds",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "BounceRates": {
+      "description": "Average bounce rate (Google Analytics) of pages visited",
+      "domain": [
+        0,
+        1
+      ]
+    },
+    "ExitRates": {
+      "description": "Average exit rate of pages visited",
+      "domain": [
+        0,
+        1
+      ]
+    },
+    "PageValues": {
+      "description": "Average page value of pages visited before a transaction",
+      "unit": "value units",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "SpecialDay": {
+      "description": "Closeness of the visit date to a special day (e.g. Mother's Day), 0 to 1"
+    },
+    "Month": {
+      "description": "Month of the visit"
+    },
+    "OperatingSystems": {
+      "description": "Operating system id (anonymized code)"
+    },
+    "Browser": {
+      "description": "Browser id (anonymized code)"
+    },
+    "Region": {
+      "description": "Region id of the visitor (anonymized code)"
+    },
+    "TrafficType": {
+      "description": "Traffic source id (anonymized code)"
+    },
+    "VisitorType": {
+      "description": "New, returning or other visitor"
+    },
+    "Weekend": {
+      "description": "Visit on a weekend"
+    },
+    "Revenue": {
+      "description": "Session ended with a purchase",
+      "categories": [
+        "False",
+        "True"
+      ]
+    }
+  },
+  "rules": [
+    "Administrative == 0 and Administrative_Duration > 0",
+    "Informational == 0 and Informational_Duration > 0",
+    "ProductRelated == 0 and ProductRelated_Duration > 0"
+  ]
+}

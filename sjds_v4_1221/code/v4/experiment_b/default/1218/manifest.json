@@ -1,0 +1,9 @@
+{
+ "seed": 1218,
+ "dataset": "default",
+ "train": 20024,
+ "hidden": 976,
+ "digest": "920e61e4dda28328b0e90c46eb1c6a7b6c8cba3f164099d4f2e612457eb2e9ad",
+ "target": "default",
+ "quota": 1
+}

@@ -1,0 +1,260 @@
+{
+  "name": "Default of credit card clients (Taiwan, 2005)",
+  "description": "One row per credit card holder of a Taiwanese bank, April-September 2005: demographics, credit limit, monthly repayment status, bill and payment amounts.",
+  "file": "data/default.xls",
+  "format": "xls",
+  "header_row": 1,
+  "drop": [
+    "ID"
+  ],
+  "rename": {
+    "default payment next month": "default"
+  },
+  "target": "default",
+  "categorical": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "default"
+  ],
+  "value_labels": {
+    "SEX": {
+      "1": "male",
+      "2": "female"
+    },
+    "EDUCATION": {
+      "0": "unknown",
+      "1": "graduate school",
+      "2": "university",
+      "3": "high school",
+      "4": "others",
+      "5": "unknown",
+      "6": "unknown"
+    },
+    "MARRIAGE": {
+      "0": "unknown",
+      "1": "married",
+      "2": "single",
+      "3": "others"
+    },
+    "default": {
+      "0": "no",
+      "1": "yes"
+    },
+    "PAY_0": {
+      "-2": "no consumption",
+      "-1": "paid in full",
+      "0": "revolving credit (minimum paid)",
+      "1": "1 month(s) delay",
+      "2": "2 month(s) delay",
+      "3": "3 month(s) delay",
+      "4": "4 month(s) delay",
+      "5": "5 month(s) delay",
+      "6": "6 month(s) delay",
+      "7": "7 month(s) delay",
+      "8": "8 month(s) delay",
+      "9": "9 month(s) delay"
+    },
+    "PAY_2": {
+      "-2": "no consumption",
+      "-1": "paid in full",
+      "0": "revolving credit (minimum paid)",
+      "1": "1 month(s) delay",
+      "2": "2 month(s) delay",
+      "3": "3 month(s) delay",
+      "4": "4 month(s) delay",
+      "5": "5 month(s) delay",
+      "6": "6 month(s) delay",
+      "7": "7 month(s) delay",
+      "8": "8 month(s) delay",
+      "9": "9 month(s) delay"
+    },
+    "PAY_3": {
+      "-2": "no consumption",
+      "-1": "paid in full",
+      "0": "revolving credit (minimum paid)",
+      "1": "1 month(s) delay",
+      "2": "2 month(s) delay",
+      "3": "3 month(s) delay",
+      "4": "4 month(s) delay",
+      "5": "5 month(s) delay",
+      "6": "6 month(s) delay",
+      "7": "7 month(s) delay",
+      "8": "8 month(s) delay",
+      "9": "9 month(s) delay"
+    },
+    "PAY_4": {
+      "-2": "no consumption",
+      "-1": "paid in full",
+      "0": "revolving credit (minimum paid)",
+      "1": "1 month(s) delay",
+      "2": "2 month(s) delay",
+      "3": "3 month(s) delay",
+      "4": "4 month(s) delay",
+      "5": "5 month(s) delay",
+      "6": "6 month(s) delay",
+      "7": "7 month(s) delay",
+      "8": "8 month(s) delay",
+      "9": "9 month(s) delay"
+    },
+    "PAY_5": {
+      "-2": "no consumption",
+      "-1": "paid in full",
+      "0": "revolving credit (minimum paid)",
+      "1": "1 month(s) delay",
+      "2": "2 month(s) delay",
+      "3": "3 month(s) delay",
+      "4": "4 month(s) delay",
+      "5": "5 month(s) delay",
+      "6": "6 month(s) delay",
+      "7": "7 month(s) delay",
+      "8": "8 month(s) delay",
+      "9": "9 month(s) delay"
+    },
+    "PAY_6": {
+      "-2": "no consumption",
+      "-1": "paid in full",
+      "0": "revolving credit (minimum paid)",
+      "1": "1 month(s) delay",
+      "2": "2 month(s) delay",
+      "3": "3 month(s) delay",
+      "4": "4 month(s) delay",
+      "5": "5 month(s) delay",
+      "6": "6 month(s) delay",
+      "7": "7 month(s) delay",
+      "8": "8 month(s) delay",
+      "9": "9 month(s) delay"
+    }
+  },
+  "columns": {
+    "LIMIT_BAL": {
+      "description": "Credit limit of the card (individual and family supplementary)",
+      "unit": "NT dollars",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "SEX": {
+      "description": "Sex of card holder"
+    },
+    "EDUCATION": {
+      "description": "Education level"
+    },
+    "MARRIAGE": {
+      "description": "Marital status"
+    },
+    "AGE": {
+      "description": "Age of card holder",
+      "unit": "years",
+      "domain": [
+        18,
+        120
+      ]
+    },
+    "PAY_0": {
+      "description": "Repayment status in September 2005"
+    },
+    "PAY_2": {
+      "description": "Repayment status in August 2005"
+    },
+    "PAY_3": {
+      "description": "Repayment status in July 2005"
+    },
+    "PAY_4": {
+      "description": "Repayment status in June 2005"
+    },
+    "PAY_5": {
+      "description": "Repayment status in May 2005"
+    },
+    "PAY_6": {
+      "description": "Repayment status in April 2005"
+    },
+    "BILL_AMT1": {
+      "description": "Bill statement amount in September 2005 (negative = credit balance)",
+      "unit": "NT dollars"
+    },
+    "BILL_AMT2": {
+      "description": "Bill statement amount in August 2005 (negative = credit balance)",
+      "unit": "NT dollars"
+    },
+    "BILL_AMT3": {
+      "description": "Bill statement amount in July 2005 (negative = credit balance)",
+      "unit": "NT dollars"
+    },
+    "BILL_AMT4": {
+      "description": "Bill statement amount in June 2005 (negative = credit balance)",
+      "unit": "NT dollars"
+    },
+    "BILL_AMT5": {
+      "description": "Bill statement amount in May 2005 (negative = credit balance)",
+      "unit": "NT dollars"
+    },
+    "BILL_AMT6": {
+      "description": "Bill statement amount in April 2005 (negative = credit balance)",
+      "unit": "NT dollars"
+    },
+    "PAY_AMT1": {
+      "description": "Amount paid in September 2005",
+      "unit": "NT dollars",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "PAY_AMT2": {
+      "description": "Amount paid in August 2005",
+      "unit": "NT dollars",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "PAY_AMT3": {
+      "description": "Amount paid in July 2005",
+      "unit": "NT dollars",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "PAY_AMT4": {
+      "description": "Amount paid in June 2005",
+      "unit": "NT dollars",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "PAY_AMT5": {
+      "description": "Amount paid in May 2005",
+      "unit": "NT dollars",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "PAY_AMT6": {
+      "description": "Amount paid in April 2005",
+      "unit": "NT dollars",
+      "domain": [
+        0,
+        null
+      ]
+    },
+    "default": {
+      "description": "Defaulted on payment next month",
+      "categories": [
+        "no",
+        "yes"
+      ]
+    }
+  },
+  "rules": []
+}
