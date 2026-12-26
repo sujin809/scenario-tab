@@ -1,0 +1,502 @@
+{
+  "context": [
+    {
+      "cluster": 1,
+      "n": 2445,
+      "rule": "BounceRates > 0.00368859 & ProductRelated_Duration > 217.358 & Administrative <= 3.5",
+      "precision": 0.693114295700804,
+      "recall": 0.811042944785276,
+      "f1": 0.7474557105163966
+    },
+    {
+      "cluster": 2,
+      "n": 1942,
+      "rule": "BounceRates > 0.0331667 & ProductRelated_Duration <= 436.45",
+      "precision": 0.9708360337005832,
+      "recall": 0.7713697219361483,
+      "f1": 0.8596843615494979
+    },
+    {
+      "cluster": 3,
+      "n": 3436,
+      "rule": "ProductRelated > 27.5 & Administrative > 0.5 & ExitRates <= 0.0347752",
+      "precision": 0.9391304347826087,
+      "recall": 0.7229336437718277,
+      "f1": 0.8169708929452393
+    },
+    {
+      "cluster": 4,
+      "n": 2823,
+      "rule": "BounceRates <= 1.365e-05 & ProductRelated <= 21.5",
+      "precision": 0.9225429302155644,
+      "recall": 0.8944385405596883,
+      "f1": 0.908273381294964
+    }
+  ],
+  "n_eligible": 22,
+  "t2": [
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 3,
+        "TrafficType": "13"
+      },
+      "pair_n": [
+        21,
+        63,
+        20
+      ],
+      "pair_clusters": [
+        [
+          0,
+          5,
+          0,
+          16
+        ],
+        [
+          31,
+          9,
+          16,
+          7
+        ],
+        [
+          0,
+          16,
+          0,
+          4
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.4841334904265956,
+      "score": 4.386174346827827
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 6,
+        "Region": "4"
+      },
+      "pair_n": [
+        26,
+        95,
+        35
+      ],
+      "pair_clusters": [
+        [
+          2,
+          10,
+          0,
+          14
+        ],
+        [
+          33,
+          10,
+          34,
+          18
+        ],
+        [
+          1,
+          15,
+          0,
+          19
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.27140961421473364,
+      "score": 4.11006570864853
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "Informational": 2,
+        "Region": "2"
+      },
+      "pair_n": [
+        66,
+        100,
+        43
+      ],
+      "pair_clusters": [
+        [
+          21,
+          0,
+          38,
+          7
+        ],
+        [
+          33,
+          5,
+          36,
+          26
+        ],
+        [
+          6,
+          2,
+          32,
+          3
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.07430166957870143,
+      "score": 4.040123060753872
+    }
+  ],
+  "t3": {
+    "Administrative": [
+      28,
+      30
+    ]
+  },
+  "registry_top10": [
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 3,
+        "TrafficType": "13"
+      },
+      "pair_n": [
+        21,
+        63,
+        20
+      ],
+      "pair_clusters": [
+        [
+          0,
+          5,
+          0,
+          16
+        ],
+        [
+          31,
+          9,
+          16,
+          7
+        ],
+        [
+          0,
+          16,
+          0,
+          4
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.4841334904265956,
+      "score": 4.386174346827827
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 6,
+        "Region": "4"
+      },
+      "pair_n": [
+        26,
+        95,
+        35
+      ],
+      "pair_clusters": [
+        [
+          2,
+          10,
+          0,
+          14
+        ],
+        [
+          33,
+          10,
+          34,
+          18
+        ],
+        [
+          1,
+          15,
+          0,
+          19
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.27140961421473364,
+      "score": 4.11006570864853
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 3,
+        "Region": "6"
+      },
+      "pair_n": [
+        21,
+        67,
+        26
+      ],
+      "pair_clusters": [
+        [
+          0,
+          5,
+          0,
+          16
+        ],
+        [
+          25,
+          6,
+          19,
+          17
+        ],
+        [
+          0,
+          13,
+          0,
+          13
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.33868465701849537,
+      "score": 4.043961571361677
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "Informational": 2,
+        "Region": "2"
+      },
+      "pair_n": [
+        66,
+        100,
+        43
+      ],
+      "pair_clusters": [
+        [
+          21,
+          0,
+          38,
+          7
+        ],
+        [
+          33,
+          5,
+          36,
+          26
+        ],
+        [
+          6,
+          2,
+          32,
+          3
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.07430166957870143,
+      "score": 4.040123060753872
+    },
+    {
+      "conditions": {
+        "Administrative": 2,
+        "ProductRelated": 7,
+        "Browser": "4"
+      },
+      "pair_n": [
+        27,
+        48,
+        21
+      ],
+      "pair_clusters": [
+        [
+          5,
+          9,
+          0,
+          13
+        ],
+        [
+          14,
+          1,
+          20,
+          13
+        ],
+        [
+          0,
+          11,
+          0,
+          10
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.33139248277031197,
+      "score": 4.023444396730628
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 3,
+        "Browser": "4"
+      },
+      "pair_n": [
+        21,
+        57,
+        30
+      ],
+      "pair_clusters": [
+        [
+          0,
+          5,
+          0,
+          16
+        ],
+        [
+          18,
+          3,
+          17,
+          19
+        ],
+        [
+          0,
+          8,
+          0,
+          22
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.28935111199856844,
+      "score": 3.9051572965468293
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 8,
+        "Month": "Dec"
+      },
+      "pair_n": [
+        24,
+        129,
+        44
+      ],
+      "pair_clusters": [
+        [
+          2,
+          8,
+          1,
+          13
+        ],
+        [
+          39,
+          7,
+          56,
+          27
+        ],
+        [
+          6,
+          18,
+          0,
+          20
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.23381582048417626,
+      "score": 3.90394379633671
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "Informational": 2,
+        "Month": "Aug"
+      },
+      "pair_n": [
+        66,
+        40,
+        29
+      ],
+      "pair_clusters": [
+        [
+          21,
+          0,
+          38,
+          7
+        ],
+        [
+          11,
+          3,
+          10,
+          16
+        ],
+        [
+          3,
+          0,
+          24,
+          2
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.1568407360886287,
+      "score": 3.8867611300608984
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 8,
+        "Region": "4"
+      },
+      "pair_n": [
+        24,
+        95,
+        31
+      ],
+      "pair_clusters": [
+        [
+          2,
+          8,
+          1,
+          13
+        ],
+        [
+          33,
+          10,
+          34,
+          18
+        ],
+        [
+          4,
+          10,
+          0,
+          17
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.19862555528904902,
+      "score": 3.8008381829409035
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 13,
+        "TrafficType": "13"
+      },
+      "pair_n": [
+        28,
+        63,
+        20
+      ],
+      "pair_clusters": [
+        [
+          9,
+          3,
+          1,
+          15
+        ],
+        [
+          31,
+          9,
+          16,
+          7
+        ],
+        [
+          3,
+          12,
+          0,
+          5
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.23736432919627792,
+      "score": 3.702316851282502
+    }
+  ]
+}

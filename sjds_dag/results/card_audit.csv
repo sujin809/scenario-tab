@@ -1,0 +1,76 @@
+dataset,kind,uid,n,unique,positive,ref_n,conditions,violations
+Adult,1,r0_S6,56,56,0.375,197 / 35390,"{'race': {'in': ['Asian-Pac-Islander']}, 'native-country': {'in': ['Philippines']}}",0
+Adult,1,r0_S10,93,90,0.3978494623655914,330 / 35390,"{'workclass': {'in': ['Local-gov']}, 'occupation': {'in': ['Protective-serv']}}",0
+Adult,1,r0_S3,113,109,0.09734513274336283,400 / 35390,"{'workclass': {'in': ['Self-emp-not-inc']}, 'occupation': {'in': ['Farming-fishing']}}",0
+Adult,1,r2_S4,123,122,0.6585365853658537,436 / 35390,"{'sex': {'in': ['Male']}, 'workclass': {'in': ['Self-emp-inc', 'Self-emp-not-inc']}, 'occupation': {'in': ['Prof-specialty']}}",0
+Adult,1,r0_S12,314,309,0.20063694267515925,1111 / 35390,"{'education': {'in': ['HS-grad']}, 'occupation': {'in': ['Sales']}}",0
+Adult,1,r0_S4,430,397,0.5186046511627908,1523 / 35390,"{'education': {'in': ['Bachelors']}, 'occupation': {'in': ['Exec-managerial']}}",0
+Adult,1,r1_S10,555,521,0.014414414414414415,1963 / 35390,"{'marital-status': {'in': ['Never-married', 'Separated', 'Widowed']}, 'sex': {'in': ['Female']}, 'education': {'in': ['Some-college']}}",0
+Adult,1,r2_S5,509,506,0.275049115913556,1803 / 35390,{'workclass': {'in': ['Local-gov']}},0
+Adult,1,r0_S11,608,594,0.03289473684210526,2150 / 35390,"{'relationship': {'in': ['Unmarried']}, 'sex': {'in': ['Female']}}",0
+Adult,1,r1_S7,774,730,0.08785529715762273,2738 / 35390,"{'relationship': {'in': ['Not-in-family']}, 'marital-status': {'in': ['Never-married']}, 'sex': {'in': ['Male']}}",0
+Adult,1,r1_S6,475,450,0.3263157894736842,1681 / 35390,"{'workclass': {'in': ['Private']}, 'occupation': {'in': ['Sales']}}",0
+Adult,1,r1_S2,791,740,0.0025284450063211127,2799 / 35390,"{'marital-status': {'in': ['Never-married']}, 'age': {'range': [17, 23]}}",0
+Adult,1,r1_S3,656,638,0.6189024390243902,2322 / 35390,"{'education': {'in': ['Bachelors', 'Masters', 'Doctorate', 'Prof-school']}, 'occupation': {'in': ['Prof-specialty', 'Exec-managerial']}}",0
+Adult,1,r1_S1,881,847,1.0,3117 / 35390,"{'relationship': {'in': ['Husband']}, 'marital-status': {'in': ['Married-civ-spouse']}, 'income': {'in': ['>50K']}}",0
+Adult,1,r1_S8,609,603,0.08866995073891626,2156 / 35390,"{'hours-per-week': {'range': [50, 99]}}",0
+Adult,1,r0_S9,644,643,0.07298136645962733,2280 / 35390,"{'hours-per-week': {'range': [1, 39]}}",0
+Adult,1,r0_S1,1051,893,0.05423406279733587,3719 / 35390,"{'marital-status': {'in': ['Married-civ-spouse']}, 'workclass': {'in': ['Private']}}",0
+Adult,1,r0_S2,364,340,0.008241758241758242,1288 / 35390,"{'marital-status': {'in': ['Never-married']}, 'age': {'range': [17, 37]}}",0
+Adult,1,r0_S7,172,167,0.0,609 / 35390,"{'race': {'in': ['White']}, 'relationship': {'in': ['Husband']}, 'sex': {'in': ['Male']}}",0
+Adult,1,r1_S12,62,62,0.24193548387096775,220 / 35390,"{'marital-status': {'in': ['Married-civ-spouse']}, 'capital-gain': {'range': [0, 0]}}",0
+Adult,1,r2_S8,693,677,0.04184704184704185,2453 / 35390,"{'hours-per-week': {'range': [35, 45]}}",0
+Adult,1,s0,27,27,0.1111111111111111,95 / 35390,{},0
+Adult,2,T2_1,5000,2903,0.0718,103 / 60 / 52,"{'education': 'Bachelors', 'marital-status': 'Separated', 'occupation': 'Handlers-cleaners'}",0
+Adult,2,T2_2,5000,3249,0.5786,159 / 128 / 67,"{'workclass': 'Self-emp-not-inc', 'hours-per-week': 45, 'relationship': 'Wife'}",0
+Adult,3,T3_1,5000,4248,0.2502,3386 / 9241,"{'workclass': 'Private', 'age': [59, 66]}",0
+Adult,3,T3_2,5000,4222,0.2358,636 / 1479,"{'workclass': 'Self-emp-not-inc', 'age': [59, 66]}",0
+Credit,1,r2_S9,130,130,0.7692307692307693,284 / 21847,"{'PAY_0': {'in': ['3 month(s) delay', '4 month(s) delay']}}",0
+Credit,1,r1_S12,276,276,0.2463768115942029,602 / 21847,"{'AGE': {'range': [21, 30]}, 'MARRIAGE': {'in': ['single']}, 'EDUCATION': {'in': ['high school']}}",0
+Credit,1,r1_S3,282,282,0.05319148936170213,616 / 21847,"{'SEX': {'in': ['male']}, 'LIMIT_BAL': {'range': [300000, 800000]}, 'PAY_0': {'in': ['revolving credit (minimum paid)']}}",0
+Credit,1,r0_S6,110,110,0.24545454545454545,240 / 21847,"{'EDUCATION': {'in': ['high school']}, 'AGE': {'range': [21, 30]}}",0
+Credit,1,r0_S1,369,369,0.3170731707317073,806 / 21847,"{'SEX': {'in': ['female']}, 'AGE': {'range': [21, 30]}, 'LIMIT_BAL': {'range': [10000, 40000]}}",0
+Credit,1,r1_S9,472,472,0.7182203389830508,1032 / 21847,"{'PAY_0': {'in': ['2 month(s) delay', '3 month(s) delay']}, 'PAY_2': {'in': ['2 month(s) delay', '3 month(s) delay']}}",0
+Credit,1,r2_S3,379,379,0.16358839050131926,827 / 21847,"{'SEX': {'in': ['male']}, 'LIMIT_BAL': {'range': [300000, 800000]}}",0
+Credit,1,r1_S7,733,733,0.13915416098226466,1601 / 21847,"{'PAY_0': {'in': ['no consumption']}, 'PAY_2': {'in': ['no consumption']}}",0
+Credit,1,r0_S5,806,806,0.08560794044665013,1761 / 21847,"{'SEX': {'in': ['female']}, 'EDUCATION': {'in': ['graduate school']}, 'PAY_0': {'in': ['revolving credit (minimum paid)']}}",0
+Credit,1,r0_S7,276,276,0.6231884057971014,602 / 21847,{'PAY_0': {'in': ['2 month(s) delay']}},0
+Credit,1,r2_S10,411,411,0.25304136253041365,898 / 21847,"{'MARRIAGE': {'in': ['single']}, 'LIMIT_BAL': {'range': [10000, 40000]}}",0
+Credit,1,r0_S2,603,603,0.2222222222222222,1318 / 21847,"{'SEX': {'in': ['male']}, 'EDUCATION': {'in': ['university']}, 'AGE': {'range': [31, 45]}}",0
+Credit,1,r0_S3,512,512,0.123046875,1118 / 21847,"{'MARRIAGE': {'in': ['married']}, 'LIMIT_BAL': {'range': [250000, 800000]}}",0
+Credit,1,r1_S1,844,842,0.17061611374407584,1844 / 21847,"{'SEX': {'in': ['female']}, 'EDUCATION': {'in': ['university']}, 'AGE': {'range': [21, 30]}}",0
+Credit,1,r1_S11,929,929,0.15392895586652314,2030 / 21847,"{'PAY_0': {'in': ['paid in full']}, 'PAY_2': {'in': ['paid in full']}}",0
+Credit,1,r2_S1,807,807,0.17472118959107807,1763 / 21847,"{'SEX': {'in': ['female']}, 'AGE': {'range': [30, 45]}, 'EDUCATION': {'in': ['university']}}",0
+Credit,1,r0_S9,417,414,0.31654676258992803,912 / 21847,"{'PAY_AMT1': {'range': [0, 0]}}",0
+Credit,1,r2_S12,168,168,0.19642857142857142,368 / 21847,{'PAY_2': {'in': ['paid in full']}},0
+Credit,1,r2_S7,387,387,0.1421188630490956,846 / 21847,"{'BILL_AMT1': {'range': [10000, 40000]}}",0
+Credit,1,r0_S10,362,362,0.15469613259668508,790 / 21847,"{'MARRIAGE': {'in': ['single']}, 'LIMIT_BAL': {'range': [10000, 140000]}}",0
+Credit,1,r1_S6,455,455,0.16263736263736264,995 / 21847,"{'LIMIT_BAL': {'range': [10000, 200000]}, 'PAY_0': {'in': ['revolving credit (minimum paid)']}}",0
+Credit,1,r2_S8,69,69,0.2608695652173913,150 / 21847,"{'PAY_AMT1': {'range': [0, 2000]}}",0
+Credit,1,r2_S5,142,142,0.035211267605633804,310 / 21847,{'PAY_0': {'in': ['revolving credit (minimum paid)']}},0
+Credit,1,s0,61,61,0.2786885245901639,134 / 21847,{},0
+Credit,2,T2_1,5000,5000,0.3174,79 / 74 / 70,"{'PAY_2': 'paid in full', 'PAY_5': '2 month(s) delay', 'PAY_AMT3': 1000}",0
+Credit,2,T2_2,5000,5000,0.5566,97 / 121 / 113,"{'PAY_0': '2 month(s) delay', 'PAY_4': 'paid in full', 'LIMIT_BAL': 100000}",0
+Credit,3,T3_1,5000,4999,0.1808,300 / 1200,"{'AGE': [50, 57], 'LIMIT_BAL': [810000, 1000000]}",0
+Credit,3,T3_2,5000,5000,0.137,300 / 1200,"{'LIMIT_BAL': [810000, 1000000], 'BILL_AMT1': [627000, 726000]}",0
+Shoppers,1,c1,211,211,0.17535545023696683,190 / 8990,"{'Browser': {'in': ['2']}, 'OperatingSystems': {'in': ['1']}}",0
+Shoppers,1,c2,211,211,0.24644549763033174,190 / 8990,"{'Informational': {'in': [4, 5, 6, 7]}, 'Informational_Duration': {'range': [41.65, 2549]}}",0
+Shoppers,1,c3,346,346,0.33236994219653176,311 / 8990,"{'VisitorType': {'in': ['New_Visitor']}, 'Month': {'in': ['Nov']}}",0
+Shoppers,1,c6,567,567,0.2857142857142857,510 / 8990,"{'ProductRelated': {'range': [64, 534]}, 'ProductRelated_Duration': {'range': [2524, 63970]}}",0
+Shoppers,1,c4,743,672,0.006729475100942127,668 / 8990,"{'ProductRelated': {'range': [0, 3]}, 'BounceRates': {'range': [0.04378, 0.2]}}",0
+Shoppers,1,c5,194,194,0.0,174 / 8990,"{'ProductRelated': {'range': [0, 3]}, 'ExitRates': {'range': [0.09072, 0.2]}}",0
+Shoppers,1,c8,823,823,0.060753341433778855,740 / 8990,"{'SpecialDay': {'in': ['0.2', '0.4', '0.6', '0.8', '1.0']}, 'Month': {'in': ['May']}}",0
+Shoppers,1,c7,766,766,0.21018276762402088,689 / 8990,"{'Administrative': {'range': [1, 2]}, 'Administrative_Duration': {'range': [8, 46]}}",0
+Shoppers,1,c9,173,173,0.09826589595375723,155 / 8990,"{'ProductRelated': {'range': [0, 3]}, 'ProductRelated_Duration': {'range': [0, 57.4]}}",0
+Shoppers,1,c10,243,243,0.012345679012345678,218 / 8990,"{'BounceRates': {'range': [0.04378, 0.2]}, 'ExitRates': {'range': [0.09072, 0.2]}}",0
+Shoppers,1,c11,602,602,0.04318936877076412,541 / 8990,"{'VisitorType': {'in': ['New_Visitor']}, 'PageValues': {'range': [0, 13.9]}}",0
+Shoppers,1,c12,864,864,0.23032407407407407,777 / 8990,"{'TrafficType': {'in': ['2']}, 'OperatingSystems': {'in': ['2']}}",0
+Shoppers,1,c13,1041,1041,0.15177713736791545,936 / 8990,"{'VisitorType': {'in': ['Returning_Visitor']}, 'Weekend': {'in': ['True']}}",0
+Shoppers,1,c14,1184,1184,0.14020270270270271,1064 / 8990,"{'OperatingSystems': {'in': ['2']}, 'Browser': {'in': ['2']}}",0
+Shoppers,1,c15,1922,1922,0.1113423517169615,1728 / 8990,"{'VisitorType': {'in': ['Returning_Visitor']}, 'Weekend': {'in': ['False']}}",0
+Shoppers,1,s0,110,110,0.6636363636363637,99 / 8990,{},0
+Shoppers,2,T2_1,3334,2096,0.032093581283743254,37 / 42 / 31,"{'Region': '2', 'Browser': '4', 'ProductRelated': 1}",0
+Shoppers,2,T2_2,3333,3333,0.1551155115511551,21 / 25 / 28,"{'Month': 'Oct', 'Browser': '4', 'Region': '6'}",0
+Shoppers,2,T2_3,3333,3333,0.2763276327632763,30 / 38 / 27,"{'Informational': 1, 'Month': 'Oct', 'Region': '7'}",0
+Shoppers,3,T3_1,5000,5000,0.1974,1122 / 7407,"{'Informational': 0, 'Administrative': [8, 15]}",0
+Shoppers,3,T3_2,5000,5000,0.2612,230 / 688,"{'Informational': 1, 'Administrative': [8, 15]}",0

@@ -1,0 +1,502 @@
+{
+  "context": [
+    {
+      "cluster": 1,
+      "n": 6209,
+      "rule": "age > 33.5 & util > 0.369623",
+      "precision": 0.8216599814871953,
+      "recall": 0.8577870832662264,
+      "f1": 0.8393349617839414
+    },
+    {
+      "cluster": 2,
+      "n": 5332,
+      "rule": "full > 0.5 & util <= 0.308478",
+      "precision": 0.9104,
+      "recall": 0.9604276069017255,
+      "f1": 0.9347449119284476
+    },
+    {
+      "cluster": 3,
+      "n": 6639,
+      "rule": "age <= 32.5 & limit <= 145000 & util > 0.147934",
+      "precision": 0.9340716386918152,
+      "recall": 0.8130742581714113,
+      "f1": 0.8693831534868739
+    },
+    {
+      "cluster": 4,
+      "n": 5859,
+      "rule": "limit > 125000 & full <= 0.5 & util <= 0.640181",
+      "precision": 0.9070840858920329,
+      "recall": 0.7714627069465779,
+      "f1": 0.833794502859251
+    }
+  ],
+  "n_eligible": 1252,
+  "t2": [
+    {
+      "conditions": {
+        "PAY_0": "paid in full",
+        "PAY_2": "revolving credit (minimum paid)",
+        "PAY_3": "2 month(s) delay"
+      },
+      "pair_n": [
+        538,
+        273,
+        808
+      ],
+      "pair_clusters": [
+        [
+          65,
+          341,
+          123,
+          9
+        ],
+        [
+          19,
+          206,
+          48,
+          0
+        ],
+        [
+          276,
+          25,
+          352,
+          155
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.2669658997201385,
+      "score": 6.97713414438988
+    },
+    {
+      "conditions": {
+        "PAY_4": "2 month(s) delay",
+        "PAY_5": "revolving credit (minimum paid)",
+        "PAY_6": "2 month(s) delay"
+      },
+      "pair_n": [
+        973,
+        1371,
+        731
+      ],
+      "pair_clusters": [
+        [
+          369,
+          37,
+          397,
+          170
+        ],
+        [
+          595,
+          22,
+          573,
+          181
+        ],
+        [
+          262,
+          20,
+          325,
+          124
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.004275814896344876,
+      "score": 6.621451386994061
+    },
+    {
+      "conditions": {
+        "PAY_2": "2 month(s) delay",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "2 month(s) delay"
+      },
+      "pair_n": [
+        1080,
+        1538,
+        667
+      ],
+      "pair_clusters": [
+        [
+          426,
+          34,
+          452,
+          168
+        ],
+        [
+          695,
+          37,
+          600,
+          206
+        ],
+        [
+          229,
+          15,
+          289,
+          134
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.005501539932161181,
+      "score": 6.536859810943303
+    }
+  ],
+  "t3": {
+    "LIMIT_BAL": [
+      1010000,
+      1030000
+    ]
+  },
+  "registry_top10": [
+    {
+      "conditions": {
+        "PAY_0": "paid in full",
+        "PAY_2": "revolving credit (minimum paid)",
+        "PAY_3": "2 month(s) delay"
+      },
+      "pair_n": [
+        538,
+        273,
+        808
+      ],
+      "pair_clusters": [
+        [
+          65,
+          341,
+          123,
+          9
+        ],
+        [
+          19,
+          206,
+          48,
+          0
+        ],
+        [
+          276,
+          25,
+          352,
+          155
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.2669658997201385,
+      "score": 6.97713414438988
+    },
+    {
+      "conditions": {
+        "PAY_0": "2 month(s) delay",
+        "PAY_2": "revolving credit (minimum paid)",
+        "PAY_3": "2 month(s) delay"
+      },
+      "pair_n": [
+        831,
+        1189,
+        808
+      ],
+      "pair_clusters": [
+        [
+          350,
+          12,
+          352,
+          117
+        ],
+        [
+          544,
+          13,
+          466,
+          166
+        ],
+        [
+          276,
+          25,
+          352,
+          155
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.007096565207579397,
+      "score": 6.739050912436544
+    },
+    {
+      "conditions": {
+        "PAY_4": "2 month(s) delay",
+        "PAY_5": "revolving credit (minimum paid)",
+        "PAY_6": "2 month(s) delay"
+      },
+      "pair_n": [
+        973,
+        1371,
+        731
+      ],
+      "pair_clusters": [
+        [
+          369,
+          37,
+          397,
+          170
+        ],
+        [
+          595,
+          22,
+          573,
+          181
+        ],
+        [
+          262,
+          20,
+          325,
+          124
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.004275814896344876,
+      "score": 6.621451386994061
+    },
+    {
+      "conditions": {
+        "PAY_2": "2 month(s) delay",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "2 month(s) delay"
+      },
+      "pair_n": [
+        1080,
+        1538,
+        667
+      ],
+      "pair_clusters": [
+        [
+          426,
+          34,
+          452,
+          168
+        ],
+        [
+          695,
+          37,
+          600,
+          206
+        ],
+        [
+          229,
+          15,
+          289,
+          134
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.005501539932161181,
+      "score": 6.536859810943303
+    },
+    {
+      "conditions": {
+        "PAY_0": "1 month(s) delay",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "2 month(s) delay"
+      },
+      "pair_n": [
+        800,
+        661,
+        667
+      ],
+      "pair_clusters": [
+        [
+          301,
+          33,
+          329,
+          137
+        ],
+        [
+          276,
+          15,
+          280,
+          90
+        ],
+        [
+          229,
+          15,
+          289,
+          134
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.004672893969953185,
+      "score": 6.522892852265889
+    },
+    {
+      "conditions": {
+        "PAY_3": "2 month(s) delay",
+        "PAY_4": "revolving credit (minimum paid)",
+        "PAY_5": "2 month(s) delay"
+      },
+      "pair_n": [
+        1150,
+        1399,
+        571
+      ],
+      "pair_clusters": [
+        [
+          407,
+          77,
+          477,
+          189
+        ],
+        [
+          593,
+          32,
+          585,
+          189
+        ],
+        [
+          185,
+          16,
+          267,
+          103
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.00875547738590865,
+      "score": 6.399738955928174
+    },
+    {
+      "conditions": {
+        "PAY_4": "no consumption",
+        "PAY_5": "paid in full",
+        "PAY_6": "no consumption"
+      },
+      "pair_n": [
+        87,
+        920,
+        82
+      ],
+      "pair_clusters": [
+        [
+          4,
+          75,
+          8,
+          0
+        ],
+        [
+          59,
+          29,
+          70,
+          762
+        ],
+        [
+          9,
+          57,
+          16,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.49233738197558363,
+      "score": 6.399121038527525
+    },
+    {
+      "conditions": {
+        "AGE": 40,
+        "PAY_0": "2 month(s) delay",
+        "PAY_3": "paid in full"
+      },
+      "pair_n": [
+        66,
+        143,
+        86
+      ],
+      "pair_clusters": [
+        [
+          51,
+          1,
+          0,
+          14
+        ],
+        [
+          4,
+          139,
+          0,
+          0
+        ],
+        [
+          7,
+          65,
+          14,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5439940790368798,
+      "score": 6.286708188224417
+    },
+    {
+      "conditions": {
+        "AGE": 40,
+        "PAY_0": "2 month(s) delay",
+        "PAY_4": "paid in full"
+      },
+      "pair_n": [
+        66,
+        143,
+        93
+      ],
+      "pair_clusters": [
+        [
+          51,
+          1,
+          0,
+          14
+        ],
+        [
+          6,
+          137,
+          0,
+          0
+        ],
+        [
+          11,
+          62,
+          19,
+          1
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5155880611074483,
+      "score": 6.177990513057167
+    },
+    {
+      "conditions": {
+        "LIMIT_BAL": 140000,
+        "PAY_4": "paid in full",
+        "PAY_6": "2 month(s) delay"
+      },
+      "pair_n": [
+        82,
+        86,
+        108
+      ],
+      "pair_clusters": [
+        [
+          0,
+          78,
+          4,
+          0
+        ],
+        [
+          29,
+          2,
+          33,
+          22
+        ],
+        [
+          7,
+          78,
+          23,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.4298333845399427,
+      "score": 6.147717331444413
+    }
+  ]
+}

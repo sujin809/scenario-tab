@@ -1,0 +1,125 @@
+{
+  "cuts": {
+    "age": [
+      17.0,
+      26.0,
+      35.0,
+      46.0,
+      90.0
+    ],
+    "hours-per-week": [
+      1.0,
+      38.0,
+      40.0,
+      42.0,
+      99.0
+    ]
+  },
+  "selected": [
+    {
+      "conditions": {
+        "marital-status": "Widowed",
+        "education": "Some-college",
+        "occupation": "Handlers-cleaners"
+      },
+      "pair_n": [
+        251,
+        26,
+        400
+      ],
+      "pair_clusters": [
+        [
+          0,
+          251,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          11
+        ],
+        [
+          38,
+          135,
+          227,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7555037631819531,
+      "score": 5.562348155550189
+    },
+    {
+      "conditions": {
+        "education": "Bachelors",
+        "workclass": "Federal-gov",
+        "occupation": "Craft-repair"
+      },
+      "pair_n": [
+        119,
+        94,
+        74
+      ],
+      "pair_clusters": [
+        [
+          31,
+          0,
+          88,
+          0
+        ],
+        [
+          29,
+          0,
+          65,
+          0
+        ],
+        [
+          14,
+          22,
+          14,
+          24
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.300810207731639,
+      "score": 5.499656299444969
+    },
+    {
+      "conditions": {
+        "marital-status": "Separated",
+        "workclass": "Local-gov",
+        "occupation": "Prof-specialty"
+      },
+      "pair_n": [
+        63,
+        54,
+        546
+      ],
+      "pair_clusters": [
+        [
+          12,
+          14,
+          0,
+          37
+        ],
+        [
+          17,
+          23,
+          2,
+          12
+        ],
+        [
+          188,
+          21,
+          326,
+          11
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.3702946654065691,
+      "score": 5.358031804121288
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+group,card,rule,ab,ac,bc,train_exact,test_exact,score
+1,1,"{'age': 21, 'marital-status': 'Married-civ-spouse', 'workclass': 'State-gov'}",78,44,890,0,0,7.060697463819215
+1,2,"{'marital-status': 'Separated', 'education': 'Bachelors', 'occupation': 'Machine-op-inspct'}",127,80,87,0,1,6.503754237138636
+1,3,"{'age': 20, 'hours-per-week': 25, 'marital-status': 'Married-civ-spouse'}",72,49,202,0,0,6.4255999000493835
+2,1,"{'age': 21, 'marital-status': 'Married-civ-spouse', 'workclass': 'State-gov'}",59,44,746,0,0,6.580514462564794
+2,2,"{'hours-per-week': 20, 'marital-status': 'Divorced', 'education': '12th'}",159,57,63,0,0,6.380325457028572
+2,3,"{'age': 20, 'hours-per-week': 10, 'marital-status': 'Married-civ-spouse'}",34,38,93,0,0,6.130023726790438
+3,1,"{'workclass': 'Self-emp-not-inc', 'education': '9th', 'occupation': 'Machine-op-inspct'}",53,51,70,0,0,5.891011481032166
+3,2,"{'age': 33, 'workclass': 'Self-emp-not-inc', 'occupation': 'Machine-op-inspct'}",80,80,51,0,0,5.87181670661961
+3,3,"{'marital-status': 'Married-spouse-absent', 'workclass': 'Self-emp-not-inc', 'occupation': 'Machine-op-inspct'}",47,36,51,0,0,5.705935320387494
+4,1,"{'age': 21, 'marital-status': 'Married-civ-spouse', 'workclass': 'State-gov'}",49,44,688,0,0,7.023301773724428
+4,2,"{'hours-per-week': 20, 'marital-status': 'Divorced', 'education': '12th'}",159,57,63,0,0,6.412983149069506
+4,3,"{'age': 29, 'marital-status': 'Divorced', 'education': 'Masters'}",132,56,367,0,0,6.385514975608019
+5,1,"{'age': 22, 'marital-status': 'Married-civ-spouse', 'occupation': 'Prof-specialty'}",90,79,456,0,3,6.965725158206326
+5,2,"{'hours-per-week': 25, 'marital-status': 'Widowed', 'education': '11th'}",45,53,57,0,0,6.42452004953324
+5,3,"{'age': 23, 'marital-status': 'Separated', 'education': 'Assoc-acdm'}",31,49,36,0,0,6.221758649447748

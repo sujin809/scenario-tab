@@ -1,0 +1,502 @@
+{
+  "context": [
+    {
+      "cluster": 1,
+      "n": 5927,
+      "rule": "limit > 165000 & full <= 0.5 & activity > 5.5",
+      "precision": 0.9156971199694831,
+      "recall": 0.8100219335245487,
+      "f1": 0.8596239928379589
+    },
+    {
+      "cluster": 2,
+      "n": 5465,
+      "rule": "activity <= 4.5 & paid <= 0.00941984",
+      "precision": 0.9733566280847347,
+      "recall": 0.8155535224153705,
+      "f1": 0.8874950219036241
+    },
+    {
+      "cluster": 3,
+      "n": 5263,
+      "rule": "full > 2.5 & activity > 4.5 & age > 25.5",
+      "precision": 0.9035294117647059,
+      "recall": 0.7296218886566597,
+      "f1": 0.8073163040050457
+    },
+    {
+      "cluster": 4,
+      "n": 7409,
+      "rule": "limit <= 145000 & util > 0.0736375 & age <= 33.5",
+      "precision": 0.9631091543950205,
+      "recall": 0.8562559049804292,
+      "f1": 0.9065447270648757
+    }
+  ],
+  "n_eligible": 757,
+  "t2": [
+    {
+      "conditions": {
+        "PAY_0": "1 month(s) delay",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "no consumption"
+      },
+      "pair_n": [
+        547,
+        971,
+        255
+      ],
+      "pair_clusters": [
+        [
+          109,
+          50,
+          31,
+          357
+        ],
+        [
+          9,
+          949,
+          9,
+          4
+        ],
+        [
+          6,
+          227,
+          14,
+          8
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.4191273033814201,
+      "score": 7.660696534379633
+    },
+    {
+      "conditions": {
+        "PAY_0": "paid in full",
+        "PAY_2": "revolving credit (minimum paid)",
+        "PAY_3": "2 month(s) delay"
+      },
+      "pair_n": [
+        540,
+        401,
+        541
+      ],
+      "pair_clusters": [
+        [
+          76,
+          51,
+          273,
+          140
+        ],
+        [
+          3,
+          157,
+          183,
+          58
+        ],
+        [
+          110,
+          27,
+          16,
+          388
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.27563111242346805,
+      "score": 7.500903455883312
+    },
+    {
+      "conditions": {
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "paid in full",
+        "PAY_5": "no consumption"
+      },
+      "pair_n": [
+        475,
+        451,
+        329
+      ],
+      "pair_clusters": [
+        [
+          29,
+          49,
+          267,
+          130
+        ],
+        [
+          18,
+          394,
+          13,
+          26
+        ],
+        [
+          0,
+          266,
+          58,
+          5
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.3083104767015663,
+      "score": 7.4265285016426485
+    }
+  ],
+  "t3": {
+    "LIMIT_BAL": [
+      1010000,
+      1030000
+    ]
+  },
+  "registry_top10": [
+    {
+      "conditions": {
+        "PAY_0": "1 month(s) delay",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "no consumption"
+      },
+      "pair_n": [
+        547,
+        971,
+        255
+      ],
+      "pair_clusters": [
+        [
+          109,
+          50,
+          31,
+          357
+        ],
+        [
+          9,
+          949,
+          9,
+          4
+        ],
+        [
+          6,
+          227,
+          14,
+          8
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.4191273033814201,
+      "score": 7.660696534379633
+    },
+    {
+      "conditions": {
+        "PAY_0": "paid in full",
+        "PAY_2": "revolving credit (minimum paid)",
+        "PAY_3": "2 month(s) delay"
+      },
+      "pair_n": [
+        540,
+        401,
+        541
+      ],
+      "pair_clusters": [
+        [
+          76,
+          51,
+          273,
+          140
+        ],
+        [
+          3,
+          157,
+          183,
+          58
+        ],
+        [
+          110,
+          27,
+          16,
+          388
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.27563111242346805,
+      "score": 7.500903455883312
+    },
+    {
+      "conditions": {
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "paid in full",
+        "PAY_5": "no consumption"
+      },
+      "pair_n": [
+        475,
+        451,
+        329
+      ],
+      "pair_clusters": [
+        [
+          29,
+          49,
+          267,
+          130
+        ],
+        [
+          18,
+          394,
+          13,
+          26
+        ],
+        [
+          0,
+          266,
+          58,
+          5
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.3083104767015663,
+      "score": 7.4265285016426485
+    },
+    {
+      "conditions": {
+        "PAY_2": "revolving credit (minimum paid)",
+        "PAY_3": "paid in full",
+        "PAY_4": "no consumption"
+      },
+      "pair_n": [
+        499,
+        450,
+        353
+      ],
+      "pair_clusters": [
+        [
+          29,
+          87,
+          277,
+          106
+        ],
+        [
+          12,
+          411,
+          16,
+          11
+        ],
+        [
+          0,
+          298,
+          51,
+          4
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.27240906196213965,
+      "score": 7.324632597046795
+    },
+    {
+      "conditions": {
+        "PAY_4": "revolving credit (minimum paid)",
+        "PAY_5": "paid in full",
+        "PAY_6": "no consumption"
+      },
+      "pair_n": [
+        706,
+        493,
+        374
+      ],
+      "pair_clusters": [
+        [
+          38,
+          74,
+          421,
+          173
+        ],
+        [
+          44,
+          306,
+          17,
+          126
+        ],
+        [
+          0,
+          270,
+          84,
+          20
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.24974327018035603,
+      "score": 7.274271129525941
+    },
+    {
+      "conditions": {
+        "PAY_2": "paid in full",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "no consumption"
+      },
+      "pair_n": [
+        500,
+        630,
+        255
+      ],
+      "pair_clusters": [
+        [
+          41,
+          52,
+          274,
+          133
+        ],
+        [
+          0,
+          551,
+          72,
+          7
+        ],
+        [
+          6,
+          227,
+          14,
+          8
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.3228945026634087,
+      "score": 7.174967436439584
+    },
+    {
+      "conditions": {
+        "PAY_2": "paid in full",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "2 month(s) delay"
+      },
+      "pair_n": [
+        500,
+        221,
+        413
+      ],
+      "pair_clusters": [
+        [
+          41,
+          52,
+          274,
+          133
+        ],
+        [
+          0,
+          107,
+          92,
+          22
+        ],
+        [
+          88,
+          6,
+          12,
+          307
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.3569864425155086,
+      "score": 7.158239920638165
+    },
+    {
+      "conditions": {
+        "PAY_0": "paid in full",
+        "PAY_2": "revolving credit (minimum paid)",
+        "PAY_3": "no consumption"
+      },
+      "pair_n": [
+        540,
+        402,
+        237
+      ],
+      "pair_clusters": [
+        [
+          76,
+          51,
+          273,
+          140
+        ],
+        [
+          0,
+          342,
+          53,
+          7
+        ],
+        [
+          7,
+          204,
+          14,
+          12
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.30907214903362756,
+      "score": 7.011782360051573
+    },
+    {
+      "conditions": {
+        "PAY_4": "paid in full",
+        "PAY_5": "revolving credit (minimum paid)",
+        "PAY_6": "no consumption"
+      },
+      "pair_n": [
+        1042,
+        613,
+        295
+      ],
+      "pair_clusters": [
+        [
+          35,
+          199,
+          639,
+          169
+        ],
+        [
+          0,
+          474,
+          115,
+          24
+        ],
+        [
+          32,
+          137,
+          13,
+          113
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.25091921612262713,
+      "score": 6.990017712712901
+    },
+    {
+      "conditions": {
+        "PAY_2": "2 month(s) delay",
+        "PAY_3": "revolving credit (minimum paid)",
+        "PAY_4": "no consumption"
+      },
+      "pair_n": [
+        678,
+        128,
+        255
+      ],
+      "pair_clusters": [
+        [
+          131,
+          37,
+          25,
+          485
+        ],
+        [
+          0,
+          124,
+          4,
+          0
+        ],
+        [
+          6,
+          227,
+          14,
+          8
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.474972582590052,
+      "score": 6.960897266065929
+    }
+  ]
+}

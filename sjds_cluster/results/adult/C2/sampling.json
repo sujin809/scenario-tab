@@ -1,0 +1,848 @@
+[
+  {
+    "uid": 0,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      12567,
+      43975
+    ],
+    "folds": 2,
+    "parents": {
+      "sex": [],
+      "race": [
+        "sex"
+      ],
+      "native-country": [
+        "race"
+      ],
+      "age": [
+        "sex",
+        "race"
+      ],
+      "education": [
+        "age",
+        "native-country",
+        "sex"
+      ],
+      "marital-status": [
+        "age",
+        "sex",
+        "education"
+      ],
+      "relationship": [
+        "marital-status",
+        "sex",
+        "age"
+      ],
+      "workclass": [
+        "education",
+        "age",
+        "sex"
+      ],
+      "occupation": [
+        "workclass",
+        "education",
+        "sex",
+        "age"
+      ],
+      "hours-per-week": [
+        "occupation",
+        "workclass",
+        "sex",
+        "age"
+      ],
+      "capital-gain": [
+        "education",
+        "hours-per-week",
+        "age",
+        "occupation"
+      ],
+      "capital-loss": [
+        "capital-gain",
+        "education",
+        "age",
+        "hours-per-week"
+      ]
+    },
+    "weights": {
+      "sex": [
+        1.0,
+        0.0
+      ],
+      "race": [
+        1.0,
+        0.0
+      ],
+      "native-country": [
+        0.7,
+        0.3
+      ],
+      "age": [
+        0.95,
+        0.05
+      ],
+      "education": [
+        0.95,
+        0.05
+      ],
+      "marital-status": [
+        1.0,
+        0.0
+      ],
+      "relationship": [
+        0.7,
+        0.3
+      ],
+      "workclass": [
+        1.0,
+        0.0
+      ],
+      "occupation": [
+        0.95,
+        0.05
+      ],
+      "hours-per-week": [
+        0.7,
+        0.3
+      ],
+      "capital-gain": [
+        0.7,
+        0.3
+      ],
+      "capital-loss": [
+        1.0,
+        0.0
+      ]
+    },
+    "candidates": 1286,
+    "eligible": 1275,
+    "n": 343,
+    "unique": 338
+  },
+  {
+    "uid": 1,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      15752,
+      43975
+    ],
+    "folds": 2,
+    "parents": {
+      "sex": [],
+      "race": [
+        "sex"
+      ],
+      "native-country": [
+        "race"
+      ],
+      "age": [
+        "sex",
+        "race"
+      ],
+      "education": [
+        "age",
+        "native-country",
+        "sex"
+      ],
+      "marital-status": [
+        "age",
+        "sex",
+        "education"
+      ],
+      "relationship": [
+        "marital-status",
+        "sex",
+        "age"
+      ],
+      "workclass": [
+        "education",
+        "age",
+        "sex"
+      ],
+      "occupation": [
+        "workclass",
+        "education",
+        "sex",
+        "age"
+      ],
+      "hours-per-week": [
+        "occupation",
+        "workclass",
+        "sex",
+        "age"
+      ],
+      "capital-gain": [
+        "education",
+        "hours-per-week",
+        "age",
+        "occupation"
+      ],
+      "capital-loss": [
+        "capital-gain",
+        "education",
+        "age",
+        "hours-per-week"
+      ]
+    },
+    "weights": {
+      "sex": [
+        0.85,
+        0.15
+      ],
+      "race": [
+        1.0,
+        0.0
+      ],
+      "native-country": [
+        0.7,
+        0.3
+      ],
+      "age": [
+        0.95,
+        0.05
+      ],
+      "education": [
+        0.7,
+        0.3
+      ],
+      "marital-status": [
+        1.0,
+        0.0
+      ],
+      "relationship": [
+        0.7,
+        0.3
+      ],
+      "workclass": [
+        0.7,
+        0.3
+      ],
+      "occupation": [
+        0.7,
+        0.3
+      ],
+      "hours-per-week": [
+        0.7,
+        0.3
+      ],
+      "capital-gain": [
+        0.85,
+        0.15
+      ],
+      "capital-loss": [
+        0.85,
+        0.15
+      ]
+    },
+    "candidates": 1612,
+    "eligible": 1595,
+    "n": 430,
+    "unique": 426
+  },
+  {
+    "uid": 2,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      8904,
+      43975
+    ],
+    "folds": 2,
+    "parents": {
+      "sex": [],
+      "race": [
+        "sex"
+      ],
+      "native-country": [
+        "race"
+      ],
+      "age": [
+        "sex",
+        "race"
+      ],
+      "education": [
+        "age",
+        "native-country",
+        "sex"
+      ],
+      "marital-status": [
+        "age",
+        "sex",
+        "education"
+      ],
+      "relationship": [
+        "marital-status",
+        "sex",
+        "age"
+      ],
+      "workclass": [
+        "education",
+        "age",
+        "sex"
+      ],
+      "occupation": [
+        "workclass",
+        "education",
+        "sex",
+        "age"
+      ],
+      "hours-per-week": [
+        "occupation",
+        "workclass",
+        "sex",
+        "age"
+      ],
+      "capital-gain": [
+        "education",
+        "hours-per-week",
+        "age",
+        "occupation"
+      ],
+      "capital-loss": [
+        "capital-gain",
+        "education",
+        "age",
+        "hours-per-week"
+      ]
+    },
+    "weights": {
+      "sex": [
+        1.0,
+        0.0
+      ],
+      "race": [
+        1.0,
+        0.0
+      ],
+      "native-country": [
+        0.7,
+        0.3
+      ],
+      "age": [
+        0.95,
+        0.05
+      ],
+      "education": [
+        0.7,
+        0.3
+      ],
+      "marital-status": [
+        1.0,
+        0.0
+      ],
+      "relationship": [
+        0.7,
+        0.3
+      ],
+      "workclass": [
+        0.7,
+        0.3
+      ],
+      "occupation": [
+        0.7,
+        0.3
+      ],
+      "hours-per-week": [
+        0.7,
+        0.3
+      ],
+      "capital-gain": [
+        0.7,
+        0.3
+      ],
+      "capital-loss": [
+        0.85,
+        0.15
+      ]
+    },
+    "candidates": 911,
+    "eligible": 882,
+    "n": 243,
+    "unique": 241
+  },
+  {
+    "uid": 3,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      6752,
+      43975
+    ],
+    "folds": 2,
+    "parents": {
+      "sex": [],
+      "race": [
+        "sex"
+      ],
+      "native-country": [
+        "race"
+      ],
+      "age": [
+        "sex",
+        "race"
+      ],
+      "education": [
+        "age",
+        "native-country",
+        "sex"
+      ],
+      "marital-status": [
+        "age",
+        "sex",
+        "education"
+      ],
+      "relationship": [
+        "marital-status",
+        "sex",
+        "age"
+      ],
+      "workclass": [
+        "education",
+        "age",
+        "sex"
+      ],
+      "occupation": [
+        "workclass",
+        "education",
+        "sex",
+        "age"
+      ],
+      "hours-per-week": [
+        "occupation",
+        "workclass",
+        "sex",
+        "age"
+      ],
+      "capital-gain": [
+        "education",
+        "hours-per-week",
+        "age",
+        "occupation"
+      ],
+      "capital-loss": [
+        "capital-gain",
+        "education",
+        "age",
+        "hours-per-week"
+      ]
+    },
+    "weights": {
+      "sex": [
+        1.0,
+        0.0
+      ],
+      "race": [
+        1.0,
+        0.0
+      ],
+      "native-country": [
+        0.85,
+        0.15
+      ],
+      "age": [
+        0.95,
+        0.05
+      ],
+      "education": [
+        0.95,
+        0.05
+      ],
+      "marital-status": [
+        0.95,
+        0.05
+      ],
+      "relationship": [
+        0.7,
+        0.3
+      ],
+      "workclass": [
+        0.95,
+        0.05
+      ],
+      "occupation": [
+        0.95,
+        0.05
+      ],
+      "hours-per-week": [
+        0.7,
+        0.3
+      ],
+      "capital-gain": [
+        0.7,
+        0.3
+      ],
+      "capital-loss": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 690,
+    "eligible": 622,
+    "n": 184,
+    "unique": 184
+  },
+  {
+    "uid": "pair1",
+    "kind": 2,
+    "conditions": {
+      "age": 21,
+      "marital-status": "Married-civ-spouse",
+      "workclass": "State-gov"
+    },
+    "reference_n": [
+      59,
+      44,
+      746
+    ],
+    "folds": 4,
+    "parents": {
+      "sex": [
+        "marital-status",
+        "workclass"
+      ],
+      "race": [
+        "sex",
+        "marital-status"
+      ],
+      "native-country": [
+        "race",
+        "marital-status"
+      ],
+      "education": [
+        "age",
+        "native-country",
+        "sex",
+        "marital-status",
+        "workclass"
+      ],
+      "relationship": [
+        "marital-status",
+        "sex",
+        "age",
+        "workclass"
+      ],
+      "occupation": [
+        "workclass",
+        "education",
+        "sex",
+        "age",
+        "marital-status"
+      ],
+      "hours-per-week": [
+        "occupation",
+        "workclass",
+        "sex",
+        "age",
+        "marital-status"
+      ],
+      "capital-gain": [
+        "education",
+        "hours-per-week",
+        "age",
+        "occupation"
+      ],
+      "capital-loss": [
+        "capital-gain",
+        "education",
+        "age",
+        "hours-per-week"
+      ]
+    },
+    "weights": {
+      "sex": [
+        0.09375343268061091,
+        0.5665925809028736,
+        0.3396539864165155
+      ],
+      "race": [
+        0.09157111508405329,
+        0.07830281484365322,
+        0.8301260700722934
+      ],
+      "native-country": [
+        0.18400353971481312,
+        0.15808877326670984,
+        0.657907687018477
+      ],
+      "education": [
+        0.09688217736985591,
+        0.07620242097309532,
+        0.8269154016570488
+      ],
+      "relationship": [
+        0.6165637344375566,
+        0.037339516580417,
+        0.3460967489820263
+      ],
+      "occupation": [
+        0.07096449835241989,
+        0.08374337970865828,
+        0.8452921219389218
+      ],
+      "hours-per-week": [
+        0.18776191433971656,
+        0.16174810730184128,
+        0.6504899783584421
+      ],
+      "capital-gain": [
+        0.09226070454953565,
+        0.5796740876761917,
+        0.32806520777427267
+      ],
+      "capital-loss": [
+        0.09226070454953565,
+        0.07967408767619168,
+        0.8280652077742727
+      ]
+    },
+    "candidates": 800,
+    "eligible": 755,
+    "n": 400,
+    "unique": 318
+  },
+  {
+    "uid": "pair2",
+    "kind": 2,
+    "conditions": {
+      "hours-per-week": 20,
+      "marital-status": "Divorced",
+      "education": "12th"
+    },
+    "reference_n": [
+      159,
+      57,
+      63
+    ],
+    "folds": 5,
+    "parents": {
+      "sex": [
+        "marital-status",
+        "hours-per-week",
+        "education"
+      ],
+      "race": [
+        "sex",
+        "marital-status"
+      ],
+      "native-country": [
+        "race",
+        "education",
+        "marital-status"
+      ],
+      "age": [
+        "sex",
+        "race",
+        "marital-status",
+        "education",
+        "hours-per-week"
+      ],
+      "relationship": [
+        "marital-status",
+        "sex",
+        "age",
+        "education",
+        "hours-per-week"
+      ],
+      "workclass": [
+        "education",
+        "age",
+        "sex",
+        "hours-per-week",
+        "marital-status"
+      ],
+      "occupation": [
+        "workclass",
+        "education",
+        "sex",
+        "age",
+        "hours-per-week",
+        "marital-status"
+      ],
+      "capital-gain": [
+        "education",
+        "hours-per-week",
+        "age",
+        "occupation"
+      ],
+      "capital-loss": [
+        "capital-gain",
+        "education",
+        "age",
+        "hours-per-week"
+      ]
+    },
+    "weights": {
+      "sex": [
+        0.2393072860252694,
+        0.11700503872884761,
+        0.6436876752458829
+      ],
+      "race": [
+        0.22479349867533355,
+        0.13329436615016987,
+        0.6419121351744965
+      ],
+      "native-country": [
+        0.7164593420091451,
+        0.1373606372798484,
+        0.14618002071100658
+      ],
+      "age": [
+        0.7337629810742426,
+        0.11619853986237307,
+        0.15003847906338436
+      ],
+      "relationship": [
+        0.7631648959981874,
+        0.06423667350509246,
+        0.1725984304967202
+      ],
+      "workclass": [
+        0.7239135432011745,
+        0.1361065617460588,
+        0.1399798950527667
+      ],
+      "occupation": [
+        0.41202007624814935,
+        0.2912909798603065,
+        0.2966889438915441
+      ],
+      "capital-gain": [
+        0.7243957696245524,
+        0.13435490645432055,
+        0.141249323921127
+      ],
+      "capital-loss": [
+        0.2243957696245524,
+        0.6343549064543206,
+        0.141249323921127
+      ]
+    },
+    "candidates": 800,
+    "eligible": 738,
+    "n": 400,
+    "unique": 381
+  },
+  {
+    "uid": "pair3",
+    "kind": 2,
+    "conditions": {
+      "age": 20,
+      "hours-per-week": 10,
+      "marital-status": "Married-civ-spouse"
+    },
+    "reference_n": [
+      34,
+      38,
+      93
+    ],
+    "folds": 1,
+    "parents": {
+      "sex": [
+        "marital-status",
+        "hours-per-week"
+      ],
+      "race": [
+        "sex",
+        "marital-status"
+      ],
+      "native-country": [
+        "race",
+        "marital-status"
+      ],
+      "education": [
+        "age",
+        "native-country",
+        "sex",
+        "marital-status",
+        "hours-per-week"
+      ],
+      "relationship": [
+        "marital-status",
+        "sex",
+        "age",
+        "hours-per-week"
+      ],
+      "workclass": [
+        "education",
+        "age",
+        "sex",
+        "hours-per-week",
+        "marital-status"
+      ],
+      "occupation": [
+        "workclass",
+        "education",
+        "sex",
+        "age",
+        "hours-per-week",
+        "marital-status"
+      ],
+      "capital-gain": [
+        "education",
+        "hours-per-week",
+        "age",
+        "occupation"
+      ],
+      "capital-loss": [
+        "capital-gain",
+        "education",
+        "age",
+        "hours-per-week"
+      ]
+    },
+    "weights": {
+      "sex": [
+        0.23345028982907784,
+        0.28828952589898604,
+        0.4782601842719361
+      ],
+      "race": [
+        0.6328371553538323,
+        0.14221545669539257,
+        0.2249473879507751
+      ],
+      "native-country": [
+        0.13362856881673849,
+        0.14300279701821556,
+        0.7233686341650459
+      ],
+      "education": [
+        0.12861862419812356,
+        0.6497509339217351,
+        0.22163044188014125
+      ],
+      "relationship": [
+        0.06734115692658056,
+        0.1819507564572373,
+        0.7507080866161822
+      ],
+      "workclass": [
+        0.1369820646941179,
+        0.6416673601253227,
+        0.22135057518055948
+      ],
+      "occupation": [
+        0.635856495942068,
+        0.1391471219480244,
+        0.22499638210990772
+      ],
+      "capital-gain": [
+        0.6347323676205976,
+        0.14243747995036585,
+        0.2228301524290366
+      ],
+      "capital-loss": [
+        0.13473236762059754,
+        0.14243747995036585,
+        0.7228301524290366
+      ]
+    },
+    "candidates": 1056,
+    "eligible": 799,
+    "n": 400,
+    "unique": 267
+  }
+]

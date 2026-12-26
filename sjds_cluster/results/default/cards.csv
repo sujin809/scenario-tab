@@ -1,0 +1,16 @@
+group,card,rule,ab,ac,bc,train_exact,test_exact,score
+1,1,"{'PAY_0': '1 month(s) delay', 'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'no consumption'}",741,960,257,0,0,7.8217145087537565
+1,2,"{'PAY_0': 'paid in full', 'PAY_2': 'revolving credit (minimum paid)', 'PAY_3': '2 month(s) delay'}",579,434,714,0,0,7.508242657245923
+1,3,"{'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'paid in full', 'PAY_5': 'no consumption'}",543,448,336,0,0,7.41085410645144
+2,1,"{'PAY_0': 'paid in full', 'PAY_2': 'revolving credit (minimum paid)', 'PAY_3': '2 month(s) delay'}",538,273,808,0,0,6.97713414438988
+2,2,"{'PAY_4': '2 month(s) delay', 'PAY_5': 'revolving credit (minimum paid)', 'PAY_6': '2 month(s) delay'}",973,1371,731,0,0,6.621451386994061
+2,3,"{'PAY_2': '2 month(s) delay', 'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': '2 month(s) delay'}",1080,1538,667,0,0,6.536859810943303
+3,1,"{'PAY_0': '1 month(s) delay', 'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'no consumption'}",828,966,251,0,0,7.813439420497795
+3,2,"{'LIMIT_BAL': 360000, 'PAY_2': 'paid in full', 'PAY_3': 'revolving credit (minimum paid)'}",129,174,267,0,13,7.661648979618155
+3,3,"{'PAY_2': 'paid in full', 'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'no consumption'}",267,567,251,0,0,7.067874498052205
+4,1,"{'PAY_0': '1 month(s) delay', 'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'no consumption'}",547,971,255,0,0,7.660696534379633
+4,2,"{'PAY_0': 'paid in full', 'PAY_2': 'revolving credit (minimum paid)', 'PAY_3': '2 month(s) delay'}",540,401,541,0,0,7.500903455883312
+4,3,"{'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'paid in full', 'PAY_5': 'no consumption'}",475,451,329,0,0,7.4265285016426485
+5,1,"{'PAY_0': '1 month(s) delay', 'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'no consumption'}",512,968,256,0,0,7.677059007308505
+5,2,"{'PAY_0': 'paid in full', 'PAY_2': 'revolving credit (minimum paid)', 'PAY_3': '2 month(s) delay'}",476,385,468,0,0,7.52589438107622
+5,3,"{'PAY_3': 'revolving credit (minimum paid)', 'PAY_4': 'paid in full', 'PAY_5': 'no consumption'}",446,444,332,0,0,7.3989317260943706

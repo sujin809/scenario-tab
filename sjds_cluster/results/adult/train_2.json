@@ -1,0 +1,497 @@
+{
+  "context": [
+    {
+      "cluster": 1,
+      "n": 12567,
+      "rule": "marital-status=Married-civ-spouse & NOT occupation=Prof-specialty & workclass=Private",
+      "precision": 1.0,
+      "recall": 0.8137980424922416,
+      "f1": 0.8973414056330613
+    },
+    {
+      "cluster": 2,
+      "n": 15752,
+      "rule": "marital-status=Never-married",
+      "precision": 0.9761712690040335,
+      "recall": 0.9986668359573387,
+      "f1": 0.9872909279191641
+    },
+    {
+      "cluster": 3,
+      "n": 8904,
+      "rule": "marital-status=Divorced",
+      "precision": 0.9541685511834765,
+      "recall": 0.7108041329739443,
+      "f1": 0.8147003926111862
+    },
+    {
+      "cluster": 4,
+      "n": 6752,
+      "rule": "occupation=Prof-specialty",
+      "precision": 0.6272027373823781,
+      "recall": 0.5429502369668247,
+      "f1": 0.5820433436532507
+    }
+  ],
+  "n_eligible": 2256,
+  "t2": [
+    {
+      "conditions": {
+        "age": 21,
+        "marital-status": "Married-civ-spouse",
+        "workclass": "State-gov"
+      },
+      "pair_n": [
+        59,
+        44,
+        746
+      ],
+      "pair_clusters": [
+        [
+          54,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          44,
+          0,
+          0
+        ],
+        [
+          194,
+          0,
+          0,
+          552
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.8005405975569317,
+      "score": 6.580514462564794
+    },
+    {
+      "conditions": {
+        "hours-per-week": 20,
+        "marital-status": "Divorced",
+        "education": "12th"
+      },
+      "pair_n": [
+        159,
+        57,
+        63
+      ],
+      "pair_clusters": [
+        [
+          0,
+          0,
+          157,
+          2
+        ],
+        [
+          0,
+          53,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          63,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6276781517068397,
+      "score": 6.380325457028572
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 10,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        34,
+        38,
+        93
+      ],
+      "pair_clusters": [
+        [
+          0,
+          33,
+          1,
+          0
+        ],
+        [
+          37,
+          0,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          0,
+          58
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7955818323029382,
+      "score": 6.130023726790438
+    }
+  ],
+  "t3": null,
+  "registry_top10": [
+    {
+      "conditions": {
+        "age": 21,
+        "marital-status": "Married-civ-spouse",
+        "workclass": "State-gov"
+      },
+      "pair_n": [
+        59,
+        44,
+        746
+      ],
+      "pair_clusters": [
+        [
+          54,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          44,
+          0,
+          0
+        ],
+        [
+          194,
+          0,
+          0,
+          552
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.8005405975569317,
+      "score": 6.580514462564794
+    },
+    {
+      "conditions": {
+        "hours-per-week": 20,
+        "marital-status": "Divorced",
+        "education": "12th"
+      },
+      "pair_n": [
+        159,
+        57,
+        63
+      ],
+      "pair_clusters": [
+        [
+          0,
+          0,
+          157,
+          2
+        ],
+        [
+          0,
+          53,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          63,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6276781517068397,
+      "score": 6.380325457028572
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "marital-status": "Married-civ-spouse",
+        "workclass": "State-gov"
+      },
+      "pair_n": [
+        38,
+        31,
+        746
+      ],
+      "pair_clusters": [
+        [
+          37,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          31,
+          0,
+          0
+        ],
+        [
+          194,
+          0,
+          0,
+          552
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.8486298093808674,
+      "score": 6.142864885330044
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 10,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        34,
+        38,
+        93
+      ],
+      "pair_clusters": [
+        [
+          0,
+          33,
+          1,
+          0
+        ],
+        [
+          37,
+          0,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          0,
+          58
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7955818323029382,
+      "score": 6.130023726790438
+    },
+    {
+      "conditions": {
+        "marital-status": "Separated",
+        "education": "Bachelors",
+        "occupation": "Handlers-cleaners"
+      },
+      "pair_n": [
+        136,
+        52,
+        79
+      ],
+      "pair_clusters": [
+        [
+          0,
+          0,
+          60,
+          76
+        ],
+        [
+          0,
+          0,
+          51,
+          1
+        ],
+        [
+          31,
+          35,
+          8,
+          5
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5839635047231565,
+      "score": 6.080686640178309
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 25,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        74,
+        38,
+        162
+      ],
+      "pair_clusters": [
+        [
+          0,
+          72,
+          2,
+          0
+        ],
+        [
+          37,
+          0,
+          0,
+          1
+        ],
+        [
+          98,
+          0,
+          0,
+          64
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7155424001543631,
+      "score": 6.049693423850012
+    },
+    {
+      "conditions": {
+        "age": 29,
+        "marital-status": "Divorced",
+        "education": "Masters"
+      },
+      "pair_n": [
+        132,
+        56,
+        367
+      ],
+      "pair_clusters": [
+        [
+          0,
+          0,
+          129,
+          3
+        ],
+        [
+          6,
+          31,
+          0,
+          19
+        ],
+        [
+          0,
+          0,
+          242,
+          125
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5402830566717737,
+      "score": 6.031370641100039
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 15,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        39,
+        38,
+        108
+      ],
+      "pair_clusters": [
+        [
+          0,
+          39,
+          0,
+          0
+        ],
+        [
+          37,
+          0,
+          0,
+          1
+        ],
+        [
+          68,
+          0,
+          0,
+          40
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7082970977295386,
+      "score": 6.025532386920071
+    },
+    {
+      "conditions": {
+        "age": 25,
+        "marital-status": "Divorced",
+        "occupation": "Transport-moving"
+      },
+      "pair_n": [
+        60,
+        48,
+        254
+      ],
+      "pair_clusters": [
+        [
+          0,
+          0,
+          59,
+          1
+        ],
+        [
+          23,
+          24,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          254,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6017687889867503,
+      "score": 6.023578709977067
+    },
+    {
+      "conditions": {
+        "age": 22,
+        "marital-status": "Married-civ-spouse",
+        "workclass": "Local-gov"
+      },
+      "pair_n": [
+        85,
+        32,
+        1253
+      ],
+      "pair_clusters": [
+        [
+          78,
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          31,
+          1,
+          0
+        ],
+        [
+          360,
+          0,
+          0,
+          893
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7897751404217601,
+      "score": 6.01009199778364
+    }
+  ]
+}

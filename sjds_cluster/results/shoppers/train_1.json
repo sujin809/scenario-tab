@@ -1,0 +1,502 @@
+{
+  "context": [
+    {
+      "cluster": 1,
+      "n": 1680,
+      "rule": "VisitorType=New_Visitor & BounceRates <= 0.0381818",
+      "precision": 1.0,
+      "recall": 0.9803571428571428,
+      "f1": 0.9900811541929666
+    },
+    {
+      "cluster": 2,
+      "n": 2830,
+      "rule": "ProductRelated > 14.5 & VisitorType=Returning_Visitor",
+      "precision": 0.8536756946887091,
+      "recall": 0.8575971731448764,
+      "f1": 0.8556319407720783
+    },
+    {
+      "cluster": 3,
+      "n": 1925,
+      "rule": "ExitRates > 0.0739883 & ProductRelated_Duration <= 358.125",
+      "precision": 0.9281288723667905,
+      "recall": 0.7781818181818182,
+      "f1": 0.846566826787228
+    },
+    {
+      "cluster": 4,
+      "n": 2442,
+      "rule": "BounceRates <= 7.837e-05 & NOT VisitorType=New_Visitor & ProductRelated <= 20.5",
+      "precision": 0.8849094567404426,
+      "recall": 0.9004914004914005,
+      "f1": 0.8926324335295311
+    }
+  ],
+  "n_eligible": 50,
+  "t2": [
+    {
+      "conditions": {
+        "ProductRelated": 16,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        50,
+        43,
+        37
+      ],
+      "pair_clusters": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          2,
+          18
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6310032920703699,
+      "score": 5.726884509701771
+    },
+    {
+      "conditions": {
+        "Administrative": 3,
+        "ProductRelated": 2,
+        "TrafficType": "13"
+      },
+      "pair_n": [
+        29,
+        23,
+        39
+      ],
+      "pair_clusters": [
+        [
+          18,
+          0,
+          2,
+          9
+        ],
+        [
+          0,
+          21,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          8
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.8060143804335965,
+      "score": 5.509683574047602
+    },
+    {
+      "conditions": {
+        "Administrative": 1,
+        "ProductRelated": 4,
+        "Region": "4"
+      },
+      "pair_n": [
+        30,
+        83,
+        36
+      ],
+      "pair_clusters": [
+        [
+          11,
+          0,
+          7,
+          12
+        ],
+        [
+          20,
+          36,
+          9,
+          18
+        ],
+        [
+          2,
+          0,
+          12,
+          22
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.2547569605053639,
+      "score": 4.230293737420018
+    }
+  ],
+  "t3": {
+    "Administrative": [
+      17,
+      19
+    ]
+  },
+  "registry_top10": [
+    {
+      "conditions": {
+        "ProductRelated": 16,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        50,
+        43,
+        37
+      ],
+      "pair_clusters": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          2,
+          18
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6310032920703699,
+      "score": 5.726884509701771
+    },
+    {
+      "conditions": {
+        "ProductRelated": 17,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        42,
+        34,
+        37
+      ],
+      "pair_clusters": [
+        [
+          42,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          1,
+          6
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6387297034466402,
+      "score": 5.622416158568345
+    },
+    {
+      "conditions": {
+        "ProductRelated": 14,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        50,
+        34,
+        37
+      ],
+      "pair_clusters": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          2,
+          14
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6264148434908161,
+      "score": 5.582562596103163
+    },
+    {
+      "conditions": {
+        "ProductRelated": 13,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        70,
+        46,
+        37
+      ],
+      "pair_clusters": [
+        [
+          70,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          14,
+          22
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5834341044714777,
+      "score": 5.569379427859898
+    },
+    {
+      "conditions": {
+        "ProductRelated": 24,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        31,
+        32,
+        37
+      ],
+      "pair_clusters": [
+        [
+          31,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          32,
+          0,
+          0
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6625226071615784,
+      "score": 5.555762029159597
+    },
+    {
+      "conditions": {
+        "ProductRelated": 9,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        63,
+        63,
+        37
+      ],
+      "pair_clusters": [
+        [
+          63,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          27,
+          28
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5726483496653221,
+      "score": 5.533666999726913
+    },
+    {
+      "conditions": {
+        "Administrative": 3,
+        "ProductRelated": 2,
+        "TrafficType": "13"
+      },
+      "pair_n": [
+        29,
+        23,
+        39
+      ],
+      "pair_clusters": [
+        [
+          18,
+          0,
+          2,
+          9
+        ],
+        [
+          0,
+          21,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          8
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.8060143804335965,
+      "score": 5.509683574047602
+    },
+    {
+      "conditions": {
+        "ProductRelated": 22,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        36,
+        30,
+        37
+      ],
+      "pair_clusters": [
+        [
+          36,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          0,
+          4
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6625226071615784,
+      "score": 5.5048671492499945
+    },
+    {
+      "conditions": {
+        "ProductRelated": 3,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        69,
+        89,
+        37
+      ],
+      "pair_clusters": [
+        [
+          66,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          38,
+          51
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5307159163058452,
+      "score": 5.394825626109108
+    },
+    {
+      "conditions": {
+        "ProductRelated": 19,
+        "VisitorType": "New_Visitor",
+        "TrafficType": "1"
+      },
+      "pair_n": [
+        29,
+        26,
+        37
+      ],
+      "pair_clusters": [
+        [
+          29,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0,
+          4
+        ],
+        [
+          33,
+          0,
+          4,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6625226071615784,
+      "score": 5.283404687489064
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "cuts": {
+    "age": [
+      17.0,
+      26.0,
+      36.0,
+      47.0,
+      90.0
+    ],
+    "hours-per-week": [
+      1.0,
+      40.0,
+      45.0,
+      99.0
+    ]
+  },
+  "selected": [
+    {
+      "conditions": {
+        "marital-status": "Separated",
+        "education": "Bachelors",
+        "occupation": "Machine-op-inspct"
+      },
+      "pair_n": [
+        127,
+        80,
+        87
+      ],
+      "pair_clusters": [
+        [
+          0,
+          77,
+          50,
+          0
+        ],
+        [
+          4,
+          14,
+          0,
+          62
+        ],
+        [
+          29,
+          51,
+          7,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5273262706165492,
+      "score": 6.503754237138636
+    },
+    {
+      "conditions": {
+        "marital-status": "Separated",
+        "workclass": "Self-emp-not-inc",
+        "occupation": "Machine-op-inspct"
+      },
+      "pair_n": [
+        71,
+        80,
+        48
+      ],
+      "pair_clusters": [
+        [
+          0,
+          0,
+          71,
+          0
+        ],
+        [
+          4,
+          14,
+          0,
+          62
+        ],
+        [
+          8,
+          0,
+          40,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6385363437598448,
+      "score": 6.153827313104655
+    },
+    {
+      "conditions": {
+        "age": 0,
+        "education": "Masters",
+        "workclass": "Self-emp-inc"
+      },
+      "pair_n": [
+        108,
+        95,
+        94
+      ],
+      "pair_clusters": [
+        [
+          94,
+          11,
+          3,
+          0
+        ],
+        [
+          80,
+          0,
+          15,
+          0
+        ],
+        [
+          10,
+          0,
+          84,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.3766655648931003,
+      "score": 6.115199871073002
+    }
+  ]
+}

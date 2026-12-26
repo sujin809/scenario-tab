@@ -1,0 +1,3553 @@
+[
+  {
+    "uid": "c1",
+    "kind": 1,
+    "conditions": {
+      "Browser": {
+        "in": [
+          "2"
+        ]
+      },
+      "OperatingSystems": {
+        "in": [
+          "1"
+        ]
+      }
+    },
+    "reference_n": [
+      190,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.7,
+        0.3
+      ],
+      "SpecialDay": [
+        0.7,
+        0.3
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        0.7,
+        0.3
+      ],
+      "OperatingSystems": [
+        1,
+        0
+      ],
+      "Browser": [
+        1,
+        0
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.85,
+        0.15
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 791,
+    "eligible": 791,
+    "n": 211,
+    "unique": 211
+  },
+  {
+    "uid": "c2",
+    "kind": 1,
+    "conditions": {
+      "Informational": {
+        "in": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "Informational_Duration": {
+        "range": [
+          41.65,
+          2549
+        ]
+      }
+    },
+    "reference_n": [
+      190,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.7,
+        0.3
+      ],
+      "SpecialDay": [
+        0.7,
+        0.3
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        0.7,
+        0.3
+      ],
+      "OperatingSystems": [
+        1.0,
+        0.0
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        1,
+        0
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        1,
+        0
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 791,
+    "eligible": 772,
+    "n": 211,
+    "unique": 211
+  },
+  {
+    "uid": "c3",
+    "kind": 1,
+    "conditions": {
+      "VisitorType": {
+        "in": [
+          "New_Visitor"
+        ]
+      },
+      "Month": {
+        "in": [
+          "Nov"
+        ]
+      }
+    },
+    "reference_n": [
+      311,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1,
+        0
+      ],
+      "SpecialDay": [
+        1.0,
+        0.0
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        1,
+        0
+      ],
+      "OperatingSystems": [
+        0.85,
+        0.15
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 1297,
+    "eligible": 1280,
+    "n": 346,
+    "unique": 346
+  },
+  {
+    "uid": "c6",
+    "kind": 1,
+    "conditions": {
+      "ProductRelated": {
+        "range": [
+          64,
+          534
+        ]
+      },
+      "ProductRelated_Duration": {
+        "range": [
+          2524,
+          63970
+        ]
+      }
+    },
+    "reference_n": [
+      510,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1.0,
+        0.0
+      ],
+      "SpecialDay": [
+        0.7,
+        0.3
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        0.95,
+        0.05
+      ],
+      "OperatingSystems": [
+        1.0,
+        0.0
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.95,
+        0.05
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        1,
+        0
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        1,
+        0
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 2126,
+    "eligible": 1830,
+    "n": 567,
+    "unique": 567
+  },
+  {
+    "uid": "c4",
+    "kind": 1,
+    "conditions": {
+      "ProductRelated": {
+        "range": [
+          0,
+          3
+        ]
+      },
+      "BounceRates": {
+        "range": [
+          0.04378,
+          0.2
+        ]
+      }
+    },
+    "reference_n": [
+      668,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.7,
+        0.3
+      ],
+      "SpecialDay": [
+        0.7,
+        0.3
+      ],
+      "Weekend": [
+        0.95,
+        0.05
+      ],
+      "VisitorType": [
+        0.95,
+        0.05
+      ],
+      "OperatingSystems": [
+        0.7,
+        0.3
+      ],
+      "Browser": [
+        0.85,
+        0.15
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        1.0,
+        0.0
+      ],
+      "Administrative": [
+        0.95,
+        0.05
+      ],
+      "ProductRelated": [
+        1,
+        0
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.85,
+        0.15
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        1,
+        0
+      ],
+      "PageValues": [
+        1.0,
+        0.0
+      ]
+    },
+    "candidates": 2786,
+    "eligible": 2757,
+    "n": 743,
+    "unique": 672
+  },
+  {
+    "uid": "c5",
+    "kind": 1,
+    "conditions": {
+      "ProductRelated": {
+        "range": [
+          0,
+          3
+        ]
+      },
+      "ExitRates": {
+        "range": [
+          0.09072,
+          0.2
+        ]
+      }
+    },
+    "reference_n": [
+      174,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.7,
+        0.3
+      ],
+      "SpecialDay": [
+        0.7,
+        0.3
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        1.0,
+        0.0
+      ],
+      "OperatingSystems": [
+        0.7,
+        0.3
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        1.0,
+        0.0
+      ],
+      "Administrative": [
+        1.0,
+        0.0
+      ],
+      "ProductRelated": [
+        1,
+        0
+      ],
+      "Informational_Duration": [
+        1.0,
+        0.0
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        1,
+        0
+      ],
+      "BounceRates": [
+        1.0,
+        0.0
+      ],
+      "PageValues": [
+        1.0,
+        0.0
+      ]
+    },
+    "candidates": 727,
+    "eligible": 719,
+    "n": 194,
+    "unique": 194
+  },
+  {
+    "uid": "c8",
+    "kind": 1,
+    "conditions": {
+      "SpecialDay": {
+        "in": [
+          "0.2",
+          "0.4",
+          "0.6",
+          "0.8",
+          "1.0"
+        ]
+      },
+      "Month": {
+        "in": [
+          "May"
+        ]
+      }
+    },
+    "reference_n": [
+      740,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1,
+        0
+      ],
+      "SpecialDay": [
+        1,
+        0
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        1.0,
+        0.0
+      ],
+      "OperatingSystems": [
+        0.7,
+        0.3
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        1.0,
+        0.0
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 3086,
+    "eligible": 2910,
+    "n": 823,
+    "unique": 823
+  },
+  {
+    "uid": "c7",
+    "kind": 1,
+    "conditions": {
+      "Administrative": {
+        "range": [
+          1,
+          2
+        ]
+      },
+      "Administrative_Duration": {
+        "range": [
+          8,
+          46
+        ]
+      }
+    },
+    "reference_n": [
+      689,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1.0,
+        0.0
+      ],
+      "SpecialDay": [
+        1.0,
+        0.0
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        0.7,
+        0.3
+      ],
+      "OperatingSystems": [
+        0.7,
+        0.3
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        1,
+        0
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        1,
+        0
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 2872,
+    "eligible": 2655,
+    "n": 766,
+    "unique": 766
+  },
+  {
+    "uid": "c9",
+    "kind": 1,
+    "conditions": {
+      "ProductRelated": {
+        "range": [
+          0,
+          3
+        ]
+      },
+      "ProductRelated_Duration": {
+        "range": [
+          0,
+          57.4
+        ]
+      }
+    },
+    "reference_n": [
+      155,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1.0,
+        0.0
+      ],
+      "SpecialDay": [
+        0.7,
+        0.3
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        0.7,
+        0.3
+      ],
+      "OperatingSystems": [
+        0.7,
+        0.3
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.95,
+        0.05
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        1,
+        0
+      ],
+      "Informational_Duration": [
+        1.0,
+        0.0
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        1,
+        0
+      ],
+      "ExitRates": [
+        1.0,
+        0.0
+      ],
+      "BounceRates": [
+        1.0,
+        0.0
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 648,
+    "eligible": 543,
+    "n": 173,
+    "unique": 173
+  },
+  {
+    "uid": "c10",
+    "kind": 1,
+    "conditions": {
+      "BounceRates": {
+        "range": [
+          0.04378,
+          0.2
+        ]
+      },
+      "ExitRates": {
+        "range": [
+          0.09072,
+          0.2
+        ]
+      }
+    },
+    "reference_n": [
+      218,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.7,
+        0.3
+      ],
+      "SpecialDay": [
+        1.0,
+        0.0
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        1.0,
+        0.0
+      ],
+      "OperatingSystems": [
+        0.85,
+        0.15
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        1.0,
+        0.0
+      ],
+      "Administrative": [
+        0.85,
+        0.15
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        1,
+        0
+      ],
+      "BounceRates": [
+        1,
+        0
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 911,
+    "eligible": 806,
+    "n": 243,
+    "unique": 243
+  },
+  {
+    "uid": "c11",
+    "kind": 1,
+    "conditions": {
+      "VisitorType": {
+        "in": [
+          "New_Visitor"
+        ]
+      },
+      "PageValues": {
+        "range": [
+          0,
+          13.9
+        ]
+      }
+    },
+    "reference_n": [
+      541,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1.0,
+        0.0
+      ],
+      "SpecialDay": [
+        1.0,
+        0.0
+      ],
+      "Weekend": [
+        0.85,
+        0.15
+      ],
+      "VisitorType": [
+        1,
+        0
+      ],
+      "OperatingSystems": [
+        0.7,
+        0.3
+      ],
+      "Browser": [
+        0.85,
+        0.15
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.95,
+        0.05
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        1,
+        0
+      ]
+    },
+    "candidates": 2257,
+    "eligible": 2080,
+    "n": 602,
+    "unique": 602
+  },
+  {
+    "uid": "c12",
+    "kind": 1,
+    "conditions": {
+      "TrafficType": {
+        "in": [
+          "2"
+        ]
+      },
+      "OperatingSystems": {
+        "in": [
+          "2"
+        ]
+      }
+    },
+    "reference_n": [
+      777,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.7,
+        0.3
+      ],
+      "SpecialDay": [
+        0.95,
+        0.05
+      ],
+      "Weekend": [
+        0.7,
+        0.3
+      ],
+      "VisitorType": [
+        1.0,
+        0.0
+      ],
+      "OperatingSystems": [
+        1,
+        0
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        1,
+        0
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 3240,
+    "eligible": 2764,
+    "n": 864,
+    "unique": 864
+  },
+  {
+    "uid": "c13",
+    "kind": 1,
+    "conditions": {
+      "VisitorType": {
+        "in": [
+          "Returning_Visitor"
+        ]
+      },
+      "Weekend": {
+        "in": [
+          "True"
+        ]
+      }
+    },
+    "reference_n": [
+      936,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.7,
+        0.3
+      ],
+      "SpecialDay": [
+        1.0,
+        0.0
+      ],
+      "Weekend": [
+        1,
+        0
+      ],
+      "VisitorType": [
+        1,
+        0
+      ],
+      "OperatingSystems": [
+        1.0,
+        0.0
+      ],
+      "Browser": [
+        1.0,
+        0.0
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        0.85,
+        0.15
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 3903,
+    "eligible": 3278,
+    "n": 1041,
+    "unique": 1041
+  },
+  {
+    "uid": "c14",
+    "kind": 1,
+    "conditions": {
+      "OperatingSystems": {
+        "in": [
+          "2"
+        ]
+      },
+      "Browser": {
+        "in": [
+          "2"
+        ]
+      }
+    },
+    "reference_n": [
+      1064,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1.0,
+        0.0
+      ],
+      "SpecialDay": [
+        0.95,
+        0.05
+      ],
+      "Weekend": [
+        0.95,
+        0.05
+      ],
+      "VisitorType": [
+        0.95,
+        0.05
+      ],
+      "OperatingSystems": [
+        1,
+        0
+      ],
+      "Browser": [
+        1,
+        0
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.95,
+        0.05
+      ],
+      "Informational": [
+        1.0,
+        0.0
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 4440,
+    "eligible": 3822,
+    "n": 1184,
+    "unique": 1184
+  },
+  {
+    "uid": "c15",
+    "kind": 1,
+    "conditions": {
+      "VisitorType": {
+        "in": [
+          "Returning_Visitor"
+        ]
+      },
+      "Weekend": {
+        "in": [
+          "False"
+        ]
+      }
+    },
+    "reference_n": [
+      1728,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.85,
+        0.15
+      ],
+      "SpecialDay": [
+        1.0,
+        0.0
+      ],
+      "Weekend": [
+        1,
+        0
+      ],
+      "VisitorType": [
+        1,
+        0
+      ],
+      "OperatingSystems": [
+        0.95,
+        0.05
+      ],
+      "Browser": [
+        1.0,
+        0.0
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.85,
+        0.15
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.7,
+        0.3
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 7207,
+    "eligible": 6309,
+    "n": 1922,
+    "unique": 1922
+  },
+  {
+    "uid": "s0",
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      99,
+      8990
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "Month": [
+        1.0,
+        0.0
+      ],
+      "SpecialDay": [
+        1.0,
+        0.0
+      ],
+      "Weekend": [
+        0.85,
+        0.15
+      ],
+      "VisitorType": [
+        1.0,
+        0.0
+      ],
+      "OperatingSystems": [
+        0.95,
+        0.05
+      ],
+      "Browser": [
+        0.7,
+        0.3
+      ],
+      "Region": [
+        0.7,
+        0.3
+      ],
+      "TrafficType": [
+        0.7,
+        0.3
+      ],
+      "Informational": [
+        0.7,
+        0.3
+      ],
+      "Administrative": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated": [
+        0.7,
+        0.3
+      ],
+      "Informational_Duration": [
+        0.7,
+        0.3
+      ],
+      "Administrative_Duration": [
+        0.7,
+        0.3
+      ],
+      "ProductRelated_Duration": [
+        0.7,
+        0.3
+      ],
+      "ExitRates": [
+        0.95,
+        0.05
+      ],
+      "BounceRates": [
+        0.7,
+        0.3
+      ],
+      "PageValues": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 668,
+    "eligible": 391,
+    "n": 110,
+    "unique": 110
+  },
+  {
+    "uid": "T2_1",
+    "kind": 2,
+    "conditions": {
+      "Region": "2",
+      "Browser": "4",
+      "ProductRelated": 1
+    },
+    "reference_n": [
+      37,
+      42,
+      31
+    ],
+    "folds": 4,
+    "parents": {
+      "Month": [
+        "ProductRelated",
+        "Browser"
+      ],
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend",
+        "Browser",
+        "ProductRelated",
+        "Region"
+      ],
+      "OperatingSystems": [
+        "VisitorType",
+        "Browser",
+        "Region"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser",
+        "ProductRelated",
+        "Region"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month",
+        "ProductRelated"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month",
+        "ProductRelated"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType",
+        "ProductRelated"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.1667367067410398,
+        0.1779860527017822,
+        0.655277240557178
+      ],
+      "SpecialDay": [
+        0.6680816904574023,
+        0.17813485995213438,
+        0.1537834495904633
+      ],
+      "Weekend": [
+        0.16830204076867317,
+        0.6775262459312177,
+        0.15417171330010906
+      ],
+      "VisitorType": [
+        0.6695154587241802,
+        0.1749174559804984,
+        0.1555670852953214
+      ],
+      "OperatingSystems": [
+        0.7106328108397438,
+        0.09858102228504761,
+        0.19078616687520852
+      ],
+      "TrafficType": [
+        0.6724031895884246,
+        0.1693960809329364,
+        0.15820072947863908
+      ],
+      "Informational": [
+        0.16003268892921432,
+        0.18257023096311642,
+        0.6573970801076693
+      ],
+      "Administrative": [
+        0.1574502398417512,
+        0.1839988956053273,
+        0.6585508645529216
+      ],
+      "Informational_Duration": [
+        0.16111277796214457,
+        0.6819726251940295,
+        0.15691459684382597
+      ],
+      "Administrative_Duration": [
+        0.660364103122539,
+        0.18253059997164592,
+        0.15710529690581512
+      ],
+      "ProductRelated_Duration": [
+        0.10366840899469916,
+        0.7123145303304403,
+        0.18401706067486046
+      ],
+      "ExitRates": [
+        0.14147686729518036,
+        0.6925439618640936,
+        0.16597917084072608
+      ],
+      "BounceRates": [
+        0.14053630198055495,
+        0.6927698810630571,
+        0.16669381695638788
+      ],
+      "PageValues": [
+        0.16368028252814776,
+        0.6807964547556555,
+        0.15552326271619663
+      ]
+    },
+    "candidates": 6667,
+    "eligible": 6667,
+    "n": 3334,
+    "unique": 2096
+  },
+  {
+    "uid": "T2_2",
+    "kind": 2,
+    "conditions": {
+      "Month": "Oct",
+      "Browser": "4",
+      "Region": "6"
+    },
+    "reference_n": [
+      21,
+      25,
+      28
+    ],
+    "folds": 6,
+    "parents": {
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend",
+        "Browser",
+        "Region"
+      ],
+      "OperatingSystems": [
+        "VisitorType",
+        "Browser",
+        "Region"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser",
+        "Region"
+      ],
+      "Informational": [
+        "VisitorType",
+        "Month"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated",
+        "Month"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType",
+        "Month"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType",
+        "Month"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "SpecialDay": [
+        0.16682960082694695,
+        0.6811460996606542,
+        0.15202429951239887
+      ],
+      "Weekend": [
+        0.30945133656012347,
+        0.33401563181211447,
+        0.35653303162776195
+      ],
+      "VisitorType": [
+        0.6565730629272734,
+        0.16502473483155994,
+        0.17840220224116676
+      ],
+      "OperatingSystems": [
+        0.1883249538725134,
+        0.0912159663192129,
+        0.7204590798082736
+      ],
+      "TrafficType": [
+        0.6687394273277641,
+        0.1693666924411162,
+        0.1618938802311197
+      ],
+      "Informational": [
+        0.6545032789508689,
+        0.16799159475400852,
+        0.17750512629512263
+      ],
+      "Administrative": [
+        0.6555315683086873,
+        0.16919273534278242,
+        0.17527569634853027
+      ],
+      "ProductRelated": [
+        0.31169150952627667,
+        0.3365432890145113,
+        0.351765201459212
+      ],
+      "Informational_Duration": [
+        0.15439009181939548,
+        0.16783351847146763,
+        0.6777763897091369
+      ],
+      "Administrative_Duration": [
+        0.15520828350814966,
+        0.16903487163806652,
+        0.6757568448537837
+      ],
+      "ProductRelated_Duration": [
+        0.3111180175948557,
+        0.33648317206274386,
+        0.3523988103424004
+      ],
+      "ExitRates": [
+        0.3100817264895445,
+        0.33718562023415116,
+        0.3527326532763044
+      ],
+      "BounceRates": [
+        0.6553865806046747,
+        0.16844175462911345,
+        0.1761716647662118
+      ],
+      "PageValues": [
+        0.6543697417282316,
+        0.16821831856264202,
+        0.17741193970912641
+      ]
+    },
+    "candidates": 6665,
+    "eligible": 6665,
+    "n": 3333,
+    "unique": 3333
+  },
+  {
+    "uid": "T2_3",
+    "kind": 2,
+    "conditions": {
+      "Informational": 1,
+      "Month": "Oct",
+      "Region": "7"
+    },
+    "reference_n": [
+      30,
+      38,
+      27
+    ],
+    "folds": 5,
+    "parents": {
+      "SpecialDay": [
+        "Month"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend",
+        "Region"
+      ],
+      "OperatingSystems": [
+        "VisitorType",
+        "Region"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType",
+        "Region",
+        "Month"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser",
+        "Informational",
+        "Region"
+      ],
+      "Administrative": [
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated",
+        "Month"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType",
+        "Informational",
+        "Month"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative",
+        "Informational"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType",
+        "Informational",
+        "Month"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType"
+      ]
+    },
+    "weights": {
+      "SpecialDay": [
+        0.1765181458131939,
+        0.15678014429810752,
+        0.6667017098886987
+      ],
+      "Weekend": [
+        0.16305417073205558,
+        0.18310538799394205,
+        0.6538404412740023
+      ],
+      "VisitorType": [
+        0.16274903558971496,
+        0.18074379221008238,
+        0.6565071722002027
+      ],
+      "OperatingSystems": [
+        0.16058636091183826,
+        0.6832274678483837,
+        0.156186171239778
+      ],
+      "Browser": [
+        0.6608313635509497,
+        0.18295859432645384,
+        0.1562100421225965
+      ],
+      "TrafficType": [
+        0.17350494395232327,
+        0.162251050892264,
+        0.6642440051554127
+      ],
+      "Administrative": [
+        0.6684730510582277,
+        0.18505268619288173,
+        0.14647426274889042
+      ],
+      "ProductRelated": [
+        0.6678544742321778,
+        0.18463865458046683,
+        0.1475068711873554
+      ],
+      "Informational_Duration": [
+        0.4070646040074842,
+        0.45685649097565073,
+        0.13607890501686518
+      ],
+      "Administrative_Duration": [
+        0.3354754787720321,
+        0.37027120179420825,
+        0.2942533194337597
+      ],
+      "ProductRelated_Duration": [
+        0.3355714598223992,
+        0.3704725977189451,
+        0.2939559424586557
+      ],
+      "ExitRates": [
+        0.16570856798325412,
+        0.6837283854503973,
+        0.15056304656634864
+      ],
+      "BounceRates": [
+        0.33253614380735697,
+        0.36747111522273856,
+        0.2999927409699044
+      ],
+      "PageValues": [
+        0.32682718443179976,
+        0.3661007696435967,
+        0.3070720459246037
+      ]
+    },
+    "candidates": 6665,
+    "eligible": 6665,
+    "n": 3333,
+    "unique": 3333
+  },
+  {
+    "uid": "T3_1",
+    "kind": 3,
+    "conditions": {
+      "Informational": 0,
+      "Administrative": [
+        8,
+        15
+      ]
+    },
+    "reference_n": [
+      1122,
+      7407
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [
+        "Administrative"
+      ],
+      "SpecialDay": [
+        "Month",
+        "Administrative"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend",
+        "Administrative"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser",
+        "Administrative",
+        "Informational"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated",
+        "Administrative"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType",
+        "Informational",
+        "Administrative"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative",
+        "Informational"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType",
+        "Administrative",
+        "Informational"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType",
+        "Administrative"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.25,
+        0.75
+      ],
+      "SpecialDay": [
+        0.25,
+        0.75
+      ],
+      "Weekend": [
+        0.25,
+        0.75
+      ],
+      "VisitorType": [
+        0.55,
+        0.44999999999999996
+      ],
+      "OperatingSystems": [
+        0.25,
+        0.75
+      ],
+      "Browser": [
+        0.25,
+        0.75
+      ],
+      "Region": [
+        0.25,
+        0.75
+      ],
+      "TrafficType": [
+        0.25,
+        0.75
+      ],
+      "ProductRelated": [
+        0.25,
+        0.75
+      ],
+      "Informational_Duration": [
+        0.8,
+        0.19999999999999996
+      ],
+      "Administrative_Duration": [
+        1.0,
+        0.0
+      ],
+      "ProductRelated_Duration": [
+        0.25,
+        0.75
+      ],
+      "ExitRates": [
+        0.55,
+        0.44999999999999996
+      ],
+      "BounceRates": [
+        0.25,
+        0.75
+      ],
+      "PageValues": [
+        0.8,
+        0.19999999999999996
+      ]
+    },
+    "candidates": 10000,
+    "eligible": 9998,
+    "n": 5000,
+    "unique": 5000
+  },
+  {
+    "uid": "T3_2",
+    "kind": 3,
+    "conditions": {
+      "Informational": 1,
+      "Administrative": [
+        8,
+        15
+      ]
+    },
+    "reference_n": [
+      230,
+      688
+    ],
+    "folds": 2,
+    "parents": {
+      "Month": [
+        "Administrative"
+      ],
+      "SpecialDay": [
+        "Month",
+        "Administrative"
+      ],
+      "Weekend": [
+        "Month",
+        "SpecialDay"
+      ],
+      "VisitorType": [
+        "Month",
+        "Weekend",
+        "Administrative"
+      ],
+      "OperatingSystems": [
+        "VisitorType"
+      ],
+      "Browser": [
+        "OperatingSystems",
+        "VisitorType"
+      ],
+      "Region": [
+        "OperatingSystems",
+        "Browser"
+      ],
+      "TrafficType": [
+        "Month",
+        "VisitorType",
+        "Browser",
+        "Administrative",
+        "Informational"
+      ],
+      "ProductRelated": [
+        "Administrative",
+        "Informational",
+        "VisitorType",
+        "Month"
+      ],
+      "Informational_Duration": [
+        "Informational",
+        "ProductRelated",
+        "Administrative"
+      ],
+      "Administrative_Duration": [
+        "Administrative",
+        "Informational",
+        "ProductRelated"
+      ],
+      "ProductRelated_Duration": [
+        "ProductRelated",
+        "Administrative_Duration",
+        "VisitorType",
+        "Informational",
+        "Administrative"
+      ],
+      "ExitRates": [
+        "ProductRelated",
+        "ProductRelated_Duration",
+        "Administrative",
+        "Informational"
+      ],
+      "BounceRates": [
+        "ExitRates",
+        "ProductRelated",
+        "VisitorType",
+        "Administrative",
+        "Informational"
+      ],
+      "PageValues": [
+        "ExitRates",
+        "ProductRelated_Duration",
+        "Month",
+        "VisitorType",
+        "Administrative"
+      ]
+    },
+    "weights": {
+      "Month": [
+        0.25,
+        0.75
+      ],
+      "SpecialDay": [
+        0.25,
+        0.75
+      ],
+      "Weekend": [
+        0.25,
+        0.75
+      ],
+      "VisitorType": [
+        0.8,
+        0.19999999999999996
+      ],
+      "OperatingSystems": [
+        0.25,
+        0.75
+      ],
+      "Browser": [
+        0.25,
+        0.75
+      ],
+      "Region": [
+        0.25,
+        0.75
+      ],
+      "TrafficType": [
+        0.25,
+        0.75
+      ],
+      "ProductRelated": [
+        0.25,
+        0.75
+      ],
+      "Informational_Duration": [
+        0.25,
+        0.75
+      ],
+      "Administrative_Duration": [
+        0.55,
+        0.44999999999999996
+      ],
+      "ProductRelated_Duration": [
+        0.55,
+        0.44999999999999996
+      ],
+      "ExitRates": [
+        0.8,
+        0.19999999999999996
+      ],
+      "BounceRates": [
+        0.25,
+        0.75
+      ],
+      "PageValues": [
+        0.8,
+        0.19999999999999996
+      ]
+    },
+    "candidates": 10000,
+    "eligible": 9962,
+    "n": 5000,
+    "unique": 5000
+  }
+]

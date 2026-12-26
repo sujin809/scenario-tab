@@ -1,0 +1,872 @@
+[
+  {
+    "batch": 1,
+    "n": 34,
+    "plan": [
+      {
+        "bins": [
+          "past delays 0 | default=0",
+          "past delays 0 | default=1",
+          "past delays 1 | default=0",
+          "past delays 1 | default=1",
+          "past delays 2+ | default=0",
+          "past delays 2+ | default=1"
+        ],
+        "training_share": [
+          0.777833,
+          0.131527,
+          0.052217,
+          0.016749,
+          0.012808,
+          0.008867
+        ],
+        "accepted": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          26,
+          5,
+          2,
+          1,
+          0,
+          0
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "NOT (PAY_2 >= 1) | I(PAY_0 >= 1)=0",
+          "NOT (PAY_2 >= 1) | I(PAY_0 >= 1)=1",
+          "PAY_2 >= 1 | I(PAY_0 >= 1)=0",
+          "PAY_2 >= 1 | I(PAY_0 >= 1)=1"
+        ],
+        "training_share": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accepted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          34,
+          0,
+          0,
+          0
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "BILL_AMT2 <= 0",
+          "BILL_AMT2 > 0 and PAY_AMT1 != BILL_AMT2",
+          "BILL_AMT2 > 0 and PAY_AMT1 == BILL_AMT2"
+        ],
+        "training_share": [
+          0.16601,
+          0.302956,
+          0.531034
+        ],
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          6,
+          10,
+          18
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "NOT (PAY_0 == 0) | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=0",
+          "NOT (PAY_0 == 0) | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=1",
+          "PAY_0 == 0 | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=0",
+          "PAY_0 == 0 | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=1"
+        ],
+        "training_share": [
+          0.992611,
+          0.007389,
+          0.0,
+          0.0
+        ],
+        "accepted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          34,
+          0,
+          0,
+          0
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "BILL_AMT3 <= 0",
+          "BILL_AMT3 > 0 and PAY_AMT2 != BILL_AMT3",
+          "BILL_AMT3 > 0 and PAY_AMT2 == BILL_AMT3"
+        ],
+        "training_share": [
+          0.159113,
+          0.35665,
+          0.484236
+        ],
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          5,
+          12,
+          17
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "BILL_AMT4 <= 0",
+          "BILL_AMT4 > 0 and PAY_AMT3 != BILL_AMT4",
+          "BILL_AMT4 > 0 and PAY_AMT3 == BILL_AMT4"
+        ],
+        "training_share": [
+          0.175369,
+          0.371921,
+          0.452709
+        ],
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          6,
+          13,
+          15
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "BILL_AMT5 <= 0",
+          "BILL_AMT5 > 0 and PAY_AMT4 != BILL_AMT5",
+          "BILL_AMT5 > 0 and PAY_AMT4 == BILL_AMT5"
+        ],
+        "training_share": [
+          0.176355,
+          0.352217,
+          0.471429
+        ],
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          6,
+          12,
+          16
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "BILL_AMT6 <= 0",
+          "BILL_AMT6 > 0 and PAY_AMT5 != BILL_AMT6",
+          "BILL_AMT6 > 0 and PAY_AMT5 == BILL_AMT6"
+        ],
+        "training_share": [
+          0.198522,
+          0.324138,
+          0.47734
+        ],
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          7,
+          11,
+          16
+        ],
+        "tvd": null
+      },
+      {
+        "bins": [
+          "NOT (AGE > 30) | I(LIMIT_BAL > 200000)=0",
+          "NOT (AGE > 30) | I(LIMIT_BAL > 200000)=1",
+          "AGE > 30 | I(LIMIT_BAL > 200000)=0",
+          "AGE > 30 | I(LIMIT_BAL > 200000)=1"
+        ],
+        "training_share": [
+          0.216256,
+          0.085714,
+          0.45665,
+          0.241379
+        ],
+        "accepted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          7,
+          3,
+          16,
+          8
+        ],
+        "tvd": null
+      }
+    ],
+    "actual": [
+      [
+        26,
+        5,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        34,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        10,
+        18
+      ],
+      [
+        34,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        7,
+        22
+      ],
+      [
+        5,
+        7,
+        22
+      ],
+      [
+        6,
+        11,
+        17
+      ],
+      [
+        6,
+        11,
+        17
+      ],
+      [
+        8,
+        3,
+        14,
+        9
+      ]
+    ]
+  },
+  {
+    "batch": 2,
+    "n": 34,
+    "plan": [
+      {
+        "bins": [
+          "past delays 0 | default=0",
+          "past delays 0 | default=1",
+          "past delays 1 | default=0",
+          "past delays 1 | default=1",
+          "past delays 2+ | default=0",
+          "past delays 2+ | default=1"
+        ],
+        "training_share": [
+          0.777833,
+          0.131527,
+          0.052217,
+          0.016749,
+          0.012808,
+          0.008867
+        ],
+        "accepted": [
+          26,
+          5,
+          2,
+          1,
+          0,
+          0
+        ],
+        "next_batch": [
+          27,
+          4,
+          1,
+          0,
+          1,
+          1
+        ],
+        "tvd": 0.034802
+      },
+      {
+        "bins": [
+          "NOT (PAY_2 >= 1) | I(PAY_0 >= 1)=0",
+          "NOT (PAY_2 >= 1) | I(PAY_0 >= 1)=1",
+          "PAY_2 >= 1 | I(PAY_0 >= 1)=0",
+          "PAY_2 >= 1 | I(PAY_0 >= 1)=1"
+        ],
+        "training_share": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accepted": [
+          34,
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          34,
+          0,
+          0,
+          0
+        ],
+        "tvd": 0.0
+      },
+      {
+        "bins": [
+          "BILL_AMT2 <= 0",
+          "BILL_AMT2 > 0 and PAY_AMT1 != BILL_AMT2",
+          "BILL_AMT2 > 0 and PAY_AMT1 == BILL_AMT2"
+        ],
+        "training_share": [
+          0.16601,
+          0.302956,
+          0.531034
+        ],
+        "accepted": [
+          6,
+          10,
+          18
+        ],
+        "next_batch": [
+          5,
+          11,
+          18
+        ],
+        "tvd": 0.010461
+      },
+      {
+        "bins": [
+          "NOT (PAY_0 == 0) | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=0",
+          "NOT (PAY_0 == 0) | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=1",
+          "PAY_0 == 0 | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=0",
+          "PAY_0 == 0 | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=1"
+        ],
+        "training_share": [
+          0.992611,
+          0.007389,
+          0.0,
+          0.0
+        ],
+        "accepted": [
+          34,
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          33,
+          1,
+          0,
+          0
+        ],
+        "tvd": 0.007389
+      },
+      {
+        "bins": [
+          "BILL_AMT3 <= 0",
+          "BILL_AMT3 > 0 and PAY_AMT2 != BILL_AMT3",
+          "BILL_AMT3 > 0 and PAY_AMT2 == BILL_AMT3"
+        ],
+        "training_share": [
+          0.159113,
+          0.35665,
+          0.484236
+        ],
+        "accepted": [
+          5,
+          7,
+          22
+        ],
+        "next_batch": [
+          6,
+          17,
+          11
+        ],
+        "tvd": 0.162822
+      },
+      {
+        "bins": [
+          "BILL_AMT4 <= 0",
+          "BILL_AMT4 > 0 and PAY_AMT3 != BILL_AMT4",
+          "BILL_AMT4 > 0 and PAY_AMT3 == BILL_AMT4"
+        ],
+        "training_share": [
+          0.175369,
+          0.371921,
+          0.452709
+        ],
+        "accepted": [
+          5,
+          7,
+          22
+        ],
+        "next_batch": [
+          7,
+          18,
+          9
+        ],
+        "tvd": 0.194349
+      },
+      {
+        "bins": [
+          "BILL_AMT5 <= 0",
+          "BILL_AMT5 > 0 and PAY_AMT4 != BILL_AMT5",
+          "BILL_AMT5 > 0 and PAY_AMT4 == BILL_AMT5"
+        ],
+        "training_share": [
+          0.176355,
+          0.352217,
+          0.471429
+        ],
+        "accepted": [
+          6,
+          11,
+          17
+        ],
+        "next_batch": [
+          6,
+          13,
+          15
+        ],
+        "tvd": 0.028687
+      },
+      {
+        "bins": [
+          "BILL_AMT6 <= 0",
+          "BILL_AMT6 > 0 and PAY_AMT5 != BILL_AMT6",
+          "BILL_AMT6 > 0 and PAY_AMT5 == BILL_AMT6"
+        ],
+        "training_share": [
+          0.198522,
+          0.324138,
+          0.47734
+        ],
+        "accepted": [
+          6,
+          11,
+          17
+        ],
+        "next_batch": [
+          8,
+          11,
+          15
+        ],
+        "tvd": 0.02266
+      },
+      {
+        "bins": [
+          "NOT (AGE > 30) | I(LIMIT_BAL > 200000)=0",
+          "NOT (AGE > 30) | I(LIMIT_BAL > 200000)=1",
+          "AGE > 30 | I(LIMIT_BAL > 200000)=0",
+          "AGE > 30 | I(LIMIT_BAL > 200000)=1"
+        ],
+        "training_share": [
+          0.216256,
+          0.085714,
+          0.45665,
+          0.241379
+        ],
+        "accepted": [
+          8,
+          3,
+          14,
+          9
+        ],
+        "next_batch": [
+          7,
+          3,
+          17,
+          7
+        ],
+        "tvd": 0.044886
+      }
+    ],
+    "actual": [
+      [
+        27,
+        4,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        34,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        11,
+        18
+      ],
+      [
+        33,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        18,
+        12
+      ],
+      [
+        8,
+        19,
+        7
+      ],
+      [
+        6,
+        11,
+        17
+      ],
+      [
+        7,
+        12,
+        15
+      ],
+      [
+        7,
+        3,
+        18,
+        6
+      ]
+    ]
+  },
+  {
+    "batch": 3,
+    "n": 32,
+    "plan": [
+      {
+        "bins": [
+          "past delays 0 | default=0",
+          "past delays 0 | default=1",
+          "past delays 1 | default=0",
+          "past delays 1 | default=1",
+          "past delays 2+ | default=0",
+          "past delays 2+ | default=1"
+        ],
+        "training_share": [
+          0.777833,
+          0.131527,
+          0.052217,
+          0.016749,
+          0.012808,
+          0.008867
+        ],
+        "accepted": [
+          53,
+          9,
+          3,
+          1,
+          1,
+          1
+        ],
+        "next_batch": [
+          25,
+          4,
+          2,
+          1,
+          0,
+          0
+        ],
+        "tvd": 0.010142
+      },
+      {
+        "bins": [
+          "NOT (PAY_2 >= 1) | I(PAY_0 >= 1)=0",
+          "NOT (PAY_2 >= 1) | I(PAY_0 >= 1)=1",
+          "PAY_2 >= 1 | I(PAY_0 >= 1)=0",
+          "PAY_2 >= 1 | I(PAY_0 >= 1)=1"
+        ],
+        "training_share": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accepted": [
+          68,
+          0,
+          0,
+          0
+        ],
+        "next_batch": [
+          32,
+          0,
+          0,
+          0
+        ],
+        "tvd": 0.0
+      },
+      {
+        "bins": [
+          "BILL_AMT2 <= 0",
+          "BILL_AMT2 > 0 and PAY_AMT1 != BILL_AMT2",
+          "BILL_AMT2 > 0 and PAY_AMT1 == BILL_AMT2"
+        ],
+        "training_share": [
+          0.16601,
+          0.302956,
+          0.531034
+        ],
+        "accepted": [
+          11,
+          21,
+          36
+        ],
+        "next_batch": [
+          6,
+          9,
+          17
+        ],
+        "tvd": 0.005868
+      },
+      {
+        "bins": [
+          "NOT (PAY_0 == 0) | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=0",
+          "NOT (PAY_0 == 0) | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=1",
+          "PAY_0 == 0 | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=0",
+          "PAY_0 == 0 | I(BILL_AMT1 / LIMIT_BAL >= 0.5)=1"
+        ],
+        "training_share": [
+          0.992611,
+          0.007389,
+          0.0,
+          0.0
+        ],
+        "accepted": [
+          67,
+          1,
+          0,
+          0
+        ],
+        "next_batch": [
+          32,
+          0,
+          0,
+          0
+        ],
+        "tvd": 0.007317
+      },
+      {
+        "bins": [
+          "BILL_AMT3 <= 0",
+          "BILL_AMT3 > 0 and PAY_AMT2 != BILL_AMT3",
+          "BILL_AMT3 > 0 and PAY_AMT2 == BILL_AMT3"
+        ],
+        "training_share": [
+          0.159113,
+          0.35665,
+          0.484236
+        ],
+        "accepted": [
+          9,
+          25,
+          34
+        ],
+        "next_batch": [
+          7,
+          11,
+          14
+        ],
+        "tvd": 0.02676
+      },
+      {
+        "bins": [
+          "BILL_AMT4 <= 0",
+          "BILL_AMT4 > 0 and PAY_AMT3 != BILL_AMT4",
+          "BILL_AMT4 > 0 and PAY_AMT3 == BILL_AMT4"
+        ],
+        "training_share": [
+          0.175369,
+          0.371921,
+          0.452709
+        ],
+        "accepted": [
+          13,
+          26,
+          29
+        ],
+        "next_batch": [
+          5,
+          11,
+          16
+        ],
+        "tvd": 0.026239
+      },
+      {
+        "bins": [
+          "BILL_AMT5 <= 0",
+          "BILL_AMT5 > 0 and PAY_AMT4 != BILL_AMT5",
+          "BILL_AMT5 > 0 and PAY_AMT4 == BILL_AMT5"
+        ],
+        "training_share": [
+          0.176355,
+          0.352217,
+          0.471429
+        ],
+        "accepted": [
+          12,
+          22,
+          34
+        ],
+        "next_batch": [
+          6,
+          13,
+          13
+        ],
+        "tvd": 0.028687
+      },
+      {
+        "bins": [
+          "BILL_AMT6 <= 0",
+          "BILL_AMT6 > 0 and PAY_AMT5 != BILL_AMT6",
+          "BILL_AMT6 > 0 and PAY_AMT5 == BILL_AMT6"
+        ],
+        "training_share": [
+          0.198522,
+          0.324138,
+          0.47734
+        ],
+        "accepted": [
+          13,
+          23,
+          32
+        ],
+        "next_batch": [
+          7,
+          9,
+          16
+        ],
+        "tvd": 0.014097
+      },
+      {
+        "bins": [
+          "NOT (AGE > 30) | I(LIMIT_BAL > 200000)=0",
+          "NOT (AGE > 30) | I(LIMIT_BAL > 200000)=1",
+          "AGE > 30 | I(LIMIT_BAL > 200000)=0",
+          "AGE > 30 | I(LIMIT_BAL > 200000)=1"
+        ],
+        "training_share": [
+          0.216256,
+          0.085714,
+          0.45665,
+          0.241379
+        ],
+        "accepted": [
+          15,
+          6,
+          32,
+          15
+        ],
+        "next_batch": [
+          7,
+          2,
+          14,
+          9
+        ],
+        "tvd": 0.020791
+      }
+    ],
+    "actual": [
+      [
+        25,
+        4,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        9,
+        17
+      ],
+      [
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        10,
+        15
+      ],
+      [
+        6,
+        6,
+        20
+      ],
+      [
+        5,
+        14,
+        13
+      ],
+      [
+        8,
+        7,
+        17
+      ],
+      [
+        7,
+        2,
+        13,
+        10
+      ]
+    ]
+  }
+]

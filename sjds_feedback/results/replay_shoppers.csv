@@ -1,0 +1,17 @@
+dataset,uid,train_n,target,accepted,missing,next_n,primary_tvd
+shoppers,c15,1728,1922,0,1922,34,
+shoppers,c14,1064,1184,25,1159,34,0.060564
+shoppers,c13,936,1041,29,1012,34,0.11229
+shoppers,c12,777,864,20,844,34,0.260167
+shoppers,c8,740,823,0,823,34,
+shoppers,c7,689,766,0,766,34,
+shoppers,c4,668,743,0,743,34,
+shoppers,c11,541,602,30,572,34,0.046211
+shoppers,c6,510,567,0,567,34,
+shoppers,c3,311,346,29,317,34,0.262224
+shoppers,c10,218,243,0,243,34,
+shoppers,c2,190,211,0,211,34,
+shoppers,c1,190,211,0,211,34,
+shoppers,c5,174,194,0,194,34,
+shoppers,c9,155,173,0,173,34,
+shoppers,s0,99,110,0,110,34,

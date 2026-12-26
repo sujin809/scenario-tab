@@ -1,0 +1,828 @@
+[
+  {
+    "uid": 0,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      5927,
+      24064
+    ],
+    "folds": 2,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [],
+      "MARRIAGE": [
+        "EDUCATION"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION"
+      ],
+      "LIMIT_BAL": [
+        "AGE"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL"
+      ],
+      "PAY_5": [
+        "PAY_6"
+      ],
+      "PAY_4": [
+        "PAY_5",
+        "PAY_6",
+        "LIMIT_BAL"
+      ],
+      "PAY_3": [
+        "PAY_4",
+        "PAY_5",
+        "PAY_6"
+      ],
+      "PAY_2": [
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ],
+      "PAY_0": [
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        1.0,
+        0.0
+      ],
+      "EDUCATION": [
+        0.95,
+        0.05
+      ],
+      "MARRIAGE": [
+        1.0,
+        0.0
+      ],
+      "AGE": [
+        0.95,
+        0.05
+      ],
+      "LIMIT_BAL": [
+        0.95,
+        0.05
+      ],
+      "PAY_6": [
+        1.0,
+        0.0
+      ],
+      "PAY_5": [
+        0.95,
+        0.05
+      ],
+      "PAY_4": [
+        0.95,
+        0.05
+      ],
+      "PAY_3": [
+        0.95,
+        0.05
+      ],
+      "PAY_2": [
+        0.95,
+        0.05
+      ],
+      "PAY_0": [
+        0.85,
+        0.15
+      ]
+    },
+    "candidates": 1366,
+    "eligible": 1067,
+    "n": 296,
+    "unique": 296
+  },
+  {
+    "uid": 1,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      5465,
+      24064
+    ],
+    "folds": 2,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [],
+      "MARRIAGE": [
+        "EDUCATION"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION"
+      ],
+      "LIMIT_BAL": [
+        "AGE"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL"
+      ],
+      "PAY_5": [
+        "PAY_6"
+      ],
+      "PAY_4": [
+        "PAY_5",
+        "PAY_6",
+        "LIMIT_BAL"
+      ],
+      "PAY_3": [
+        "PAY_4",
+        "PAY_5",
+        "PAY_6"
+      ],
+      "PAY_2": [
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ],
+      "PAY_0": [
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        0.7,
+        0.3
+      ],
+      "EDUCATION": [
+        0.85,
+        0.15
+      ],
+      "MARRIAGE": [
+        0.7,
+        0.3
+      ],
+      "AGE": [
+        0.7,
+        0.3
+      ],
+      "LIMIT_BAL": [
+        0.7,
+        0.3
+      ],
+      "PAY_6": [
+        1.0,
+        0.0
+      ],
+      "PAY_5": [
+        0.95,
+        0.05
+      ],
+      "PAY_4": [
+        0.95,
+        0.05
+      ],
+      "PAY_3": [
+        0.95,
+        0.05
+      ],
+      "PAY_2": [
+        0.85,
+        0.15
+      ],
+      "PAY_0": [
+        0.95,
+        0.05
+      ]
+    },
+    "candidates": 1284,
+    "eligible": 829,
+    "n": 273,
+    "unique": 273
+  },
+  {
+    "uid": 2,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      5263,
+      24064
+    ],
+    "folds": 2,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [],
+      "MARRIAGE": [
+        "EDUCATION"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION"
+      ],
+      "LIMIT_BAL": [
+        "AGE"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL"
+      ],
+      "PAY_5": [
+        "PAY_6"
+      ],
+      "PAY_4": [
+        "PAY_5",
+        "PAY_6",
+        "LIMIT_BAL"
+      ],
+      "PAY_3": [
+        "PAY_4",
+        "PAY_5",
+        "PAY_6"
+      ],
+      "PAY_2": [
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ],
+      "PAY_0": [
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        0.7,
+        0.3
+      ],
+      "EDUCATION": [
+        1.0,
+        0.0
+      ],
+      "MARRIAGE": [
+        0.95,
+        0.05
+      ],
+      "AGE": [
+        0.85,
+        0.15
+      ],
+      "LIMIT_BAL": [
+        0.7,
+        0.3
+      ],
+      "PAY_6": [
+        1.0,
+        0.0
+      ],
+      "PAY_5": [
+        0.95,
+        0.05
+      ],
+      "PAY_4": [
+        0.95,
+        0.05
+      ],
+      "PAY_3": [
+        0.85,
+        0.15
+      ],
+      "PAY_2": [
+        0.85,
+        0.15
+      ],
+      "PAY_0": [
+        0.95,
+        0.05
+      ]
+    },
+    "candidates": 1238,
+    "eligible": 936,
+    "n": 262,
+    "unique": 262
+  },
+  {
+    "uid": 3,
+    "kind": 1,
+    "conditions": {},
+    "reference_n": [
+      7409,
+      24064
+    ],
+    "folds": 2,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [],
+      "MARRIAGE": [
+        "EDUCATION"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION"
+      ],
+      "LIMIT_BAL": [
+        "AGE"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL"
+      ],
+      "PAY_5": [
+        "PAY_6"
+      ],
+      "PAY_4": [
+        "PAY_5",
+        "PAY_6",
+        "LIMIT_BAL"
+      ],
+      "PAY_3": [
+        "PAY_4",
+        "PAY_5",
+        "PAY_6"
+      ],
+      "PAY_2": [
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ],
+      "PAY_0": [
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        0.7,
+        0.3
+      ],
+      "EDUCATION": [
+        1.0,
+        0.0
+      ],
+      "MARRIAGE": [
+        1.0,
+        0.0
+      ],
+      "AGE": [
+        1.0,
+        0.0
+      ],
+      "LIMIT_BAL": [
+        0.95,
+        0.05
+      ],
+      "PAY_6": [
+        1.0,
+        0.0
+      ],
+      "PAY_5": [
+        0.95,
+        0.05
+      ],
+      "PAY_4": [
+        0.85,
+        0.15
+      ],
+      "PAY_3": [
+        0.85,
+        0.15
+      ],
+      "PAY_2": [
+        0.85,
+        0.15
+      ],
+      "PAY_0": [
+        0.7,
+        0.3
+      ]
+    },
+    "candidates": 1383,
+    "eligible": 1215,
+    "n": 369,
+    "unique": 369
+  },
+  {
+    "uid": "pair1",
+    "kind": 2,
+    "conditions": {
+      "PAY_0": "1 month(s) delay",
+      "PAY_3": "revolving credit (minimum paid)",
+      "PAY_4": "no consumption"
+    },
+    "reference_n": [
+      547,
+      971,
+      255
+    ],
+    "folds": 6,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [
+        "PAY_3",
+        "PAY_0",
+        "PAY_4"
+      ],
+      "MARRIAGE": [
+        "EDUCATION",
+        "PAY_4",
+        "PAY_3"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION",
+        "PAY_3",
+        "PAY_4",
+        "PAY_0"
+      ],
+      "LIMIT_BAL": [
+        "AGE",
+        "PAY_3",
+        "PAY_0",
+        "PAY_4"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL",
+        "PAY_4",
+        "PAY_3",
+        "PAY_0"
+      ],
+      "PAY_5": [
+        "PAY_6",
+        "PAY_4",
+        "PAY_3",
+        "PAY_0"
+      ],
+      "PAY_2": [
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_0"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        0.33179831145294975,
+        0.4417641691924894,
+        0.22643751935456083
+      ],
+      "EDUCATION": [
+        0.16622576266647146,
+        0.7205277388063296,
+        0.1132464985271989
+      ],
+      "MARRIAGE": [
+        0.6654307112312833,
+        0.22078012509394734,
+        0.1137891636747694
+      ],
+      "AGE": [
+        0.1654860958772909,
+        0.7203164252969996,
+        0.1141974788257095
+      ],
+      "LIMIT_BAL": [
+        0.33305110964839474,
+        0.44061480592270363,
+        0.22633408442890157
+      ],
+      "PAY_6": [
+        0.14587074206893838,
+        0.21953557890121675,
+        0.6345936790298449
+      ],
+      "PAY_5": [
+        0.12430873562696351,
+        0.22762656338755968,
+        0.6480647009854767
+      ],
+      "PAY_2": [
+        0.70845011643461,
+        0.20166319414637052,
+        0.08988668941901946
+      ]
+    },
+    "candidates": 800,
+    "eligible": 800,
+    "n": 400,
+    "unique": 400
+  },
+  {
+    "uid": "pair2",
+    "kind": 2,
+    "conditions": {
+      "PAY_0": "paid in full",
+      "PAY_2": "revolving credit (minimum paid)",
+      "PAY_3": "2 month(s) delay"
+    },
+    "reference_n": [
+      540,
+      401,
+      541
+    ],
+    "folds": 4,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [
+        "PAY_2",
+        "PAY_3",
+        "PAY_0"
+      ],
+      "MARRIAGE": [
+        "EDUCATION",
+        "PAY_3"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION",
+        "PAY_2",
+        "PAY_3",
+        "PAY_0"
+      ],
+      "LIMIT_BAL": [
+        "AGE",
+        "PAY_2",
+        "PAY_3",
+        "PAY_0"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0"
+      ],
+      "PAY_5": [
+        "PAY_6",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0"
+      ],
+      "PAY_4": [
+        "PAY_5",
+        "PAY_6",
+        "LIMIT_BAL",
+        "PAY_3",
+        "PAY_2",
+        "PAY_0"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        0.674675790601699,
+        0.15044753109943818,
+        0.17487667829886272
+      ],
+      "EDUCATION": [
+        0.17469100049432426,
+        0.6500931583061835,
+        0.17521584119949224
+      ],
+      "MARRIAGE": [
+        0.3485245307550484,
+        0.3006302533316144,
+        0.35084521591333717
+      ],
+      "AGE": [
+        0.34801967667921774,
+        0.2996461920527191,
+        0.3523341312680632
+      ],
+      "LIMIT_BAL": [
+        0.3496462762500228,
+        0.2995525329615823,
+        0.350801190788395
+      ],
+      "PAY_6": [
+        0.15949789237699927,
+        0.6495097558202487,
+        0.19099235180275198
+      ],
+      "PAY_5": [
+        0.1540729289279676,
+        0.6501795782425075,
+        0.1957474928295249
+      ],
+      "PAY_4": [
+        0.13441429466349158,
+        0.15503725908686602,
+        0.7105484462496423
+      ]
+    },
+    "candidates": 800,
+    "eligible": 800,
+    "n": 400,
+    "unique": 400
+  },
+  {
+    "uid": "pair3",
+    "kind": 2,
+    "conditions": {
+      "PAY_3": "revolving credit (minimum paid)",
+      "PAY_4": "paid in full",
+      "PAY_5": "no consumption"
+    },
+    "reference_n": [
+      475,
+      451,
+      329
+    ],
+    "folds": 3,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [
+        "PAY_3",
+        "PAY_4"
+      ],
+      "MARRIAGE": [
+        "EDUCATION",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ],
+      "LIMIT_BAL": [
+        "AGE",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL",
+        "PAY_5",
+        "PAY_4",
+        "PAY_3"
+      ],
+      "PAY_2": [
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ],
+      "PAY_0": [
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        0.1782805616084383,
+        0.673572816420145,
+        0.1481466219714167
+      ],
+      "EDUCATION": [
+        0.17883396422067319,
+        0.6735592393721677,
+        0.1476067964071592
+      ],
+      "MARRIAGE": [
+        0.1780433483796571,
+        0.17351153480525774,
+        0.6484451168150851
+      ],
+      "AGE": [
+        0.17834934986774464,
+        0.17354139890877057,
+        0.6481092512234847
+      ],
+      "LIMIT_BAL": [
+        0.17908627666142415,
+        0.17364615806312256,
+        0.6472675652754534
+      ],
+      "PAY_6": [
+        0.1396269821212323,
+        0.18341602591661674,
+        0.676956991962151
+      ],
+      "PAY_2": [
+        0.710022968136971,
+        0.17897820732261585,
+        0.11099882454041324
+      ],
+      "PAY_0": [
+        0.6968080255847733,
+        0.17474582060796887,
+        0.12844615380725785
+      ]
+    },
+    "candidates": 800,
+    "eligible": 800,
+    "n": 400,
+    "unique": 400
+  },
+  {
+    "uid": "upper",
+    "kind": 3,
+    "conditions": {
+      "LIMIT_BAL": [
+        1010000,
+        1030000
+      ]
+    },
+    "reference_n": [
+      1227,
+      5083
+    ],
+    "folds": 2,
+    "parents": {
+      "SEX": [],
+      "EDUCATION": [
+        "LIMIT_BAL"
+      ],
+      "MARRIAGE": [
+        "EDUCATION",
+        "LIMIT_BAL"
+      ],
+      "AGE": [
+        "MARRIAGE",
+        "EDUCATION",
+        "LIMIT_BAL"
+      ],
+      "PAY_6": [
+        "LIMIT_BAL"
+      ],
+      "PAY_5": [
+        "PAY_6",
+        "LIMIT_BAL"
+      ],
+      "PAY_4": [
+        "PAY_5",
+        "PAY_6",
+        "LIMIT_BAL"
+      ],
+      "PAY_3": [
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "LIMIT_BAL"
+      ],
+      "PAY_2": [
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "LIMIT_BAL"
+      ],
+      "PAY_0": [
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "LIMIT_BAL"
+      ]
+    },
+    "weights": {
+      "SEX": [
+        1.0,
+        0.0
+      ],
+      "EDUCATION": [
+        0.25,
+        0.75
+      ],
+      "MARRIAGE": [
+        0.25,
+        0.75
+      ],
+      "AGE": [
+        0.25,
+        0.75
+      ],
+      "PAY_6": [
+        0.25,
+        0.75
+      ],
+      "PAY_5": [
+        0.25,
+        0.75
+      ],
+      "PAY_4": [
+        0.25,
+        0.75
+      ],
+      "PAY_3": [
+        0.25,
+        0.75
+      ],
+      "PAY_2": [
+        0.25,
+        0.75
+      ],
+      "PAY_0": [
+        0.25,
+        0.75
+      ]
+    },
+    "candidates": 2400,
+    "eligible": 2400,
+    "n": 1200,
+    "unique": 1200
+  }
+]

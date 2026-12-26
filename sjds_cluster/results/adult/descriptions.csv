@@ -1,0 +1,6 @@
+cluster,n,rule,precision,recall,f1,age,hours-per-week,marital-status,education,workclass,occupation
+1,7601,marital-status=Divorced,1.0,0.8726483357452967,0.9319938176197836,43.0,40.0,Divorced,HS-grad,Private,Adm-clerical
+2,4867,education=Some-college & marital-status=Married-civ-spouse,1.0,0.8586398191904664,0.9239442847667477,42.0,40.0,Married-civ-spouse,Some-college,Private,Craft-repair
+3,16203,marital-status=Never-married,0.9994415834212322,0.9941368882305746,0.9967821782178218,25.0,40.0,Never-married,HS-grad,Private,Other-service
+4,8701,education=HS-grad & marital-status=Married-civ-spouse,1.0,0.8324330536719917,0.9085549422980431,42.0,40.0,Married-civ-spouse,HS-grad,Private,Craft-repair
+5,11470,marital-status=Married-civ-spouse & NOT education=HS-grad & NOT education=Some-college,1.0,0.9552746294681779,0.9771257858830874,43.0,40.0,Married-civ-spouse,Bachelors,Private,Prof-specialty

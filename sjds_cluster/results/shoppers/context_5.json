@@ -1,0 +1,150 @@
+{
+  "cuts": {
+    "Administrative": [
+      0.0,
+      0.0,
+      1.0,
+      4.0,
+      27.0
+    ],
+    "Informational": [
+      0.0,
+      0.0,
+      24.0
+    ],
+    "ProductRelated": [
+      0.0,
+      11.0,
+      22.0,
+      44.0,
+      705.0
+    ],
+    "ProductRelated_Duration": [
+      0.0,
+      323.5,
+      790.1666667,
+      1699.666667,
+      63973.52223
+    ],
+    "BounceRates": [
+      0.0,
+      0.0,
+      0.008695652,
+      0.133333333
+    ],
+    "ExitRates": [
+      0.0,
+      0.0125,
+      0.021666667,
+      0.0348659,
+      0.2
+    ]
+  },
+  "selected": [
+    {
+      "conditions": {
+        "ProductRelated": 3,
+        "BounceRates": 0,
+        "ExitRates": 3
+      },
+      "pair_n": [
+        512,
+        265,
+        1168
+      ],
+      "pair_clusters": [
+        [
+          409,
+          2,
+          1,
+          100
+        ],
+        [
+          58,
+          0,
+          207,
+          0
+        ],
+        [
+          7,
+          1016,
+          6,
+          139
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.8170249614986387,
+      "score": 9.735876455776662
+    },
+    {
+      "conditions": {
+        "ProductRelated_Duration": 3,
+        "ExitRates": 3,
+        "VisitorType": "New_Visitor"
+      },
+      "pair_n": [
+        380,
+        124,
+        181
+      ],
+      "pair_clusters": [
+        [
+          63,
+          7,
+          310,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          123
+        ],
+        [
+          0,
+          0,
+          0,
+          181
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.62750338851045,
+      "score": 7.58614128228805
+    },
+    {
+      "conditions": {
+        "ProductRelated": 3,
+        "ExitRates": 3,
+        "VisitorType": "New_Visitor"
+      },
+      "pair_n": [
+        265,
+        120,
+        181
+      ],
+      "pair_clusters": [
+        [
+          58,
+          0,
+          207,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          119
+        ],
+        [
+          0,
+          0,
+          0,
+          181
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6265370407113625,
+      "score": 7.530823138352896
+    }
+  ]
+}

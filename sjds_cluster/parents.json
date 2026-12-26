@@ -1,0 +1,175 @@
+{
+  "adult": {
+    "sex": [],
+    "race": [
+      "sex"
+    ],
+    "native-country": [
+      "race"
+    ],
+    "age": [
+      "sex",
+      "race"
+    ],
+    "education": [
+      "age",
+      "native-country",
+      "sex"
+    ],
+    "marital-status": [
+      "age",
+      "sex",
+      "education"
+    ],
+    "relationship": [
+      "marital-status",
+      "sex",
+      "age"
+    ],
+    "workclass": [
+      "education",
+      "age",
+      "sex"
+    ],
+    "occupation": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "hours-per-week": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "capital-gain": [
+      "education",
+      "hours-per-week",
+      "age",
+      "occupation"
+    ],
+    "capital-loss": [
+      "capital-gain",
+      "education",
+      "age",
+      "hours-per-week"
+    ]
+  },
+  "default": {
+    "SEX": [],
+    "EDUCATION": [],
+    "MARRIAGE": [
+      "EDUCATION"
+    ],
+    "AGE": [
+      "MARRIAGE",
+      "EDUCATION"
+    ],
+    "LIMIT_BAL": [
+      "AGE"
+    ],
+    "PAY_6": [
+      "LIMIT_BAL"
+    ],
+    "PAY_5": [
+      "PAY_6"
+    ],
+    "PAY_4": [
+      "PAY_5",
+      "PAY_6",
+      "LIMIT_BAL"
+    ],
+    "PAY_3": [
+      "PAY_4",
+      "PAY_5",
+      "PAY_6"
+    ],
+    "PAY_2": [
+      "PAY_3",
+      "PAY_4",
+      "PAY_5"
+    ],
+    "PAY_0": [
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5"
+    ]
+  },
+  "shoppers": {
+    "Month": [],
+    "SpecialDay": [
+      "Month"
+    ],
+    "Weekend": [
+      "Month",
+      "SpecialDay"
+    ],
+    "VisitorType": [
+      "Month",
+      "Weekend"
+    ],
+    "OperatingSystems": [
+      "VisitorType"
+    ],
+    "Browser": [
+      "OperatingSystems",
+      "VisitorType"
+    ],
+    "Region": [
+      "OperatingSystems",
+      "Browser"
+    ],
+    "TrafficType": [
+      "Month",
+      "VisitorType",
+      "Browser"
+    ],
+    "Informational": [
+      "VisitorType",
+      "Month"
+    ],
+    "Administrative": [
+      "Informational",
+      "VisitorType",
+      "Month"
+    ],
+    "ProductRelated": [
+      "Administrative",
+      "Informational",
+      "VisitorType",
+      "Month"
+    ],
+    "Informational_Duration": [
+      "Informational",
+      "ProductRelated"
+    ],
+    "Administrative_Duration": [
+      "Administrative",
+      "Informational",
+      "ProductRelated"
+    ],
+    "ProductRelated_Duration": [
+      "ProductRelated",
+      "Administrative_Duration",
+      "VisitorType"
+    ],
+    "ExitRates": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "BounceRates": [
+      "ExitRates",
+      "ProductRelated",
+      "VisitorType"
+    ],
+    "PageValues": [
+      "ExitRates",
+      "ProductRelated_Duration",
+      "Month",
+      "VisitorType"
+    ]
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "context": [
+    {
+      "cluster": 1,
+      "n": 16266,
+      "rule": "marital-status=Never-married",
+      "precision": 0.9981386114041074,
+      "recall": 0.9889954506332227,
+      "f1": 0.9935459963561127
+    },
+    {
+      "cluster": 2,
+      "n": 10090,
+      "rule": "NOT marital-status=Never-married & workclass=Private & NOT education=HS-grad",
+      "precision": 0.9841982052282482,
+      "recall": 1.0,
+      "f1": 0.9920361812997739
+    },
+    {
+      "cluster": 3,
+      "n": 8889,
+      "rule": "NOT workclass=Private & NOT marital-status=Never-married",
+      "precision": 0.9978601193828134,
+      "recall": 0.9967375407807403,
+      "f1": 0.9972985141828006
+    },
+    {
+      "cluster": 4,
+      "n": 5996,
+      "rule": "education=HS-grad & NOT marital-status=Never-married & workclass=Private",
+      "precision": 1.0,
+      "recall": 0.9994996664442962,
+      "f1": 0.9997497706230711
+    }
+  ],
+  "n_eligible": 1810,
+  "t2": [
+    {
+      "conditions": {
+        "age": 21,
+        "marital-status": "Married-civ-spouse",
+        "workclass": "State-gov"
+      },
+      "pair_n": [
+        78,
+        44,
+        890
+      ],
+      "pair_clusters": [
+        [
+          0,
+          40,
+          13,
+          25
+        ],
+        [
+          44,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          890,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.9391226093337286,
+      "score": 7.060697463819215
+    },
+    {
+      "conditions": {
+        "marital-status": "Separated",
+        "education": "Bachelors",
+        "occupation": "Machine-op-inspct"
+      },
+      "pair_n": [
+        127,
+        80,
+        87
+      ],
+      "pair_clusters": [
+        [
+          0,
+          77,
+          50,
+          0
+        ],
+        [
+          4,
+          14,
+          0,
+          62
+        ],
+        [
+          29,
+          51,
+          7,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5273262706165492,
+      "score": 6.503754237138636
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 25,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        72,
+        49,
+        202
+      ],
+      "pair_clusters": [
+        [
+          72,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          8,
+          26
+        ],
+        [
+          0,
+          63,
+          107,
+          32
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.705887072011453,
+      "score": 6.4255999000493835
+    }
+  ],
+  "t3": null,
+  "registry_top10": [
+    {
+      "conditions": {
+        "age": 21,
+        "marital-status": "Married-civ-spouse",
+        "workclass": "State-gov"
+      },
+      "pair_n": [
+        78,
+        44,
+        890
+      ],
+      "pair_clusters": [
+        [
+          0,
+          40,
+          13,
+          25
+        ],
+        [
+          44,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          890,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.9391226093337286,
+      "score": 7.060697463819215
+    },
+    {
+      "conditions": {
+        "marital-status": "Separated",
+        "education": "Bachelors",
+        "occupation": "Machine-op-inspct"
+      },
+      "pair_n": [
+        127,
+        80,
+        87
+      ],
+      "pair_clusters": [
+        [
+          0,
+          77,
+          50,
+          0
+        ],
+        [
+          4,
+          14,
+          0,
+          62
+        ],
+        [
+          29,
+          51,
+          7,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.5273262706165492,
+      "score": 6.503754237138636
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 25,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        72,
+        49,
+        202
+      ],
+      "pair_clusters": [
+        [
+          72,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          8,
+          26
+        ],
+        [
+          0,
+          63,
+          107,
+          32
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.705887072011453,
+      "score": 6.4255999000493835
+    },
+    {
+      "conditions": {
+        "marital-status": "Separated",
+        "workclass": "Self-emp-not-inc",
+        "occupation": "Machine-op-inspct"
+      },
+      "pair_n": [
+        71,
+        80,
+        48
+      ],
+      "pair_clusters": [
+        [
+          0,
+          0,
+          71,
+          0
+        ],
+        [
+          4,
+          14,
+          0,
+          62
+        ],
+        [
+          8,
+          0,
+          40,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6385363437598448,
+      "score": 6.153827313104655
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 15,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        39,
+        49,
+        138
+      ],
+      "pair_clusters": [
+        [
+          39,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          8,
+          26
+        ],
+        [
+          0,
+          41,
+          78,
+          19
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7167537023725778,
+      "score": 6.095568359394382
+    },
+    {
+      "conditions": {
+        "age": 50,
+        "marital-status": "Never-married",
+        "occupation": "Transport-moving"
+      },
+      "pair_n": [
+        51,
+        44,
+        486
+      ],
+      "pair_clusters": [
+        [
+          51,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          8,
+          18
+        ],
+        [
+          486,
+          0,
+          0,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.636514168294813,
+      "score": 6.012167228473642
+    },
+    {
+      "conditions": {
+        "age": 50,
+        "hours-per-week": 60,
+        "marital-status": "Never-married"
+      },
+      "pair_n": [
+        46,
+        51,
+        415
+      ],
+      "pair_clusters": [
+        [
+          0,
+          15,
+          25,
+          6
+        ],
+        [
+          51,
+          0,
+          0,
+          0
+        ],
+        [
+          409,
+          0,
+          5,
+          1
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6164979104242465,
+      "score": 6.010698667597727
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "hours-per-week": 10,
+        "marital-status": "Married-civ-spouse"
+      },
+      "pair_n": [
+        33,
+        49,
+        112
+      ],
+      "pair_clusters": [
+        [
+          33,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          8,
+          26
+        ],
+        [
+          0,
+          22,
+          82,
+          8
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7716821711115133,
+      "score": 6.003330401820782
+    },
+    {
+      "conditions": {
+        "hours-per-week": 12,
+        "marital-status": "Married-civ-spouse",
+        "education": "11th"
+      },
+      "pair_n": [
+        52,
+        34,
+        545
+      ],
+      "pair_clusters": [
+        [
+          0,
+          17,
+          27,
+          8
+        ],
+        [
+          34,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          415,
+          130,
+          0
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.7195474076937196,
+      "score": 5.883959808764746
+    },
+    {
+      "conditions": {
+        "age": 20,
+        "marital-status": "Married-civ-spouse",
+        "occupation": "Transport-moving"
+      },
+      "pair_n": [
+        49,
+        40,
+        1489
+      ],
+      "pair_clusters": [
+        [
+          0,
+          15,
+          8,
+          26
+        ],
+        [
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          553,
+          330,
+          606
+        ]
+      ],
+      "joint_n": 0,
+      "js": 0.6417690160327209,
+      "score": 5.882904701882397
+    }
+  ]
+}
