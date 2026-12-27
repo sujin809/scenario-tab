@@ -8,6 +8,7 @@
 
 | 시점 | 무엇을 바꿨나 | 어디에서 확인하나 |
 |---|---|---|
+| 12월 27일 · 연체 지속성 사후 분석 | 연체, 낮은 사용률, 무납부 횟수의 구성이 같을 때 연체가 이어지는 비율을 비교했다. | [분석과 한계](2026-12-27-credit/persistence/) · [반복별 집계](2026-12-27-credit/persistence/summary.csv) |
 | 12월 27일 · 학습표별 가설 | 집단을 하나 가릴 때마다 남은 고객의 집계로 GPT가 다섯 가지 가설을 새로 제안했다. 사전 추천과 평가 후 최고 성능을 구분했다. | [실험 해석](2026-12-27-credit/) · [25개 가설과 비교군](2026-12-27-credit/comparison.csv) · [코드와 모델 입출력](2026-12-27-credit/replay/) |
 | 12월 27일 · 집단별 과제 | 4~8월 행동이 가까운 고객을 UMAP에서 묶고 과거에 각 집단에 집중된 행동을 예측 과제로 골랐다. 모든 학습표에 같은 가설을 적용했다. | [실험 결과](2026-12-27-credit-tasks/Credit_Cluster_Tasks.md) · [코드](2026-12-27-credit-tasks/experiment/) · [집계표](2026-12-27-credit-tasks/results/) |
 | 12월 27일 · 분할 검증 | 고객 한 명이 정확히 한 번씩 평가에 들어갔는지, 학습용 고객과 겹치지 않는지 확인했다. 생성한 고객의 위치와 실제로 커버한 고객 수를 구분했다. | [분할표](2026-12-27-credit-fixed/verification/Credit_Cluster_Splits.csv) · [반복별 커버리지](2026-12-27-credit-fixed/verification/all_coverage.csv) · [분포 지도](2026-12-27-credit-fixed/reports/Credit_Cluster_UMAP.pdf) |
