@@ -1,0 +1,52 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0018316,
+  "tokens": 2521,
+  "plans": [
+    {
+      "situation_ko": "고졸 학력에 민간 고용 및 판매직 종사자 중 미혼인 인구",
+      "why_it_matters_ko": "이 집단은 경제적 불안정과 사회적 지원 부족 가능성이 있어 정책적 관심 필요",
+      "evidence_ko": "고졸(13977명), 민간 고용(32934명), 판매직(4659명) 조합은 교차 카운트 존재하며, 미혼(14811명)과도 연관 있음",
+      "a": "school",
+      "b": "private",
+      "c": "sales",
+      "x": "work",
+      "y": "gain",
+      "direction": "higher",
+      "z": "family",
+      "check": "lower",
+      "reason_ko": "민간 고용 판매직에서 과도한 근무시간(work) 시 자본 이득(gain) 발생 확률이 일반보다 높아지나, 부모와 거주하는 자녀(family) 비율은 낮아 사회적 지원이 부족할 수 있음",
+      "alternative_ko": "이 집단은 자본 이득이 낮을 수도 있고, 가족과 함께 사는 비율이 높을 수도 있음"
+    },
+    {
+      "situation_ko": "준학사 학력에 공공부문 종사하며 기혼인 전문직 종사자 집단",
+      "why_it_matters_ko": "공공부문 전문직 기혼자의 직업 안정성과 가족 지원 체계 파악에 중요",
+      "evidence_ko": "준학사(3327명), 공공부문(6431명), 전문직(5526명) 조합이 존재하며, 기혼(18445명)과 연관 있음",
+      "a": "assoc",
+      "b": "gov",
+      "c": "professional",
+      "x": "age",
+      "y": "loss",
+      "direction": "lower",
+      "z": "younger",
+      "check": "lower",
+      "reason_ko": "이 집단은 36세 초과(age)에서 자본 손실(loss) 확률이 일반 인구보다 낮으며, 30세 미만(younger) 비율도 낮아 안정적 중장년층임을 시사",
+      "alternative_ko": "자본 손실 위험이 높거나 젊은 층 비율이 높을 가능성도 있음"
+    },
+    {
+      "situation_ko": "학사 이상 학력에 자영업 종사하며 이혼 상태인 기능직 근로자 집단",
+      "why_it_matters_ko": "이혼 상태 자영업 기능직 근로자의 경제적 취약성과 사회적 고립 가능성 탐색에 유용",
+      "evidence_ko": "학사 이상(10489명), 자영업(2964명), 기능직(5807명) 조합 존재하며, 이혼(5883명)과도 연관 있음",
+      "a": "degree",
+      "b": "self",
+      "c": "craft",
+      "x": "edu",
+      "y": "work",
+      "direction": "lower",
+      "z": "job",
+      "check": "lower",
+      "reason_ko": "이 집단은 학사 이상(edu)에서 주 40시간 초과 근무(work) 확률이 낮고, 관리·전문직(job) 비율도 낮아 업무 강도와 직업 다양성이 제한적일 수 있음",
+      "alternative_ko": "근무 시간이 많거나 관리·전문직 비율이 높을 가능성도 있음"
+    }
+  ]
+}
