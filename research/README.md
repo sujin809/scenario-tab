@@ -19,7 +19,7 @@
 
 과거의 Type 2와 Type 3은 통합했다. 미관측 조합, 범위 밖 값, 지도상의 거리만으로 신규성을 판정하지 않는다. 다른 집단과 일부 겹쳐도 된다. **Type 2라는 이름은 생성 목표를 뜻한다. 성공 여부는 실험으로 판단한다.**
 
-[유형의 수학적 정의 제안](TYPE_DEFINITION.md)에서 기존 집단의 비율 변화와 조건부 관계의 변화를 어떻게 구분할지 검토하고 있다. [Credit 연체 지속성 사례](experiments/2026-12-27-credit/persistence/)는 이 구분을 보여 주는 사후 분석이다.
+[검토 중인 일반화](SCENARIO_EVIDENCE.md)에서는 시나리오가 실제로 행을 고르는 데 쓴 조건을 반영한 뒤에도 설명되지 않는 관계가 남는지 확인한다. [Credit·Adult·Shoppers의 반례](experiments/2026-12-27-reweighting/)에서 드문 행을 더 뽑기만 해도 큰 관계 차이가 생겼다. [처음 제안한 조건부 정의](TYPE_DEFINITION.md)와 [Credit 연체 지속성 사후 분석](experiments/2026-12-27-credit/persistence/)도 보존했다.
 
 ## 방법의 중심
 
