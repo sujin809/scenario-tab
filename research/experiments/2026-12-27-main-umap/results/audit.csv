@@ -1,0 +1,46 @@
+dataset,fold,seed,training,columns,type2,replaced,train_exact,unseen_conditions,observed_conditions,file,group
+Adult,0,101,38896,13,3000,11,0,1000,2000,Adult/split_1_seed_101.csv,기혼 비중이 높고 직종이 다양한 집단
+Adult,0,202,38896,13,3000,15,0,1000,2000,Adult/split_1_seed_202.csv,기혼 비중이 높고 직종이 다양한 집단
+Adult,0,303,38896,13,3000,9,0,1000,2000,Adult/split_1_seed_303.csv,기혼 비중이 높고 직종이 다양한 집단
+Adult,1,101,35218,13,3000,39,0,0,3000,Adult/split_2_seed_101.csv,미혼 중심 집단
+Adult,1,202,35218,13,3000,58,0,0,3000,Adult/split_2_seed_202.csv,미혼 중심 집단
+Adult,1,303,35218,13,3000,36,0,0,3000,Adult/split_2_seed_303.csv,미혼 중심 집단
+Adult,2,101,41218,13,3000,4,0,0,3000,Adult/split_3_seed_101.csv,민간 고용·기능직이 많은 기혼 집단
+Adult,2,202,41218,13,3000,6,0,0,3000,Adult/split_3_seed_202.csv,민간 고용·기능직이 많은 기혼 집단
+Adult,2,303,41218,13,3000,11,0,0,3000,Adult/split_3_seed_303.csv,민간 고용·기능직이 많은 기혼 집단
+Adult,3,101,42344,13,3000,13,0,1500,1500,Adult/split_4_seed_101.csv,고용 형태·직종 미기재가 많은 집단
+Adult,3,202,42344,13,3000,13,0,1500,1500,Adult/split_4_seed_202.csv,고용 형태·직종 미기재가 많은 집단
+Adult,3,303,42344,13,3000,11,0,1500,1500,Adult/split_4_seed_303.csv,고용 형태·직종 미기재가 많은 집단
+Adult,4,101,37692,13,3000,6,0,1000,2000,Adult/split_5_seed_101.csv,이혼 비중이 높은 집단
+Adult,4,202,37692,13,3000,6,0,1000,2000,Adult/split_5_seed_202.csv,이혼 비중이 높은 집단
+Adult,4,303,37692,13,3000,7,0,1000,2000,Adult/split_5_seed_303.csv,이혼 비중이 높은 집단
+Credit,0,101,24066,24,3000,0,0,2000,1000,Credit/split_1_seed_101.csv,전액 납부와 이월 혼재
+Credit,0,202,24066,24,3000,0,0,2000,1000,Credit/split_1_seed_202.csv,전액 납부와 이월 혼재
+Credit,0,303,24066,24,3000,0,0,2000,1000,Credit/split_1_seed_303.csv,전액 납부와 이월 혼재
+Credit,1,101,23088,24,3000,0,0,0,3000,Credit/split_2_seed_101.csv,높은 사용률과 반복 이월
+Credit,1,202,23088,24,3000,0,0,0,3000,Credit/split_2_seed_202.csv,높은 사용률과 반복 이월
+Credit,1,303,23088,24,3000,0,0,0,3000,Credit/split_2_seed_303.csv,높은 사용률과 반복 이월
+Credit,2,101,23321,24,3000,0,0,2000,1000,Credit/split_3_seed_101.csv,미사용·전액 납부 빈번
+Credit,2,202,23321,24,3000,0,0,2000,1000,Credit/split_3_seed_202.csv,미사용·전액 납부 빈번
+Credit,2,303,23321,24,3000,0,0,2000,1000,Credit/split_3_seed_303.csv,미사용·전액 납부 빈번
+Credit,3,101,25583,24,3000,0,0,0,3000,Credit/split_4_seed_101.csv,반복 연체
+Credit,3,202,25583,24,3000,0,0,0,3000,Credit/split_4_seed_202.csv,반복 연체
+Credit,3,303,25583,24,3000,0,0,0,3000,Credit/split_4_seed_303.csv,반복 연체
+Credit,4,101,23942,24,3000,0,0,0,3000,Credit/split_5_seed_101.csv,낮은 사용률과 반복 이월
+Credit,4,202,23942,24,3000,0,0,0,3000,Credit/split_5_seed_202.csv,낮은 사용률과 반복 이월
+Credit,4,303,23942,24,3000,0,0,0,3000,Credit/split_5_seed_303.csv,낮은 사용률과 반복 이월
+Shoppers,0,101,10369,17,3000,9,0,0,3000,Shoppers/split_1_seed_101.csv,이탈률 0 중심의 짧은 재방문
+Shoppers,0,202,10369,17,3000,3,0,0,3000,Shoppers/split_1_seed_202.csv,이탈률 0 중심의 짧은 재방문
+Shoppers,0,303,10369,17,3000,4,0,0,3000,Shoppers/split_1_seed_303.csv,이탈률 0 중심의 짧은 재방문
+Shoppers,1,101,8924,17,3000,0,0,0,3000,Shoppers/split_2_seed_101.csv,계정 페이지를 이용하는 재방문
+Shoppers,1,202,8924,17,3000,1,0,0,3000,Shoppers/split_2_seed_202.csv,계정 페이지를 이용하는 재방문
+Shoppers,1,303,8924,17,3000,0,0,0,3000,Shoppers/split_2_seed_303.csv,계정 페이지를 이용하는 재방문
+Shoppers,2,101,9473,17,3000,0,0,0,3000,Shoppers/split_3_seed_101.csv,이탈률이 높은 재방문
+Shoppers,2,202,9473,17,3000,0,0,0,3000,Shoppers/split_3_seed_202.csv,이탈률이 높은 재방문
+Shoppers,2,303,9473,17,3000,0,0,0,3000,Shoppers/split_3_seed_303.csv,이탈률이 높은 재방문
+Shoppers,3,101,10207,17,3000,1,0,0,3000,Shoppers/split_4_seed_101.csv,신규 방문 중심
+Shoppers,3,202,10207,17,3000,0,0,0,3000,Shoppers/split_4_seed_202.csv,신규 방문 중심
+Shoppers,3,303,10207,17,3000,0,0,0,3000,Shoppers/split_4_seed_303.csv,신규 방문 중심
+Shoppers,4,101,10347,17,3000,0,0,1000,2000,Shoppers/split_5_seed_101.csv,정보·상품 열람이 많은 재방문
+Shoppers,4,202,10347,17,3000,0,0,1000,2000,Shoppers/split_5_seed_202.csv,정보·상품 열람이 많은 재방문
+Shoppers,4,303,10347,17,3000,0,0,1000,2000,Shoppers/split_5_seed_303.csv,정보·상품 열람이 많은 재방문

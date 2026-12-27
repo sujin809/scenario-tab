@@ -46,6 +46,16 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
+### Type 1이 드문 영역에 합성 행을 추가한 경우
+
+[2만 행 실험과 해석](research/experiments/2026-12-27-low-density/) · [메인 그림 PDF](research/experiments/2026-12-27-low-density/Main_20000.pdf) · [밀도를 고려하지 않은 비교 그림](research/experiments/2026-12-27-low-density/No_density_selection.pdf) · [네 방법 비교](research/experiments/2026-12-27-low-density/Density_comparison.pdf)
+
+![세 데이터셋의 실제 학습표와 합성표 비교](research/experiments/2026-12-27-low-density/figures/Main_20000.png)
+
+왼쪽은 실제 학습표입니다. 오른쪽은 Type 1 1만 행과 Type 2 1만 행입니다. 고정된 Type 1 지도에서 저밀도인 곳에 놓인 Type 2는 초록색, 나머지 Type 2는 보라색입니다. 학습표와 전 열이 같은 Type 2 행은 0건입니다. 이 그림은 저밀도 영역을 우선해 표본을 고른 결과입니다. 세 사례 모두 같은 시나리오에서 밀도를 고려하지 않고 뽑았을 때 가린 실측을 더 넓게 복원했습니다.
+
+### 학습표마다 세 가지 상황을 먼저 제안한 15개 분할 실험
+
 [최근 실험과 해석](research/experiments/2026-12-27-verified/) · [Type 1 좌표 고정 UMAP 19쪽](research/experiments/2026-12-27-verified/SJDS_verified_UMAP.pdf) · [결과표 16개 시트](research/experiments/2026-12-27-verified/SJDS_verified_results.xlsx)
 
 **상황을 먼저 제안한 실험**　학습 통계로 구체화한 45개 제안 중 41개를 생성했습니다. 학습표에서 보지 못한 세 조건의 교집합 8개는 모두 가린 실측에 있었습니다. 그러나 8개 모두 기본 합성에서도 드물게 나왔습니다. [설명에서 직접 점검할 수 있었던 6개](research/experiments/2026-12-27-verified/results/narrative.csv)는 통계로 추가한 맥락을 제외하면 학습표에 이미 있었습니다.
