@@ -5,6 +5,8 @@ cd "$(dirname "$0")"
 root=$(cd ../../.. && pwd)
 old=$PWD/../2026-12-27-conditional-groups
 [[ "$OUT" == /* && "$SRC" == /* && "$OUT" != "$SRC"* && "$OUT" != "$root"* && "$LLMROOT" == /* ]]
+# The imported legacy prepare module reads REF on import. No old preparation is executed.
+export REF="${REF:-$SRC}"
 export OUT SRC LLMROOT OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMBA_NUM_THREADS=1 MKL_NUM_THREADS=1
 export PYTHONPATH="$PWD:$old:$PWD/../2026-12-27-interaction:$PWD/../2026-12-27-three-tables:$root:$root/sjds_cluster:$root/sjds_dag:$PWD/../2026-12-27-credit/replay${SJDS_PACKAGES:+:$SJDS_PACKAGES}"
 export MPLBACKEND=Agg MPLCONFIGDIR="$OUT/mpl" NUMBA_CACHE_DIR="$OUT/numba"
