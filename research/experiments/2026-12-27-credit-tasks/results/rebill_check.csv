@@ -1,0 +1,3 @@
+subset,train,eligible,positives,real,repeat,type1,type2,lo,hi
+omit_august_status,638,2537,990,37,39,35,33,-12,9
+only_idle,277,1829,282,40,39,40,43,-7,11

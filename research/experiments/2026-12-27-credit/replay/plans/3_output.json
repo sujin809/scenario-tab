@@ -1,0 +1,40 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "usage": {
+    "prompt_tokens": 1382,
+    "completion_tokens": 285,
+    "total_tokens": 1667,
+    "cost": 0.0010088,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0010088,
+      "upstream_inference_prompt_cost": 0.0005528,
+      "upstream_inference_completions_cost": 0.000456
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "completed",
+      "message": {
+        "role": "assistant",
+        "content": "{\"proposals\":[{\"state\":\"late\",\"band\":\"low\",\"transition\":\"zero_pay\",\"name\":\"지연상태 저액 청구 무지불 그룹\",\"evidence\":\"지연상태에서 44.64%가 저액 청구, 66.25%가 무지불 전환\"},{\"state\":\"idle\",\"band\":\"none\",\"transition\":\"cover\",\"name\":\"무소비 무청구 완납형 고객\",\"evidence\":\"무소비 상태의 65.08% 무청구, 30.91%가 완납 전환\"},{\"state\":\"roll\",\"band\":\"edge\",\"transition\":\"rise\",\"name\":\"고한도 리볼빙 이용 상승형\",\"evidence\":\"리볼빙 중 18.19%가 최고한도, 23.38%가 이용률 상승\"},{\"state\":\"full\",\"band\":\"low\",\"transition\":\"fall\",\"name\":\"저액 완납 후 이용 감소형\",\"evidence\":\"완납 중 81.78% 저액 청구, 13.34%가 이용률 하락\"},{\"state\":\"idle_or_full\",\"band\":\"active\",\"transition\":\"partial\",\"name\":\"활동적 완납 또는 무소비 부분 납부형\",\"evidence\":\"무소비 또는 완납 중 34.92~89.44% 활동 청구, 45.02%가 부분 납부\"}]}",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ]
+}

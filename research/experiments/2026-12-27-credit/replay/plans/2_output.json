@@ -1,0 +1,40 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "usage": {
+    "prompt_tokens": 1382,
+    "completion_tokens": 305,
+    "total_tokens": 1687,
+    "cost": 0.0010408,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0010408,
+      "upstream_inference_prompt_cost": 0.0005528,
+      "upstream_inference_completions_cost": 0.000488
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "completed",
+      "message": {
+        "role": "assistant",
+        "content": "{\"proposals\":[{\"state\":\"idle\",\"band\":\"none\",\"transition\":\"zero_pay\",\"name\":\"비활성 고객의 무청구 무납부 경로\",\"evidence\":\"idle 상태 월 2.67%, none 밴드 4.69%, zero_pay 전환 14.27%\"},{\"state\":\"full\",\"band\":\"low\",\"transition\":\"cover\",\"name\":\"저청구 완납 고객의 안정적 완납 유지\",\"evidence\":\"full 상태 월 12.43%, low 밴드 28.73%, cover 전환 11.94%\"},{\"state\":\"roll\",\"band\":\"high\",\"transition\":\"partial\",\"name\":\"고청구 회전 신용자의 부분 납부 패턴\",\"evidence\":\"roll 상태 월 69.3%, high 밴드 37.34%, partial 전환 73.43%\"},{\"state\":\"late\",\"band\":\"mid\",\"transition\":\"zero_pay\",\"name\":\"중청구 연체 고객의 무납부 증가 경로\",\"evidence\":\"late 상태 월 15.59%, mid 밴드 29.24%, zero_pay 전환 14.27%\"},{\"state\":\"idle_or_full\",\"band\":\"active\",\"transition\":\"positive_pay\",\"name\":\"활성 청구 완납 또는 무소비 고객의 지속 납부\",\"evidence\":\"idle_or_full 상태 월 15.11%, active 밴드 95.31%, positive_pay 전환 85.73%\"}]}",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ]
+}

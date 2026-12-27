@@ -1,0 +1,359 @@
+{
+  "edges": {
+    "age": [
+      21.0,
+      28.0,
+      34.0,
+      41.0,
+      79.0
+    ],
+    "limit": [
+      10000.0,
+      50000.0,
+      140000.0,
+      240000.0,
+      1000000.0
+    ],
+    "util": [
+      -0.75,
+      0.0171125,
+      0.26307884615384614,
+      0.7006571428571429,
+      5.269125
+    ],
+    "paid": [
+      0.0,
+      0.005955555555555556,
+      0.019465,
+      0.03349333333333333,
+      2.1978705882352942
+    ]
+  },
+  "candidates": [
+    {
+      "conditions": {
+        "delays": 6,
+        "util": 1,
+        "paid": 3
+      },
+      "pair_support": [
+        180,
+        365,
+        1725
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "full": 2,
+        "util": 3,
+        "activity": 4
+      },
+      "pair_support": [
+        103,
+        158,
+        90
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "full": 3,
+        "util": 2,
+        "activity": 3
+      },
+      "pair_support": [
+        119,
+        138,
+        84
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 6,
+        "util": 0,
+        "paid": 1
+      },
+      "pair_support": [
+        71,
+        261,
+        1595
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 6,
+        "util": 0,
+        "paid": 2
+      },
+      "pair_support": [
+        71,
+        412,
+        104
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 2,
+        "full": 2,
+        "activity": 2
+      },
+      "pair_support": [
+        155,
+        51,
+        115
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 2,
+        "full": 3,
+        "activity": 2
+      },
+      "pair_support": [
+        114,
+        51,
+        211
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 2,
+        "full": 4,
+        "activity": 2
+      },
+      "pair_support": [
+        135,
+        51,
+        95
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "full": 4,
+        "util": 2,
+        "activity": 3
+      },
+      "pair_support": [
+        49,
+        169,
+        84
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 2,
+        "full": 1,
+        "activity": 1
+      },
+      "pair_support": [
+        188,
+        42,
+        80
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 2,
+        "full": 2,
+        "activity": 1
+      },
+      "pair_support": [
+        155,
+        42,
+        305
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 3,
+        "full": 2,
+        "activity": 2
+      },
+      "pair_support": [
+        50,
+        42,
+        115
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 3,
+        "full": 3,
+        "activity": 2
+      },
+      "pair_support": [
+        70,
+        42,
+        211
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 5,
+        "util": 1,
+        "paid": 3
+      },
+      "pair_support": [
+        42,
+        84,
+        1725
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 4,
+        "util": 0,
+        "paid": 1
+      },
+      "pair_support": [
+        36,
+        238,
+        1595
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 4,
+        "util": 0,
+        "paid": 2
+      },
+      "pair_support": [
+        36,
+        271,
+        104
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 4,
+        "util": 0,
+        "paid": 3
+      },
+      "pair_support": [
+        36,
+        318,
+        34
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 6,
+        "util": 0,
+        "paid": 3
+      },
+      "pair_support": [
+        71,
+        365,
+        34
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "full": 3,
+        "util": 3,
+        "paid": 0
+      },
+      "pair_support": [
+        25,
+        638,
+        212
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 3,
+        "activity": 3,
+        "paid": 1
+      },
+      "pair_support": [
+        24,
+        249,
+        109
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 3,
+        "activity": 3,
+        "paid": 2
+      },
+      "pair_support": [
+        24,
+        355,
+        38
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 3,
+        "activity": 2,
+        "paid": 1
+      },
+      "pair_support": [
+        42,
+        249,
+        22
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 5,
+        "util": 0,
+        "paid": 1
+      },
+      "pair_support": [
+        21,
+        66,
+        1595
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 5,
+        "util": 0,
+        "paid": 2
+      },
+      "pair_support": [
+        21,
+        83,
+        104
+      ],
+      "all_support": 0
+    },
+    {
+      "conditions": {
+        "delays": 5,
+        "util": 0,
+        "paid": 3
+      },
+      "pair_support": [
+        21,
+        84,
+        34
+      ],
+      "all_support": 0
+    }
+  ]
+}

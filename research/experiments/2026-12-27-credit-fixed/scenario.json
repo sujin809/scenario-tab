@@ -1,0 +1,13 @@
+{
+  "experiment":"Credit 1227",
+  "source":"LLM in this conversation. The previous high-utilization and partial-repayment hypothesis was operationalized on training aggregates, then fixed for all other rotations. No paid calls.",
+  "claim":"A segment can carry high utilization for consecutive months while making partial payments with no recorded delay in the later month.",
+  "evidence":"On the primary training table, next-month high utilization is much more common after high than after lower utilization. Positive partial payments can coexist with continued high utilization. A similar pattern may already be common and does not establish a novel group.",
+  "statistic":"Across five transitions, count the ones with both utilization values at least the training 75th percentile, next payment above zero and below the previous bill, and no recorded delay in the later month.",
+  "exclude":["target","age","limit as a direct filter","cluster IDs","descriptions","centers","test rows"],
+  "upper_quantile":0.75, "odds_multiplier_per_transition":2.0,
+  "budget":10000, "pool":50000, "seeds":[101,202,303],
+  "primary_split_seed":1227, "clustering_seed":1215, "groups":5,
+  "coverage":"Same-group fifth-neighbor coverage in the 7-dimensional evaluation space as in sjds_cluster/measure.py. Also report 3rd, 10th, reverse support and a separate full feature metric.",
+  "downstream":"Next month default, XGBoost. Same population in each arm. Compare AUC, average precision, F1 at 0.5, top-decile precision and recall. All seeds and all rotations."
+}

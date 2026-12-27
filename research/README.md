@@ -6,7 +6,7 @@
 
 실제 표에는 특정 시점과 수집 환경에서 관측된 사례만 남는다. 원본 분포를 잘 재현해도 애초에 빠진 집단은 계속 빠져 있을 수 있다. 우리가 만들려는 것은 **근거가 있는 집단 가설과 그 가설을 따르는 다양한 행들의 집합**이다.
 
-이 문서는 현재 연구 방향을 정리한다. [연구자가 제공한 원문](sources/2026-12-27-framework.md) · [방법과 구현 상태](METHOD.md) · [결정 및 변경 이력](UPDATES.md) · [Credit 검증 기록](experiments/2026-12-27-credit/README.md)
+이 문서는 현재 연구 방향을 정리한다. [연구자가 제공한 원문](sources/2026-12-27-framework.md) · [방법과 구현 상태](METHOD.md) · [결정 및 변경 이력](UPDATES.md) · [전체 실험 목록](experiments/README.md) · [Credit 검증 기록](experiments/2026-12-27-credit/README.md)
 
 ## 연구에서 만드는 것
 

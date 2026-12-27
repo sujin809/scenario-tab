@@ -1,0 +1,40 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "usage": {
+    "prompt_tokens": 1382,
+    "completion_tokens": 295,
+    "total_tokens": 1677,
+    "cost": 0.0010248,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0010248,
+      "upstream_inference_prompt_cost": 0.0005528,
+      "upstream_inference_completions_cost": 0.000472
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "completed",
+      "message": {
+        "role": "assistant",
+        "content": "{\"proposals\":[{\"state\":\"roll\",\"band\":\"high\",\"transition\":\"partial\",\"name\":\"고잔액 회전 신용 이용자 증가 가설\",\"evidence\":\"회전상태 월별 44.55% 중 고잔액 비중 52.88%로 높음\"},{\"state\":\"idle\",\"band\":\"none\",\"transition\":\"zero_pay\",\"name\":\"무이용 무청구 미소비자군 가설\",\"evidence\":\"휴면상태 중 무청구 비중 65.07%로 가장 높음\"},{\"state\":\"full\",\"band\":\"low\",\"transition\":\"cover\",\"name\":\"소액 완납 안정 소비자군 가설\",\"evidence\":\"완납상태 중 저잔액 비중 81.88%, 완납 전환 88.19%로 우세\"},{\"state\":\"late\",\"band\":\"mid\",\"transition\":\"partial\",\"name\":\"중잔액 연체 일부 납부 고객군 가설\",\"evidence\":\"연체상태 중 중잔액 비중 25.26%, 부분납부 전환 47.78%로 특징적\"},{\"state\":\"idle_or_full\",\"band\":\"active\",\"transition\":\"steady\",\"name\":\"활발 납부 휴면 또는 완납군 가설\",\"evidence\":\"휴면 또는 완납 상태 41.83%, 활동적 청구 70.4%, 안정적 납부 76.25%\"}]}",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ]
+}

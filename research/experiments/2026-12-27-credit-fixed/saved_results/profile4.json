@@ -1,0 +1,14 @@
+{
+  "n": 23058,
+  "upper_quartile": 0.5440026785714286,
+  "next_high_if_high": 0.9527590457544776,
+  "next_high_otherwise": 0.04253887900761618,
+  "adjacent_high_pair_histogram": [
+    16034,
+    902,
+    995,
+    879,
+    490,
+    3758
+  ]
+}

@@ -2,6 +2,8 @@
 
 [연구 질문](../../README.md) · [목표 모형](../../METHOD.md) · [전체 비교표 50행](comparison.csv) · [군집 수별 안정성](stability.csv)
 
+[재현 코드와 설정](replay/) · [학습표별 집계 입력과 GPT 응답](replay/plans/) · [반복별 집계](replay/results/) · [보고서](replay/reports/Credit_GPT_Scenarios.pdf) · [엑셀](replay/reports/Credit_GPT_Scenarios.xlsx)
+
 **연구에서의 역할**　실제 존재했으나 학습에서 가린 고객층을 이용해, 제안한 가설이 그 고객층에 가까운 행을 만들고 해당 고객층의 행동 예측에 도움이 되는지 살폈다. 새 집단 생성 가능성과 집단별 효용에 대한 탐색 실험이다. 평소 생성 과정에는 가린 집단이나 평가용 군집 정보가 필요하지 않다.
 
 ## 누구에게 어떤 정보가 주어졌나

@@ -1,0 +1,97 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "messages": [
+    {
+      "role": "user",
+      "content": "You are a tabular scenario designer. This is the only training profile you may use. Propose 5 different plausible underrepresented customer trajectories based on the observed conditional relationships across April-August. Explore missing populations, not simply prevailing patterns. No source records or other runs are available. You cannot know what population is missing. Do not fabricate facts.\nEach hypothesis increases the frequency of exactly ONE state, ONE bill-to-limit band and ONE transition listed below. They are soft frequency preferences over five months or four transitions. They need not hold in every month. Use at least three distinct states, three distinct bands and three distinct transitions across the 5 hypotheses. No duplicate triple. Choose compatible combinations. Avoid impossible combinations, e.g. positive payments with no activity for the whole period. Don't assume household circumstances, new variables, causation, or future outcomes.\nState: idle=no consumption code, full=paid-in-full code, roll=revolving, late=any delay, current=no delay code, idle_or_full=either. Band: none=nonpositive bill, low=(0%,20%), mid=[20%,60%), high=>=60%, edge=>=90%, active=positive. Transitions: partial=positive payment less than preceding bill, cover=pay at least previous positive bill, zero_pay=no payment, positive_pay=any positive payment, rise/fall=utilization changes >=5 percentage points, steady=change <5 points in absolute value, switch/stay=change/persistence of state (four basic states).\nStatistics in percent. Each triple below represents [share of months (or transitions), share of clients with this in >=3 months (or >=2 transitions), share in all]. Conditional tables give percentages among matching months.\nReturn exactly five ranked proposals, strongest plausible missing group first. Ground each in one relevant numeric statistic from this profile. Name the hypothesis and briefly explain why the data support it in natural Korean. Do not claim it is proven missing. Use no identifiers.\nTRAINING PROFILE\n{\"rows\":24066,\"monthly_state\":{\"idle\":[15.44,15.45,11.42],\"full\":[13.02,12.07,8.0],\"roll\":[58.38,60.51,43.43],\"late\":[13.15,11.31,5.68],\"current\":[86.85,88.69,74.58],\"idle_or_full\":[28.46,27.82,26.15]},\"bill_over_limit\":{\"none\":[11.86,11.46,5.69],\"low\":[27.74,27.45,17.04],\"mid\":[26.08,25.31,14.39],\"high\":[34.32,34.14,24.74],\"edge\":[15.92,14.67,6.64],\"active\":[88.14,88.54,80.89]},\"monthly_transition\":{\"partial\":[64.85,70.81,50.66],\"cover\":[16.31,17.67,9.71],\"zero_pay\":[18.4,18.99,7.27],\"rise\":[15.52,16.43,0.88],\"fall\":[6.69,4.39,0.13],\"steady\":[77.79,90.53,49.24],\"switch\":[11.22,12.01,0.06],\"stay\":[88.78,98.67,68.52],\"positive_pay\":[81.6,88.77,63.9]},\"bill_given_state\":{\"idle\":{\"none\":61.85,\"low\":36.31,\"mid\":1.27,\"high\":0.58,\"edge\":0.29,\"active\":38.15},\"full\":{\"none\":14.51,\"low\":79.4,\"mid\":3.53,\"high\":2.56,\"edge\":1.3,\"active\":85.49},\"roll\":{\"none\":0.69,\"low\":17.12,\"mid\":37.12,\"high\":45.07,\"edge\":20.35,\"active\":99.31},\"late\":{\"none\":0.18,\"low\":13.66,\"mid\":28.55,\"high\":57.6,\"edge\":29.1,\"active\":99.82}},\"transition_given_prior_state\":{\"idle\":{\"partial\":1.69,\"cover\":34.64,\"zero_pay\":61.95,\"rise\":3.69,\"fall\":2.9,\"steady\":93.42,\"switch\":9.89,\"stay\":90.11,\"positive_pay\":38.05},\"full\":{\"partial\":0.87,\"cover\":84.31,\"zero_pay\":14.04,\"rise\":9.29,\"fall\":8.27,\"steady\":82.44,\"switch\":15.38,\"stay\":84.62,\"positive_pay\":85.96},\"roll\":{\"partial\":98.44,\"cover\":0.16,\"zero_pay\":1.29,\"rise\":21.37,\"fall\":7.03,\"steady\":71.61,\"switch\":7.96,\"stay\":92.04,\"positive_pay\":98.71},\"late\":{\"partial\":51.78,\"cover\":0.07,\"zero_pay\":48.12,\"rise\":9.32,\"fall\":8.29,\"steady\":82.39,\"switch\":23.94,\"stay\":76.06,\"positive_pay\":51.88}},\"next_state_given_state\":{\"idle\":{\"idle\":90.11,\"full\":8.38,\"roll\":1.38,\"late\":0.14},\"full\":{\"idle\":8.18,\"full\":84.62,\"roll\":6.57,\"late\":0.63},\"roll\":{\"idle\":0.0,\"full\":1.4,\"roll\":92.04,\"late\":6.56},\"late\":{\"idle\":0.01,\"full\":0.88,\"roll\":23.06,\"late\":76.06}}}"
+    }
+  ],
+  "temperature": 0.55,
+  "max_tokens": 1800,
+  "seed": 1227,
+  "provider": {
+    "require_parameters": true,
+    "max_price": {
+      "prompt": 0.41,
+      "completion": 1.61
+    }
+  },
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "scenarios",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "proposals": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "idle",
+                    "full",
+                    "roll",
+                    "late",
+                    "current",
+                    "idle_or_full"
+                  ]
+                },
+                "band": {
+                  "type": "string",
+                  "enum": [
+                    "none",
+                    "low",
+                    "mid",
+                    "high",
+                    "edge",
+                    "active"
+                  ]
+                },
+                "transition": {
+                  "type": "string",
+                  "enum": [
+                    "partial",
+                    "cover",
+                    "zero_pay",
+                    "rise",
+                    "fall",
+                    "steady",
+                    "switch",
+                    "stay",
+                    "positive_pay"
+                  ]
+                },
+                "name": {
+                  "type": "string",
+                  "description": "Korean specific scenario, under 50 characters"
+                },
+                "evidence": {
+                  "type": "string",
+                  "description": "One concise sentence in Korean with a relevant statistic, under 100 characters"
+                }
+              },
+              "required": [
+                "state",
+                "band",
+                "transition",
+                "name",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 5,
+            "maxItems": 5
+          }
+        },
+        "required": [
+          "proposals"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

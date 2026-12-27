@@ -1,0 +1,20 @@
+# 반복 실행 중 생기는 행 단위 데이터, 예측, 캐시와 임시 집계
+**/train/
+**/hidden/
+**/gen/
+**/pools/
+**/saved/
+**/scores/
+**/cache/
+**/private/
+**/audit/
+**/downloads/
+**/output/
+**/notion/
+**/experiment/reports/
+**/plans/*_attempt
+**/demo_*.csv
+*.pkl
+*.npy
+*.npz
+*.xls

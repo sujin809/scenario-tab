@@ -1,0 +1,37 @@
+# 실험 기록
+
+[현재 연구 설계](../../README.md) · [결정과 변경 이유](../UPDATES.md) · [방법론](../METHOD.md)
+
+가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
+
+## Credit에서 새 집단을 생성하고 검증한 과정
+
+| 시점 | 무엇을 바꿨나 | 어디에서 확인하나 |
+|---|---|---|
+| 12월 27일 · 학습표별 가설 | 집단을 하나 가릴 때마다 남은 고객의 집계로 GPT가 다섯 가지 가설을 새로 제안했다. 사전 추천과 평가 후 최고 성능을 구분했다. | [실험 해석](2026-12-27-credit/) · [25개 가설과 비교군](2026-12-27-credit/comparison.csv) · [코드와 모델 입출력](2026-12-27-credit/replay/) |
+| 12월 27일 · 집단별 과제 | 4~8월 행동이 가까운 고객을 UMAP에서 묶고 과거에 각 집단에 집중된 행동을 예측 과제로 골랐다. 모든 학습표에 같은 가설을 적용했다. | [실험 결과](2026-12-27-credit-tasks/Credit_Cluster_Tasks.md) · [코드](2026-12-27-credit-tasks/experiment/) · [집계표](2026-12-27-credit-tasks/results/) |
+| 12월 27일 · 분할 검증 | 고객 한 명이 정확히 한 번씩 평가에 들어갔는지, 학습용 고객과 겹치지 않는지 확인했다. 생성한 고객의 위치와 실제로 커버한 고객 수를 구분했다. | [분할표](2026-12-27-credit-fixed/verification/Credit_Cluster_Splits.csv) · [반복별 커버리지](2026-12-27-credit-fixed/verification/all_coverage.csv) · [분포 지도](2026-12-27-credit-fixed/reports/Credit_Cluster_UMAP.pdf) |
+| 12월 27일 · 고정 가설 | 일곱 가지 특성으로 만든 집단 하나씩을 제외하고, 높은 사용률과 일부 납부가 이어진다는 가설을 동일하게 적용했다. | [설계와 코드](2026-12-27-credit-fixed/) · [결과](2026-12-27-credit-fixed/reports/1227.md) |
+| 12월 27일 · 예비 생성 | 군집을 만들지 않고 전체 표에서 세 조건이 동시에 관측되지 않는 경우를 찾아 합성했다. | [조건 탐색과 생성](2026-12-27-combinations/) · [생성 결과](2026-12-27-combinations/result.json) |
+| 12월 26일 · 조건별 검증 | 두 가지씩 관측되는 세 조건을 조합한 뒤 실제로 그 조건을 만족하는 고객이 가린 집단에 얼마나 있었는지 확인했다. | [검증 방법](2026-12-26-conditions/) · [조건별 사례](2026-12-26-conditions/Scenario_Cases.csv) · [비교표](2026-12-26-conditions/summary.csv) |
+
+**비교할 때 주의할 점**　일곱 가지 특성으로 군집을 나눈 실험과 월별 행동 특성 15개로 UMAP에서 군집을 나눈 실험은 가려진 고객과 예측 대상이 다르다. 두 실험의 커버리지 차이를 방법의 개선 폭으로 읽을 수 없다. 집단별 과제 실험과 GPT 실험도 비교군에 따라 추가한 행 수가 달라서 각 실험 안의 대조군을 사용한다.
+
+## 이전 모델과 비교 실험
+
+| 질문 | 코드 및 근거 |
+|---|---|
+| 집단을 가리고 합성하면 해당 고객군 탐색과 채무불이행 예측이 달라지는가? | [실험 설정과 재현](../../sjds_utility/) · [사례별 해설](../../STUDY_GUIDE.md) |
+| Adult, Credit, Shoppers에서 집단을 통째로 숨기면 어떤 조건을 제안하는가? | [집단별 검증](../../sjds_cluster/) |
+| Adaptive DAG는 기존 합성 방법과 비교해 관측 분포를 얼마나 보존하는가? | [생성기와 설정](../../sjds_dag/) · [모델별 성능표](../../sjds_dag/results/benchmark.csv) |
+| DAG와 GPT로 직접 생성한 Credit 데이터는 기존 모델과 얼마나 달랐는가? | [1,000행과 10,000행 비교](../archive/benchmarks/credit_direct.csv) · [실측과 합성 분포](../archive/benchmarks/Credit_RealTrain_DAG_GPT.png) |
+| 언어 모델이 직접 생성한 100행의 조건별 빈도는 어떤가? | [직접 생성과 피드백](../../sjds_feedback/) |
+| 미관측 조합과 수치 범위 확장을 따로 정의했을 때의 결과는 어떠했는가? | [12월 21일 비교](../../sjds_v4_1221/) · [12월 17일 비교](../../sjds_v3_1217/) · [당시 연구 개요](../archive/previous-overview.md) |
+
+## 이전 발표와 설계 자료
+
+- [집단 가설을 제안하는 연구 설계](../archive/meetings/Scenario_Group_Design.md) · [발표 PDF](../archive/meetings/Scenario_Group_Meeting.pdf) · [편집용 슬라이드](../archive/meetings/Scenario_Group_Meeting.pptx)
+- [미관측 조합에 관한 이전 미팅 자료](../archive/meetings/Scenario_Meeting.md) · [발표 PDF](../archive/meetings/Scenario_Overview.pdf)
+- [기존 Credit 성능표](../archive/benchmarks/SJDS_Credit_Type1.xlsx) · [초기 UMAP 비교](../archive/benchmarks/SJDS_Type1_UMAP.pdf) · [이전 실험 환경](../archive/benchmarks/requirements-cloud.txt)
+
+과거 자료의 유형 번호는 당시의 정의를 따른다. 현재 연구의 Type 2는 새로운 집단의 생성을 목표로 한다. 한 행의 조건을 충족했는지와 새로운 집단이 나타났는지는 별도로 평가한다.

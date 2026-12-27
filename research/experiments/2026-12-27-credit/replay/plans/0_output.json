@@ -1,0 +1,40 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "usage": {
+    "prompt_tokens": 1382,
+    "completion_tokens": 276,
+    "total_tokens": 1658,
+    "cost": 0.0009944,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0009944,
+      "upstream_inference_prompt_cost": 0.0005528,
+      "upstream_inference_completions_cost": 0.0004416
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "completed",
+      "message": {
+        "role": "assistant",
+        "content": "{\"proposals\":[{\"state\":\"idle\",\"band\":\"none\",\"transition\":\"zero_pay\",\"name\":\"비활성·무청구·무납부 고객\",\"evidence\":\"idle상태 중 61.85%가 none 밴드, zero_pay 전환 61.95%\"},{\"state\":\"full\",\"band\":\"low\",\"transition\":\"cover\",\"name\":\"저청구 완납 고객의 안정적 납부\",\"evidence\":\"full상태 중 79.4%가 low 밴드, cover 전환 84.31%\"},{\"state\":\"roll\",\"band\":\"mid\",\"transition\":\"partial\",\"name\":\"중간청구 회전 신용 이용자\",\"evidence\":\"roll상태 중 37.12%가 mid 밴드, partial 전환 98.44%\"},{\"state\":\"late\",\"band\":\"high\",\"transition\":\"partial\",\"name\":\"고청구 지연 납부자 집단\",\"evidence\":\"late상태 중 57.6%가 high 밴드, partial 전환 51.78%\"},{\"state\":\"idle_or_full\",\"band\":\"edge\",\"transition\":\"steady\",\"name\":\"극한청구 무소비 또는 완납 고객\",\"evidence\":\"edge 밴드 중 steady 전환 77.79%, idle_or_full 상태 26.15%\"}]}",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ]
+}

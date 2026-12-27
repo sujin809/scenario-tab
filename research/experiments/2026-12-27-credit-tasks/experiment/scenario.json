@@ -1,0 +1,8 @@
+{
+  "experiment":"UMAP proximity and cluster-dependent utility",
+  "source":"Previous high utilization scenario. The sampling score uses April to August only. No paid LLM calls.",
+  "claim":"High bill/limit ratios repeat alongside partial payments with no recorded late status.",
+  "upper_quantile":0.75, "odds_multiplier_per_transition":2.0,
+  "budget":10000, "pool":50000, "seeds":[101,202,303],
+  "primary_split_seed":1227, "clustering_seed":1227, "groups":5
+}
