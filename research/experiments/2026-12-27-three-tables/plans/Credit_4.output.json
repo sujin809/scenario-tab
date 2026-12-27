@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000512,
+  "plans": [
+    {
+      "pair": "idle+idle",
+      "forecast": "higher",
+      "reason_ko": "미사용 후 다시 미사용 비율이 매우 높아 특정 집단에서 지속적 미사용 경향이 강화됨을 시사함."
+    },
+    {
+      "pair": "full+roll",
+      "forecast": "higher",
+      "reason_ko": "전액 납부 후 이월 비율이 전체보다 높아 전액 납부 후 일부 금액 이월하는 집단이 존재함을 나타냄."
+    },
+    {
+      "pair": "late+roll",
+      "forecast": "higher",
+      "reason_ko": "연체 후 이월 비율이 전체보다 높아 연체 후에도 이월을 선택하는 집단이 있음이 추론됨."
+    }
+  ]
+}

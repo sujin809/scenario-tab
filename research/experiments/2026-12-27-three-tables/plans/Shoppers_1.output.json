@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0010168,
+  "plans": [
+    {
+      "pair": "new+admin",
+      "forecast": "higher",
+      "reason_ko": "신규 방문자 중 계정 페이지 방문 비율이 매우 높고, 계정 방문 후 행동 변화도 뚜렷하다."
+    },
+    {
+      "pair": "return+bounce",
+      "forecast": "higher",
+      "reason_ko": "재방문자 중 이탈률이 높은 비율과 이탈률 이후 행동 비율이 전체보다 높아 특이한 패턴을 보인다."
+    },
+    {
+      "pair": "info+deep",
+      "forecast": "higher",
+      "reason_ko": "정보 페이지 방문 후 다수 상품 페이지 열람 비율이 매우 높아 집중적 탐색 집단으로 추정된다."
+    }
+  ]
+}

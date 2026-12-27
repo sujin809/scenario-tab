@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0004964,
+  "plans": [
+    {
+      "pair": "idle+idle",
+      "forecast": "higher",
+      "reason_ko": "idle 다음에도 idle 비율이 매우 높아 A 이후 B 확률이 증가하는 집단이 존재할 가능성이 크다."
+    },
+    {
+      "pair": "full+full",
+      "forecast": "lower",
+      "reason_ko": "full 다음 full 비율이 높지만 unforced 비율이 낮아, 이 집단에서는 unforced가 더 낮을 것으로 예상된다."
+    },
+    {
+      "pair": "late+late",
+      "forecast": "higher",
+      "reason_ko": "late 다음 late 비율이 높고 unforced 비율도 상대적으로 높아 이 집단에서 unforced가 증가할 가능성이 있다."
+    }
+  ]
+}

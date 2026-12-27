@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.001118,
+  "plans": [
+    {
+      "pair": "degree+professional",
+      "forecast": "higher",
+      "reason_ko": "학사 이상 집단에서 전문직 비율과 전문직 이후 긍정적 자본 이득 비율이 매우 높아 증가가 예상됨."
+    },
+    {
+      "pair": "married+overtime",
+      "forecast": "higher",
+      "reason_ko": "기혼자 중 주 40시간 초과 근무 비율과 그 이후 긍정적 자본 이득 비율이 높아 이 집단에서 상승이 타당함."
+    },
+    {
+      "pair": "self+overtime",
+      "forecast": "higher",
+      "reason_ko": "자영업자 중 주 40시간 초과 근무 비율과 긍정적 자본 이득 비율이 가장 높아 이 조합에서 증가가 예상됨."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000998,
+  "plans": [
+    {
+      "pair": "new+admin",
+      "forecast": "higher",
+      "reason_ko": "신규 방문자는 계정 페이지 방문 비율이 높고, 계정 방문 후 전환율도 증가합니다."
+    },
+    {
+      "pair": "return+deep",
+      "forecast": "higher",
+      "reason_ko": "재방문자는 상품 페이지 다수 열람 비율이 높으며, 다수 열람 후 이탈률이 낮습니다."
+    },
+    {
+      "pair": "weekday+high_exit",
+      "forecast": "higher",
+      "reason_ko": "평일 방문자는 종료율 상위 구간 비율이 높고, 종료율 높은 방문 후 체류 시간이 증가합니다."
+    }
+  ]
+}

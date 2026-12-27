@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.001106,
+  "plans": [
+    {
+      "pair": "degree+overtime",
+      "forecast": "higher",
+      "reason_ko": "학사 이상 집단에서 주 40시간 초과 근무 비율과 조건부 확률이 높아 주 40시간 초과 근무가 더 빈번하다."
+    },
+    {
+      "pair": "married+fixed",
+      "forecast": "lower",
+      "reason_ko": "기혼 집단에서 주 40시간 근무 비율은 높지만, 조건부 확률이 전체보다 낮아 주 40시간 근무 비율이 상대적으로 낮을 수 있다."
+    },
+    {
+      "pair": "never+craft",
+      "forecast": "higher",
+      "reason_ko": "미혼 집단에서 기능직 비율과 조건부 확률이 높아 기능직이 더 빈번하고 조건부 확률도 증가한다."
+    }
+  ]
+}

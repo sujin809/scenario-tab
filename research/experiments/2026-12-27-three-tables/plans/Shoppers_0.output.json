@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0010468,
+  "plans": [
+    {
+      "pair": "new+few",
+      "forecast": "higher",
+      "reason_ko": "신규 방문자 중 소수 상품 페이지 열람 비율과 그 이후 소수 열람 확률이 모두 높아 특이한 관심 집중을 보입니다."
+    },
+    {
+      "pair": "return+deep",
+      "forecast": "higher",
+      "reason_ko": "재방문자 중 다수 상품 페이지 열람 비율과 그 이후 다수 열람 확률이 모두 높아 깊은 탐색 경향이 강화됩니다."
+    },
+    {
+      "pair": "info+admin",
+      "forecast": "higher",
+      "reason_ko": "정보 페이지 방문자 중 계정 페이지 방문 비율과 그 이후 계정 방문 확률이 높아 정보 탐색과 계정 관리 연계가 두드러집니다."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0010136,
+  "plans": [
+    {
+      "pair": "new+few",
+      "forecast": "higher",
+      "reason_ko": "신규 방문자 중 소수 상품 페이지 열람 비율이 높고, 그 다음에도 소수 열람 확률이 증가합니다."
+    },
+    {
+      "pair": "return+bounce",
+      "forecast": "higher",
+      "reason_ko": "재방문자 중 이탈률이 높으며, 이탈률이 없는 경우보다 이탈률이 있는 경우가 더 많습니다."
+    },
+    {
+      "pair": "info+admin",
+      "forecast": "higher",
+      "reason_ko": "정보 페이지 방문자 중 계정 페이지 방문 비율이 높고, 계정 방문 후 정보 페이지 방문 확률도 증가합니다."
+    }
+  ]
+}

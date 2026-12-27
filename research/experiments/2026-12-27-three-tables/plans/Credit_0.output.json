@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005092,
+  "plans": [
+    {
+      "pair": "idle+idle",
+      "forecast": "higher",
+      "reason_ko": "idle 다음에도 idle 비율이 매우 높아 idle 중심 집단에서 unforced가 더 높을 가능성이 큽니다."
+    },
+    {
+      "pair": "full+full",
+      "forecast": "lower",
+      "reason_ko": "full 다음 full 비율이 높지만 unforced 비율이 낮아 전액 납부 집단에서는 unforced가 낮을 것으로 예상됩니다."
+    },
+    {
+      "pair": "late+roll",
+      "forecast": "higher",
+      "reason_ko": "late 다음 roll 비율이 상대적으로 높고 unforced 비율도 중간 이상이어서 연체 후 이월 집단에서 unforced가 더 높을 수 있습니다."
+    }
+  ]
+}

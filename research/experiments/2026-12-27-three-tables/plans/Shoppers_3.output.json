@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0007852,
+  "plans": [
+    {
+      "pair": "weekend+admin",
+      "forecast": "higher",
+      "reason_ko": "주말 방문자는 계정 페이지 방문 비율이 평일보다 높아 계정 활동이 활발하다."
+    },
+    {
+      "pair": "info+deep",
+      "forecast": "higher",
+      "reason_ko": "정보 페이지 방문자는 상품 페이지 다수 열람 비율이 정보 미방문자보다 훨씬 높아 탐색 깊이가 깊다."
+    },
+    {
+      "pair": "admin+high_exit",
+      "forecast": "lower",
+      "reason_ko": "계정 페이지 방문자는 종료율 상위 구간 비율이 계정 미방문자보다 낮아 이탈이 적다."
+    }
+  ]
+}

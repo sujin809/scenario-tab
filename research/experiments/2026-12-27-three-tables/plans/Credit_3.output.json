@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005272,
+  "plans": [
+    {
+      "pair": "idle+idle",
+      "forecast": "higher",
+      "reason_ko": "미사용 상태가 연속으로 유지되는 집단에서 미사용 후속 확률과 무강제 비율이 모두 높음."
+    },
+    {
+      "pair": "full+full",
+      "forecast": "lower",
+      "reason_ko": "전액 납부 상태가 연속되는 집단은 무강제 비율이 낮아 전액 납부 후속 확률은 높지만 무강제는 낮음."
+    },
+    {
+      "pair": "late+full",
+      "forecast": "higher",
+      "reason_ko": "연체 후 전액 납부로 전환하는 집단은 전액 납부 조건부 확률이 높고 무강제 비율도 중간 이상임."
+    }
+  ]
+}

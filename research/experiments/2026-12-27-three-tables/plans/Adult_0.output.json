@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011296,
+  "plans": [
+    {
+      "pair": "degree+professional",
+      "forecast": "higher",
+      "reason_ko": "학사 이상 집단에서 전문직 비율과 그 후속 확률이 현저히 높아 긍정적 자본이익 발생률이 더 높을 것으로 예상됨."
+    },
+    {
+      "pair": "married+overtime",
+      "forecast": "higher",
+      "reason_ko": "기혼 집단은 주 40시간 초과 근무 비율과 그 후속 확률이 높아 긍정적 자본이익 발생률이 더 높을 가능성이 있음."
+    },
+    {
+      "pair": "self+manager",
+      "forecast": "lower",
+      "reason_ko": "자영업자는 관리자 직군 비율과 후속 확률이 높지만, 전체 긍정적 자본이익 발생률보다 낮을 것으로 보임."
+    }
+  ]
+}

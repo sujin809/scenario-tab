@@ -1,0 +1,21 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011112,
+  "plans": [
+    {
+      "pair": "degree+professional",
+      "forecast": "higher",
+      "reason_ko": "학사 이상 집단에서 전문직 비율과 조건부 확률이 매우 높아 전문직이 더 자주 발생할 것으로 예상됩니다."
+    },
+    {
+      "pair": "married+overtime",
+      "forecast": "higher",
+      "reason_ko": "기혼 집단에서 주 40시간 초과 근무 비율이 높고 조건부 확률도 높아 기혼자가 초과근무를 더 많이 할 가능성이 큽니다."
+    },
+    {
+      "pair": "self+manager",
+      "forecast": "higher",
+      "reason_ko": "자영업 집단에서 관리직 비율과 조건부 확률이 높아 자영업자가 관리직에 더 자주 속할 것으로 보입니다."
+    }
+  ]
+}
