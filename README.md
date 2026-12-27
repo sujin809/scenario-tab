@@ -1,11 +1,19 @@
 # SJDS · Scenario-Guided Joint Distribution Synthesis
-## 처음 읽는다면 여기부터
+## 현재 연구 질문
 
-**[학습에서 빠진 고객을 만들어 넣으면 누구를 더 잘 찾을 수 있을까?](STUDY_GUIDE.md)**
+**기존 테이블에서 관측된 변수 간 관계를 바탕으로, 관측되지 않았던 새로운 상황을 제안하고 그에 해당하는 데이터를 생성할 수 있을까?**
+
+[연구의 전체 구조](research/README.md) · [시나리오를 생성 조건으로 바꾸는 방법](research/METHOD.md) · [연구 변경 이력](research/UPDATES.md) · [Credit에서 군집을 하나씩 가린 검증](research/experiments/2026-12-27-credit/README.md)
+
+LLM이 관측된 관계를 근거로 집단 가설을 제안한다. 그 가설에서 바꿀 관계와 유지할 관계를 명시하고 Adaptive DAG로 서로 다른 행들을 생성하는 것이 목표다. 현재 유형은 기존 집단 재현과 새로운 집단 생성 두 가지다. 아래의 과거 자료에는 당시의 유형 구분과 실험 설정이 남아 있다.
+
+## 이전 Credit 검증 실험
+
+**[한도가 낮고 이용률이 높은 젊은 고객을 가린 뒤 연체 예측 성능을 비교한 실험](STUDY_GUIDE.md)**
 
 한도가 낮고 이용률이 높은 젊은 고객을 학습에서 통째로 빼고 실험했다. 비슷한 고객을 만들 수 있었지만 실제 연체자를 더 많이 찾지는 못했다. 젊은 고객 6,942명 중 694명을 검토한 경우, 실제 고객만 학습하면 연체자 504명, 합성 고객도 추가하면 502명을 찾았다.
 
-[8장 설명 자료](sjds_utility/reports/credit_cases.pdf) · [편집용 발표 자료](sjds_utility/reports/credit_cases.pptx) · [고객 유형별 비교표](sjds_utility/reports/credit_cases.xlsx) · [새 실험 재현 방법](sjds_utility/)
+[8장 설명 자료](sjds_utility/reports/credit_cases.pdf) · [편집용 발표 자료](sjds_utility/reports/credit_cases.pptx) · [고객 유형별 비교표](sjds_utility/reports/credit_cases.xlsx) · [이 실험의 재현 방법](sjds_utility/)
 
 | 무엇을 확인했나? | 코드와 결과 |
 |---|---|
