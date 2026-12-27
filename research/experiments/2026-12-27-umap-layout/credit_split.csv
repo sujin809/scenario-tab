@@ -1,0 +1,2 @@
+total,old_train,old_max_age,current_train,both,only_old,only_current,neither,current_above_cutoff
+30000,21847,49,24066,17439,4408,6627,1526,2221

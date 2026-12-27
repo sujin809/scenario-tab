@@ -46,9 +46,17 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
+### 같은 표를 두 방식으로 그린 공유 UMAP
+
+[Type 1 좌표 고정 PDF](research/experiments/2026-12-27-umap-layout/Shared_UMAP.pdf) · [실측과 합성표 공동 학습 PDF](research/experiments/2026-12-27-umap-layout/Joint_UMAP.pdf) · [Credit에서 모양이 달라지는 이유](research/experiments/2026-12-27-umap-layout/)
+
+![실측과 기본 합성의 위치를 고정한 Credit의 두 시나리오](research/experiments/2026-12-27-umap-layout/figures/Credit.png)
+
+왼쪽은 Credit 실제 학습표 24,066명입니다. 오른쪽은 Type 1 1만 행과 두 가지 Type 2 시나리오 각 5천 행입니다. 보라색은 5월 미사용 후 6월에 청구액이 생기고 8월에 연체한 경우입니다. 초록색은 5월 청구액이 0이고 7월에 이월했으며 한도가 23만을 넘는 경우입니다. [같은 행을 함께 투영한 그림](research/experiments/2026-12-27-umap-layout/figures/Credit_joint.png)에서는 두 시나리오가 더 분리되어 보입니다. 이 차이는 지도를 만드는 방식에서 생겼습니다.
+
 ### Type 1이 드문 영역에 합성 행을 추가한 경우
 
-[2만 행 실험과 해석](research/experiments/2026-12-27-low-density/) · [메인 그림 PDF](research/experiments/2026-12-27-low-density/Main_20000.pdf) · [밀도를 고려하지 않은 비교 그림](research/experiments/2026-12-27-low-density/No_density_selection.pdf) · [네 방법 비교](research/experiments/2026-12-27-low-density/Density_comparison.pdf)
+[2만 행 실험과 해석](research/experiments/2026-12-27-low-density/) · [밀도별 색상 PDF](research/experiments/2026-12-27-low-density/Main_20000.pdf) · [밀도를 고려하지 않은 비교 그림](research/experiments/2026-12-27-low-density/No_density_selection.pdf) · [네 방법 비교](research/experiments/2026-12-27-low-density/Density_comparison.pdf)
 
 ![세 데이터셋의 실제 학습표와 합성표 비교](research/experiments/2026-12-27-low-density/figures/Main_20000.png)
 

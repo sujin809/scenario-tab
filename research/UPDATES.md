@@ -4,6 +4,12 @@
 
 최신 결정부터 읽는다. 같은 날에는 가장 최근에 합의한 내용을 맨 위에 둔다. 각 실험의 결과가 어떤 주장까지 뒷받침하는지 기록한다.
 
+## 2026-12-27 · 같은 표에서 UMAP이 달라지는 원인을 비교
+
+- **변경 이유**　기존 Credit 그림과 최근 그림이 달라진 이유를 확인하고 [세 표의 2만 행](experiments/2026-12-27-umap-layout/Shared_UMAP.pdf)을 생성 시나리오별로 다시 그렸다. 과거 학습표를 재구성해 보니 현재 학습표와 [17,439명](experiments/2026-12-27-umap-layout/credit_split.csv)이 겹쳤다. 반면 최근 두 버전의 [좌표 대조](experiments/2026-12-27-umap-layout/coordinates.csv)에서 세 표의 실측과 공통 Type 1은 모두 같았다.
+- **확인 결과**　Credit에서 같은 행, 15개 특성, 같은 시드로 [지도 학습 표본을 바꾸자](experiments/2026-12-27-umap-layout/Credit_comparison.pdf) 저밀도 판정이 [2,103행](experiments/2026-12-27-umap-layout/credit_density.csv)에서 달라졌다. 고정 지도 79.15%, 공동 학습 지도 99.56%다. 새로운 행을 생성하지 않았다.
+- **한계와 질문**　[공동 학습본](experiments/2026-12-27-umap-layout/Joint_UMAP.pdf)은 Type 2도 지도 모양을 결정한다. 과거 S8 그림의 정확한 좌표와 설정은 확인하지 못했다. [이번 사례](experiments/2026-12-27-umap-layout/)의 시각적 분리와 별개로, 고정 지도에서 보완한 영역의 실제 관계가 다른 분할에서도 재현되는지 확인해야 한다.
+
 ## 2026-12-27 · 학습표 전 열 일치만 제거하고 세 사례에서 2만 행 생성
 
 - **변경 이유**　사용자 요청에 따라 각 학습표와 전 열이 같은 행만 Type 2에서 제외했다. [기존 45개 파일](experiments/2026-12-27-main-umap/results/audit.csv)은 263행을 교체했다. 가린 실측 일치와 합성표 내 반복은 허용한다.

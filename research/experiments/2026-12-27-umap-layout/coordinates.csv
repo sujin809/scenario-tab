@@ -1,0 +1,4 @@
+dataset,real_unchanged,type1_unchanged,max_coordinate_change,type1_added,type2_shown,scenarios,type2_low
+Credit,24066,3000,0.0,7000,10000,2,7915
+Adult,42344,3000,0.0,7000,10000,1,10000
+Shoppers,10347,3000,0.0,7000,10000,1,3232
