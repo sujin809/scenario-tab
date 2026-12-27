@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008168,
+  "tokens": 1031,
+  "plans": [
+    {
+      "situation": "쇼핑몰 방문자가 정보 페이지를 방문하지 않고 제품 페이지를 많이 본 후 이탈하는 경우가 많다.",
+      "stakes": "정보 페이지를 보지 않는 신규 방문자는 제품 이해 부족으로 구매 결정에 어려움을 겪을 수 있다.",
+      "anchor": "new",
+      "relation": "pages/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "신규 방문자는 정보 페이지 방문율이 낮아 제품 페이지 다수 열람 후 이탈률이 더 높아질 가능성이 크다."
+    },
+    {
+      "situation": "재방문자가 계정 페이지에서 체류 시간이 길지만 이탈률이 낮지 않은 경우가 있다.",
+      "stakes": "계정 페이지에서 오래 머무르면서도 이탈하는 재방문자는 결제나 회원 서비스 이용에 어려움을 겪을 수 있다.",
+      "anchor": "return",
+      "relation": "adminTime/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "재방문자는 계정 페이지 체류 시간이 길어도 이탈률이 상승할 수 있어 고객 지원 필요성이 있다."
+    },
+    {
+      "situation": "평일 방문자가 상품 페이지를 적게 보고 바로 이탈하는 경우가 많다.",
+      "stakes": "평일 방문자는 바쁜 일정으로 쇼핑몰 탐색 시간이 부족해 적은 페이지 열람 후 이탈할 수 있다.",
+      "anchor": "weekday",
+      "relation": "pages/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "평일 방문자는 상품 페이지 소수 열람과 이탈률이 더 높아져 구매 전환율 저하 우려가 있다."
+    }
+  ]
+}

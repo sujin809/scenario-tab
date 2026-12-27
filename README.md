@@ -23,7 +23,7 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 3. **시나리오 명세** — 가설을 생성기가 조정할 확률과 보존할 관계로 옮깁니다. 위 사례에서는 사용률이 높은 상태가 이어질 확률을 높이고 한도·청구액·납부액의 일관성을 유지합니다. 예측 대상인 미래 연체 여부는 고정하지 않습니다.
 4. **Adaptive DAG를 이용한 생성** — 변수 간 의존 관계를 방향성 비순환 그래프(DAG)로 표현합니다. 각 변수의 값을 앞서 생성한 변수에 따라 순서대로 뽑고, 명세가 지정한 조건부 분포를 조정해 다양한 행을 만듭니다.
 
-**현재 구현 범위**　[최근 실험](research/experiments/2026-12-27-open/)에서 LLM이 개별 행동과 쌍별 통계로부터 세 조건을 묶어 상황을 설명하고 변수 관계의 변화를 제안했습니다. 적격 조건에 맞춰 Adaptive DAG로 생성하고 실행 가능한 관계를 후보 선택에 반영했습니다. 상황 설명과 실행 조건이 일치하는지, 학습에서 보지 못한 조건이 가린 실측에 있는지 별도로 점검했습니다. [방법과 수식](research/METHOD.md) · [시나리오 명세 양식](research/SCENARIO_TEMPLATE.md)
+**현재 구현 범위**　[세 표 실험](research/experiments/2026-12-27-verified/)에서 LLM은 사회적 상황과 관측 단서, 예상 행동을 제안했습니다. 학습 통계로 세부 맥락을 찾고 별도 검토 후 실행 조건과 행동 관계를 고정했습니다. Adaptive DAG가 그 조건에 맞는 행을 만듭니다. [시나리오 유형의 수식적 정의](research/SCENARIO_TYPES.md) · [방법](research/METHOD.md) · [명세 양식](research/SCENARIO_TEMPLATE.md)
 
 ## 시나리오 유형
 
@@ -46,7 +46,22 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
-[최근 실험과 해석](research/experiments/2026-12-27-open/) · [공유 UMAP 19쪽](research/experiments/2026-12-27-open/SJDS_shared_UMAP.pdf) · [실험 결과표](research/experiments/2026-12-27-open/SJDS_open_results.xlsx)
+[최근 실험과 해석](research/experiments/2026-12-27-verified/) · [Type 1 좌표 고정 UMAP 19쪽](research/experiments/2026-12-27-verified/SJDS_verified_UMAP.pdf) · [결과표 16개 시트](research/experiments/2026-12-27-verified/SJDS_verified_results.xlsx)
+
+**상황을 먼저 제안한 실험**　학습 통계로 구체화한 45개 제안 중 41개를 생성했습니다. 학습표에서 보지 못한 세 조건의 교집합 8개는 모두 가린 실측에 있었습니다. 그러나 8개 모두 기본 합성에서도 드물게 나왔습니다. [설명에서 직접 점검할 수 있었던 6개](research/experiments/2026-12-27-verified/results/narrative.csv)는 통계로 추가한 맥락을 제외하면 학습표에 이미 있었습니다.
+
+| 데이터셋 | Type 1 복원율 | 같은 조건 Type 1 재추출 | Type 2 시도 복원율 | Type 2 정밀도 |
+|---|---:|---:|---:|---:|
+| [Adult](research/experiments/2026-12-27-verified/figures/Adult_overview.png) | 9.68% | 5.22% | 6.40% | 45.00% |
+| [Credit](research/experiments/2026-12-27-verified/figures/Credit_overview.png) | 7.01% | 3.05% | 7.56% | 15.80% |
+| [Shoppers](research/experiments/2026-12-27-verified/figures/Shoppers_overview.png) | 9.15% | 9.50% | 22.41% | 8.52% |
+| 평균 | 8.61% | 5.92% | 12.12% | 23.11% |
+
+집단별로 동일한 수의 합성 행을 생성한 결과입니다. 학습에서 관측된 조건도 포함합니다. 기본 Type 1보다 복원율이 높았던 분할은 6/15개였습니다. [정보·상품 열람이 많은 재방문](research/experiments/2026-12-27-verified/figures/Shoppers_shared_5.png)을 제외하면 평균이 9.12%에서 8.04%로 하락했습니다. 집단별 예측에서 네 비교군을 모두 앞선 한 건은 기본 대비 차이의 95% 구간이 0을 포함했습니다. 새 집단 고유의 관계와 예측 효용은 아직 확인하지 못했습니다.
+
+### 이전 실험 · LLM이 세 조건을 모두 지정한 경우
+
+[실험과 해석](research/experiments/2026-12-27-open/) · [공유 UMAP 19쪽](research/experiments/2026-12-27-open/SJDS_shared_UMAP.pdf) · [실험 결과표](research/experiments/2026-12-27-open/SJDS_open_results.xlsx)
 
 **완성된 후보를 주지 않은 실험**　기존 벤치마크에서 Ours인 Adaptive DAG를 다시 실행했습니다. 군집 실험에서는 GPT가 45개 조건을 제안했고 39개를 실행했습니다. 학습 0건인 조건은 7개였습니다. 서로 모순된 조건 한 개를 제외한 6개 모두 가린 실측에서도 관측되지 않았습니다. 이번 실험에서 새로운 집단의 실재를 검증하지 못했습니다.
 
@@ -59,7 +74,7 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 분할마다 Type 1으로만 UMAP을 학습하고 좌표를 고정한 뒤 Type 2와 실측을 투영했습니다. 복원율은 원래 특성 공간에서 계산했습니다. 집단별 과제 15개 중 3개에서 네 비교군을 앞섰지만 모두 학습에 있던 조건이고 Type 1과의 차이에 대한 95% 구간이 0을 포함했습니다.
 
-### 직전 실험 · 통계적으로 만든 후보에서 세 개를 고른 경우
+### 이전 실험 · 통계적으로 만든 후보에서 세 개를 고른 경우
 
 [미팅 메모](research/experiments/2026-12-27-relations/MEETING.md) · [15쪽 발표 자료](research/experiments/2026-12-27-relations/SJDS_meeting.pdf) · [23개 시트 결과표](research/experiments/2026-12-27-relations/SJDS_tables.xlsx) · [UMAP과 재현 절차](research/experiments/2026-12-27-relations/) · [직전 단일 가설 실험](research/experiments/2026-12-27-conditional-groups/)
 
@@ -133,8 +148,9 @@ python -m pip install -r research/experiments/2026-12-27-credit/replay/requireme
 
 ### 세 데이터셋 결과 확인
 
-저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-open/README.md)
+저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-verified/README.md)
 
+    python3 research/experiments/2026-12-27-verified/verify.py
     python3 research/experiments/2026-12-27-open/verify_open.py
 
     python3 research/experiments/2026-12-27-relations/verify.py

@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0007016,
+  "tokens": 1196,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "소액 결제 고객의 꾸준한 납부 패턴이 실제로 존재할 수 있으나, 일부 고객은 청구액 0원에도 불구하고 신용활동이 매우 제한적일 수 있다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "한도 초과 분류가 복잡한 결제 패턴을 완전히 설명하지 못할 수 있으며, 일부 고한도 고객은 일시적 사용 중단도 가능하다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "카드 미사용 고객이 다른 결제 수단을 주로 사용하는 경우가 있으나, 일부는 단순히 금융활동 자체가 적을 수도 있다."
+    }
+  ]
+}

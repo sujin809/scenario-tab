@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0010668,
+  "tokens": 1437,
+  "plans": [
+    {
+      "situation": "신용카드 연체가 발생했지만, 연체 기간이 짧아 신용회복 지원 프로그램 대상에서 제외되는 경우가 있다.",
+      "stakes": "이 경우 신용 회복 기회를 놓쳐 장기적으로 신용 점수가 악화될 수 있다.",
+      "anchor": "roll",
+      "relation": "paid6/paid3",
+      "direction": "lower",
+      "extra": "bill2",
+      "prediction": "lower",
+      "reason": "짧은 연체 기간이지만 이월이 발생하면 이후 납부 연속성에 부정적 영향을 미쳐 납부액 양수 간 연관성이 낮아질 것이다."
+    },
+    {
+      "situation": "한도 초과 사용자가 청구액 0원이 발생하는 경우가 있는데, 이 경우 자동 결제 실패나 청구 오류가 있을 수 있다.",
+      "stakes": "이 사용자들은 청구 오류로 인한 불이익이나 서비스 중단 위험에 노출될 수 있다.",
+      "anchor": "zero",
+      "relation": "bill5/paid2",
+      "direction": "lower",
+      "extra": "above2",
+      "prediction": "lower",
+      "reason": "한도 초과 사용자 중 청구액 0원이 나타나면 5월 청구액 양수와 8월 납부액 양수 간 연관성이 약화될 가능성이 크다."
+    },
+    {
+      "situation": "사용자가 4~8월 중 미사용 상태에서 8월 청구액이 갑자기 높아지는 경우가 있다.",
+      "stakes": "이런 급격한 사용 변화는 예산 계획에 혼란을 주고 부적절한 신용 관리로 이어질 수 있다.",
+      "anchor": "idle",
+      "relation": "bill6/amount2",
+      "direction": "higher",
+      "extra": "bill2",
+      "prediction": "higher",
+      "reason": "미사용 상태에서 갑작스러운 청구액 증가는 4월 청구액과 8월 고액 납부 간 연관성을 높여 비정상적 소비 패턴을 반영할 것이다."
+    }
+  ]
+}

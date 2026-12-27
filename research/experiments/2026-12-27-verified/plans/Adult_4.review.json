@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005884,
+  "tokens": 1003,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "주 35시간 미만 근무자의 경제적 어려움은 사회 안전망 부족 외에도 지역별 고용 환경 차이가 영향을 줄 수 있다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "이혼자의 고용 불안정은 개인의 직업 능력이나 재취업 지원 정책에 따라 다르게 나타날 수 있다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "농림어업 고령 근로자의 노동 시간 감소는 건강 외에도 계절적 노동 수요 변동이 원인일 수 있다."
+    }
+  ]
+}

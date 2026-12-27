@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0010356,
+  "tokens": 1287,
+  "plans": [
+    {
+      "situation": "주 35시간 미만 근무하는 비정규직 근로자의 경우, 근무 시간이 짧아 소득이 낮고 복지 혜택을 받기 어려울 수 있다. 이들이 충분한 사회 안전망 없이 경제적 어려움에 처할 위험이 있다.",
+      "stakes": "근무 시간이 짧은 근로자의 경제적 불안정과 사회적 고립 위험이 커진다.",
+      "anchor": "short",
+      "relation": "edu/job",
+      "direction": "lower",
+      "extra": "loss",
+      "prediction": "lower",
+      "reason": "주 35시간 미만 근무자는 학력 대비 전문직이나 관리직에 종사할 가능성이 낮고, 이로 인해 자본 손실 경험이 더 많아질 수 있다."
+    },
+    {
+      "situation": "이혼한 중년 근로자는 가족 지원이 줄어들고 경제적 부담이 커질 수 있다. 이들의 고용 안정성이 낮아지면 생활이 더욱 어려워질 수 있다.",
+      "stakes": "이혼자의 고용 불안정과 경제적 어려움이 심화된다.",
+      "anchor": "divorce",
+      "relation": "age/work",
+      "direction": "lower",
+      "extra": "family",
+      "prediction": "lower",
+      "reason": "이혼자는 나이가 많아도 주 40시간 초과 근무 비율이 낮아 가족 부양 부담이 증가하고 근무 시간이 줄어들 가능성이 있다."
+    },
+    {
+      "situation": "농림어업에 종사하는 고령 근로자는 신기술 적응과 건강 문제로 인해 노동 시간이 제한될 수 있다. 이들의 노동 시간이 줄어들면 소득 감소로 이어질 수 있다.",
+      "stakes": "고령 농림어업 근로자의 노동 시간 감소와 소득 불안정 위험이 커진다.",
+      "anchor": "farm",
+      "relation": "age/work",
+      "direction": "lower",
+      "extra": "loss",
+      "prediction": "higher",
+      "reason": "농림어업 고령 근로자는 주 40시간 초과 근무 비율이 낮고 자본 손실 경험이 더 많아 경제적 어려움이 심화될 수 있다."
+    }
+  ]
+}

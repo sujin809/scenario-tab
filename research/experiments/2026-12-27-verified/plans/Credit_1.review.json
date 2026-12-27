@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005444,
+  "tokens": 1004,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "연체 기록 과대 해석 시 정상 고객 불이익 가능성 있음"
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "한도 초과 고객 급변 소비 패턴 외 다른 요인 존재 가능성"
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "청구액 0 고객 중 일부는 단순 비활성 외 다른 결제 수단 이용 가능성"
+    }
+  ]
+}

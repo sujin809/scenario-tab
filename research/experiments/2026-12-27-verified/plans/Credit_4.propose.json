@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011628,
+  "tokens": 1497,
+  "plans": [
+    {
+      "situation": "고액 신용 한도를 가진 고객 중 일부는 청구액이 0원인 달이 있어 신용카드 사용 습관을 정확히 파악하지 못할 수 있다.",
+      "stakes": "청구액 0원인 달을 고려하지 않으면 신용카드 사용 패턴 분석이 왜곡되어 적절한 신용 관리 조치가 어려워질 수 있다.",
+      "anchor": "zero",
+      "relation": "bill5/paid3",
+      "direction": "lower",
+      "extra": "bill2",
+      "prediction": "lower",
+      "reason": "청구액 0원인 달이 있는 고객은 5월 청구액과 7월 납부액 간 긍정적 연관이 줄어들어 8월 청구액 양수 여부와도 낮은 연관을 보일 것이다."
+    },
+    {
+      "situation": "신용카드 한도가 낮은 고객은 청구액이 높은 달에 납부액이 적어 연체 위험이 높아질 수 있다.",
+      "stakes": "한도가 낮은 고객의 납부 행동을 간과하면 연체 관리 및 신용 위험 평가에 불리하다.",
+      "anchor": "low",
+      "relation": "paid6/paid2",
+      "direction": "higher",
+      "extra": "above2",
+      "prediction": "higher",
+      "reason": "한도가 낮은 고객은 4월과 8월 납부액 양수 간 연관이 더 강해지고 8월 청구액이 높은 경우에도 납부액 양수 가능성이 높아질 것이다."
+    },
+    {
+      "situation": "장기간 신용카드를 사용하지 않는 고객은 납부액이 많은 달과 적은 달 간 연관성이 약해질 수 있다.",
+      "stakes": "비활성 고객의 납부 패턴 변화를 무시하면 신용카드 사용 촉진 정책이 효과적이지 못할 수 있다.",
+      "anchor": "idle",
+      "relation": "paid5/paid3",
+      "direction": "lower",
+      "extra": "bill2",
+      "prediction": "lower",
+      "reason": "4~8월 중 미사용 고객은 5월과 7월 납부액 양수 간 연관성이 줄어들고 8월 청구액 양수 여부와도 낮은 연관을 보일 것이다."
+    }
+  ]
+}

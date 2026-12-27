@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011044,
+  "tokens": 1462,
+  "plans": [
+    {
+      "situation": "신용카드 연체 기록이 있는 고객은 금융기관에서 신용평가 시 불이익을 받을 수 있다.",
+      "stakes": "연체 기록이 과도하게 부각되면 정상적인 신용거래자도 대출이나 신용카드 발급에서 불이익을 받을 위험이 있다.",
+      "anchor": "idle",
+      "relation": "bill5/paid3",
+      "direction": "lower",
+      "extra": "bill2",
+      "prediction": "lower",
+      "reason": "아이들 상태(4~8월 중 미사용) 고객은 청구액과 납부액 간 긍정적 연관성이 낮아져 정상적인 납부 행태가 통계적으로 덜 관찰될 수 있기 때문이다."
+    },
+    {
+      "situation": "한도가 매우 높은 고객은 소비 패턴이 급변할 수 있는데, 이를 간과하면 위험 관리를 실패할 수 있다.",
+      "stakes": "한도 높은 고객의 소비 급증을 미리 파악하지 못하면 부실채권 증가로 이어질 수 있다.",
+      "anchor": "high",
+      "relation": "paid6/paid2",
+      "direction": "higher",
+      "extra": "above2",
+      "prediction": "higher",
+      "reason": "한도가 높은 고객은 4월과 8월 납부액 간 연관성이 더 강해지고, 8월 청구액이 큰 경우도 증가하여 소비 급증 가능성이 높아지기 때문이다."
+    },
+    {
+      "situation": "청구액이 0인 고객은 신용카드 사용을 중단했거나 대체 결제 수단을 사용하는 경우가 있다.",
+      "stakes": "이들을 단순히 비활성 고객으로만 분류하면 마케팅 기회를 놓칠 수 있다.",
+      "anchor": "zero",
+      "relation": "paid4/paid2",
+      "direction": "lower",
+      "extra": "bill2",
+      "prediction": "lower",
+      "reason": "청구액 0 상태 고객은 6월과 8월 납부액 간 연관성이 약화되고, 8월 청구액 양수 빈도도 줄어들어 실제 사용 행태가 다를 수 있기 때문이다."
+    }
+  ]
+}

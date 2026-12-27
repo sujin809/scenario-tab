@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005312,
+  "tokens": 899,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "자영업자의 금융 불안정성은 지역별 경제 상황에 따라 다를 수 있다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "가족 돌봄 부담은 문화적 차이에 따라 초과 근무 감소에 미치는 영향이 다를 수 있다."
+    },
+    {
+      "plausible": false,
+      "compatible": false,
+      "reasoned": false,
+      "caution": "준학사 학위자의 직업 안정성 저하는 학위 외 요인(산업별 고용 구조 등)으로 설명될 수 있다."
+    }
+  ]
+}

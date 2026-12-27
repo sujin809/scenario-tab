@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0006488,
+  "tokens": 1067,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "고령층의 신용카드 사용 감소는 실제로 청구서 확인 및 납부 누락 가능성을 높이나, 개인별 차이가 크다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "프리랜서의 소득 변동성은 납부 패턴 불규칙성을 설명하나, 낮은 한도와 청구액 증가는 복합적 요인일 수 있다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "고한도 고객의 고액 소비와 납부 지연 위험은 타당하나, 청구액 증가와 납부액 연관성 감소는 다른 금융 행태 영향 가능성 있음."
+    }
+  ]
+}

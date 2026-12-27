@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005032,
+  "tokens": 883,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "정보 페이지 미방문이 반드시 구매 불만족으로 이어지지 않을 수 있음"
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "계정 페이지 미방문이 개인화 혜택 부재 외 다른 요인과도 연관될 수 있음"
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "상품 페이지 소수 열람이 즉흥 구매 외 탐색 제한의 결과일 수 있음"
+    }
+  ]
+}

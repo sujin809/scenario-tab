@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005232,
+  "tokens": 924,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "정보 페이지 체류 시간 증가가 반드시 혼란이나 불만족을 의미하지 않을 수 있음."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "짧은 체류 시간에도 불구하고 계정 문제 해결이 원활하지 않을 수 있음."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "10월 방문 시 이탈률 증가는 계절적 요인 외 다른 변수 영향 가능성 존재."
+    }
+  ]
+}

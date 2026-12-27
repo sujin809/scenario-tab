@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0004956,
+  "tokens": 906,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "문화적 기대가 개인별 차이를 반영하지 못할 수 있음."
+    },
+    {
+      "plausible": true,
+      "compatible": false,
+      "reasoned": true,
+      "caution": "직장 내 분위기와 정책이 다양하여 일반화에 한계가 있음."
+    },
+    {
+      "plausible": true,
+      "compatible": false,
+      "reasoned": true,
+      "caution": "학력 외 요인이 경력 발전에 영향을 줄 수 있음."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0004952,
+  "tokens": 878,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "신규 방문자가 정보 페이지를 보지 않는 이유가 단순히 무관심일 수도 있음"
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "재방문자의 긴 체류 시간이 반드시 문제 상황을 의미하지 않을 수 있음"
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "평일 방문자의 빠른 이탈이 시간 부족 외 다른 요인 때문일 수 있음"
+    }
+  ]
+}

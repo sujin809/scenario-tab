@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0005836,
+  "tokens": 1057,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "청구액 0원인 달은 실제 사용 중단이나 단순 청구 오류일 수 있다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "한도 낮음과 납부 행동 간 연관성은 개인 신용 상황에 따라 다를 수 있다."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "장기간 미사용은 단순 휴면 계정이나 대체 결제 수단 사용일 수 있다."
+    }
+  ]
+}

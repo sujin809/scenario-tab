@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0006012,
+  "tokens": 1032,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "탄력 근무제 선택 시 지원 부족이 스트레스 증가로 이어질 수 있으나, 개인별 상황 차이 존재 가능성 있음."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "학력에 따른 직업 분포 차이가 취업 기회에 영향 주나, 지역별 경제 상황 등 다른 요인도 고려 필요."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "기혼자의 경제적 자립 판단에 직업 유형 영향 있으나, 가족 내 역할 분담 등 사회문화적 요인도 중요할 수 있음."
+    }
+  ]
+}

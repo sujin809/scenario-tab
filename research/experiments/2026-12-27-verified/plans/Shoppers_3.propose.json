@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0007928,
+  "tokens": 998,
+  "plans": [
+    {
+      "situation": "정보 페이지를 방문하지 않는 사용자는 제품에 대한 충분한 이해 없이 구매 결정을 내릴 수 있다.",
+      "stakes": "정보 페이지 미방문 사용자는 구매 후 불만족이나 반품 가능성이 높아질 수 있다.",
+      "anchor": "weekday",
+      "relation": "time/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "평일 방문자는 정보 페이지 미방문 시 제품 체류 시간이 줄고 이탈률이 증가할 가능성이 커서 종료율이 높아질 것이다."
+    },
+    {
+      "situation": "계정 페이지를 방문하지 않는 신규 사용자는 개인화된 추천이나 할인 혜택을 받지 못할 수 있다.",
+      "stakes": "계정 페이지 미방문 사용자는 구매 전환율이 낮아질 위험이 있다.",
+      "anchor": "weekend",
+      "relation": "pages/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "주말 방문자는 계정 페이지 미방문 시 상품 페이지 탐색이 적고 이탈률이 높아져 종료율이 증가할 것이다."
+    },
+    {
+      "situation": "상품 페이지를 소수만 열람하는 사용자는 충분한 비교 없이 즉흥 구매할 수 있다.",
+      "stakes": "소수 상품 페이지 열람자는 구매 후 후회나 반품 가능성이 증가할 수 있다.",
+      "anchor": "admin",
+      "relation": "infoTime/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "계정 페이지 방문자는 정보 페이지 체류 시간이 적고 이탈률이 높아져 종료율이 상승할 가능성이 있다."
+    }
+  ]
+}

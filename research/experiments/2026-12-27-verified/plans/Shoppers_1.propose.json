@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008472,
+  "tokens": 1050,
+  "plans": [
+    {
+      "situation": "고객이 제품 정보를 충분히 탐색하지 않고 바로 구매 결정을 내리는 경우가 있다.",
+      "stakes": "이 경우 제품에 대한 이해가 부족한 신규 방문자가 불리할 수 있다.",
+      "anchor": "weekday",
+      "relation": "adminTime/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "lower",
+      "reason": "평일 방문 시 계정 페이지 체류 시간과 종료율 간 음의 상관관계가 더 강해져, 계정 페이지 체류 시간이 길면 종료율이 더 낮아질 것으로 예상된다."
+    },
+    {
+      "situation": "재방문 고객이 특정 계절에 구매 패턴을 바꾸는 경우가 있다.",
+      "stakes": "이러한 변화를 고려하지 않으면 재방문 고객의 마케팅 전략이 효과적이지 않을 수 있다.",
+      "anchor": "May",
+      "relation": "pages/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "5월 방문 시 상품 페이지 수와 종료율 간 양의 상관관계가 증가하여, 많은 상품 페이지를 본 고객이 종료율이 더 높아질 가능성이 커진다."
+    },
+    {
+      "situation": "주말 방문 고객이 정보 페이지를 활용하는 정도가 다를 수 있다.",
+      "stakes": "정보 페이지 활용도가 낮은 주말 방문 고객은 원하는 정보를 얻지 못해 이탈률이 높아질 수 있다.",
+      "anchor": "weekend",
+      "relation": "infoTime/exit",
+      "direction": "higher",
+      "extra": "bounce",
+      "prediction": "higher",
+      "reason": "주말 방문 시 정보 페이지 체류 시간과 종료율 간 양의 상관관계가 증가하여, 정보 페이지 체류 시간이 길어도 종료율과 이탈률이 높아질 수 있다."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009136,
+  "tokens": 1198,
+  "plans": [
+    {
+      "situation": "일부 자영업자는 주 40시간 이하로 일하지만 소득이 불안정해 금융 서비스 이용에 어려움을 겪는다.",
+      "stakes": "이들이 금융 지원 정책에서 제외되면 경제적 불평등이 심화될 수 있다.",
+      "anchor": "self",
+      "relation": "work/gain",
+      "direction": "lower",
+      "extra": "loss",
+      "prediction": "higher",
+      "reason": "자영업자는 주 40시간 초과 근무자보다 자본 이득이 적고 자본 손실 위험은 더 높아 금융 불안정성이 크기 때문이다."
+    },
+    {
+      "situation": "기혼 근로자가 가족 돌봄 책임으로 인해 초과 근무를 줄이는 경우가 있다.",
+      "stakes": "초과 근무 감소를 고려하지 않으면 근로시간 정책이 가족 친화적이지 못할 수 있다.",
+      "anchor": "married",
+      "relation": "work/gain",
+      "direction": "lower",
+      "extra": "family",
+      "prediction": "higher",
+      "reason": "기혼자는 주 40시간 초과 근무 비율이 낮고 부모와 거주하는 자녀 비율이 높아 가족 돌봄 부담이 크기 때문이다."
+    },
+    {
+      "situation": "준학사 학위 소지자가 전문직 진입에 어려움을 겪어 직업 안정성이 낮다.",
+      "stakes": "준학사 학위의 직업 시장 가치를 과소평가하면 교육 정책이 비효율적일 수 있다.",
+      "anchor": "assoc",
+      "relation": "edu/job",
+      "direction": "lower",
+      "extra": "loss",
+      "prediction": "higher",
+      "reason": "준학사 학위자는 학사 이상보다 관리·전문직 비율이 낮고 자본 손실 경험이 더 많아 직업 안정성이 떨어진다."
+    }
+  ]
+}

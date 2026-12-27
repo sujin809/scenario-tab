@@ -1,0 +1,25 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0006352,
+  "tokens": 1042,
+  "plans": [
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "짧은 연체 기간이지만 신용회복 지원 제외는 현실적이나, 연체 이월과 납부액 간 연관성 약화는 다른 요인도 작용할 수 있음."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "청구액 0원 발생은 시스템 오류 가능성 있으나, 한도 초과 사용자 행태 변화 해석은 추측일 수 있음."
+    },
+    {
+      "plausible": true,
+      "compatible": true,
+      "reasoned": true,
+      "caution": "미사용 후 갑작스러운 청구액 증가는 실제로 예산 혼란 초래 가능하나, 비정상 소비 패턴 해석은 단일 사례로 일반화 어려움."
+    }
+  ]
+}

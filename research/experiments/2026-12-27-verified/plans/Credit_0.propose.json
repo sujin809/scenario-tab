@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0010996,
+  "tokens": 1459,
+  "plans": [
+    {
+      "situation": "신용카드 사용이 적은 고령층은 청구서 확인과 납부를 잊기 쉽다.",
+      "stakes": "이들이 연체나 이월 발생 시 신용등급 하락과 금융 접근성 제한을 겪을 수 있다.",
+      "anchor": "idle",
+      "relation": "bill6/paid2",
+      "direction": "lower",
+      "extra": "bill2",
+      "prediction": "higher",
+      "reason": "사용이 적은 기간(idle)에는 4월 청구액 양수와 8월 납부액 양수의 연관성이 낮아지나 8월 청구액 양수는 증가해 청구액 발생은 유지될 것으로 예상된다."
+    },
+    {
+      "situation": "소득 변동이 큰 프리랜서는 납부액이 일정하지 않아 신용카드 납부 패턴이 불규칙하다.",
+      "stakes": "이들의 신용카드 납부 불일치는 금융기관의 신용평가에 불리하게 작용할 수 있다.",
+      "anchor": "low",
+      "relation": "paid6/paid3",
+      "direction": "lower",
+      "extra": "above2",
+      "prediction": "higher",
+      "reason": "한도가 낮은 경우(low) 4월과 7월 납부액 양수 간 연관성은 줄어들지만 8월 청구액 상위(above2)는 증가해 청구액 규모가 커질 가능성이 있다."
+    },
+    {
+      "situation": "신용한도가 높은 고객은 고액 소비가 많지만 납부 지연 발생 시 위험도가 크다.",
+      "stakes": "이들이 연체 시 금융기관과 고객 모두 큰 손실을 입을 수 있다.",
+      "anchor": "high",
+      "relation": "paid5/paid2",
+      "direction": "lower",
+      "extra": "bill2",
+      "prediction": "higher",
+      "reason": "한도가 높은 경우(high) 5월과 8월 납부액 양수 간 연관성은 낮아지나 8월 청구액 양수(bill2)는 증가해 청구액 발생은 꾸준할 것으로 보인다."
+    }
+  ]
+}
