@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000956,
+  "plans": [
+    {
+      "triple": "married+self+sales",
+      "hypothesis_ko": "기혼이며 자영업자이고 판매직인 집단은 자본이득과 자본손실 발생이 낮을 것이다.",
+      "risk_ko": "관찰된 데이터가 0으로 매우 낮지만, 판매직 특성상 변동성이 커서 다른 시점에서는 자본손실이 증가할 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "degree+gov+office",
+      "hypothesis_ko": "학사 이상 학력에 공공부문 사무직 종사자는 자본이득과 자본손실 비율이 평균보다 높을 것이다.",
+      "risk_ko": "공공부문 안정성 때문에 자본손실이 낮을 수 있어, 예상과 다르게 낮게 나타날 위험이 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "college+professional+overtime",
+      "hypothesis_ko": "대학 일부 이수한 전문직의 초과근무자는 자본이득과 자본손실 비율이 평균보다 높을 것이다.",
+      "risk_ko": "초과근무가 스트레스를 증가시켜 자본손실 위험을 낮추거나 자본이득 기회를 감소시킬 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    }
+  ]
+}

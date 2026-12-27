@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.001108,
+  "plans": [
+    {
+      "triple": "idle5+late2+positive4",
+      "hypothesis_ko": "5월 미사용, 8월 연체, 6월 청구액 양수 조건을 모두 만족하는 그룹은 관찰된 사례가 없으며, 이는 이 세 조건이 함께 발생하기 어려운 독립적 메커니즘임을 시사한다.",
+      "risk_ko": "다른 시작 월에서 유사 패턴이 소수 관찰되어, 표본 부족으로 인한 우연일 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "idle3+roll2+positive3",
+      "hypothesis_ko": "7월 미사용, 8월 이월, 7월 청구액 양수 조건을 모두 만족하는 그룹은 매우 적게 관찰되며, 이는 7월 미사용과 청구액 양수 간 독립적 행동이 강함을 의미한다.",
+      "risk_ko": "관찰된 수가 적어 통계적 불확실성이 크고, 일부 사례는 데이터 오류일 가능성도 있다.",
+      "first": "lower",
+      "second": "higher"
+    },
+    {
+      "triple": "late6+roll5+late3",
+      "hypothesis_ko": "4월 연체, 5월 이월, 7월 연체 조건을 모두 만족하는 그룹은 상대적으로 많이 관찰되어, 연체와 이월이 연속적으로 발생하는 패턴을 나타낸다.",
+      "risk_ko": "관찰 수가 기대치에 비해 낮아, 일부 조건 간 독립성 가정이 약할 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    }
+  ]
+}

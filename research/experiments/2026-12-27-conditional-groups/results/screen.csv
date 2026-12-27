@@ -1,0 +1,16 @@
+dataset,fold,screened,vetoed,eligible,missing,offered
+Adult,0,384,0,384,3,12
+Adult,1,362,0,362,15,12
+Adult,2,407,0,407,0,12
+Adult,3,383,0,383,1,12
+Adult,4,346,0,346,13,12
+Credit,0,619,13,606,2,12
+Credit,1,934,37,897,0,12
+Credit,2,846,50,796,4,12
+Credit,3,906,40,866,0,12
+Credit,4,930,33,897,0,12
+Shoppers,0,184,0,184,1,12
+Shoppers,1,181,0,181,2,12
+Shoppers,2,159,0,159,0,12
+Shoppers,3,92,0,92,1,12
+Shoppers,4,153,0,153,1,12

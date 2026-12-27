@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011208,
+  "plans": [
+    {
+      "triple": "full4+idle3+zero5",
+      "hypothesis_ko": "5월 청구액 0과 6월 전액 납부, 7월 미사용이 결합된 그룹은 8월 납부액 0이 될 가능성이 매우 낮다.",
+      "risk_ko": "관찰된 0건은 우연일 수 있으며, 5월 청구액 0 이벤트가 다른 달과 달리 특이하게 나타날 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "roll6+roll3+zero3",
+      "hypothesis_ko": "4월과 7월 이월과 7월 청구액 0이 함께 나타난 그룹은 8월 납부액 0 비율이 낮고, 8월 청구액 양수는 매우 높을 것이다.",
+      "risk_ko": "7월 이월과 청구액 0이 동시에 발생하는 경우가 적어 데이터 부족으로 인한 편향 가능성이 있다.",
+      "first": "lower",
+      "second": "higher"
+    },
+    {
+      "triple": "full4+full3+idle2",
+      "hypothesis_ko": "6월과 7월 전액 납부 후 8월 미사용 그룹은 8월 납부액 0 비율이 낮고, 8월 청구액 양수는 중간 수준일 것이다.",
+      "risk_ko": "8월 미사용이 8월 납부액 0과 완전히 일치하지 않을 수 있고, 미사용 정의 차이로 인한 오분류 가능성이 있다.",
+      "first": "lower",
+      "second": "lower"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009848,
+  "plans": [
+    {
+      "triple": "info+typical+bounce",
+      "hypothesis_ko": "정보 페이지 방문, 상품 페이지 1개 열람, 이탈률 양수 조건이 모두 충족되면 체류시간과 종료율이 높을 것이다.",
+      "risk_ko": "관찰값이 0으로 기대값과 큰 차이가 있어 데이터 부족이나 다른 요인으로 인해 예측이 빗나갈 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "noadmin+few+nobounce",
+      "hypothesis_ko": "계정 페이지 미방문, 상품 페이지 소수 열람, 이탈률 0 조건이 모두 충족되면 체류시간은 낮고 종료율은 높을 것이다.",
+      "risk_ko": "관찰값이 기대값보다 적고 min_half_gap이 크지만, 다른 변수 간 상호작용으로 인해 예측이 틀릴 수 있다.",
+      "first": "lower",
+      "second": "higher"
+    },
+    {
+      "triple": "Mar+noadmin+nobounce",
+      "hypothesis_ko": "3월 방문, 계정 페이지 미방문, 이탈률 0 조건이 모두 충족되면 체류시간과 종료율이 낮을 것이다.",
+      "risk_ko": "관찰값이 기대값보다 적고 다른 월과 비교했을 때 약한 증거가 있어 예측이 부정확할 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000964,
+  "plans": [
+    {
+      "triple": "return+noinfo+admin",
+      "hypothesis_ko": "재방문하면서 정보 페이지를 방문하지 않고 계정 페이지를 방문하는 사용자는 체류시간은 비슷하지만 종료율은 약간 높을 것이다.",
+      "risk_ko": "관찰된 데이터가 0으로 매우 적어 실제로는 이 조합이 드물거나 다른 변수에 의해 영향을 받을 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "admin+typical+bounce",
+      "hypothesis_ko": "계정 페이지 방문과 상품 페이지 1개 열람, 이탈률 양수인 사용자는 체류시간이 높지만 종료율은 학습 중앙값과 비슷하거나 낮을 수 있다.",
+      "risk_ko": "관찰값이 0으로 적어 이 조합이 실제로는 드물거나 다른 요인에 의해 결과가 다를 수 있다.",
+      "first": "higher",
+      "second": "lower"
+    },
+    {
+      "triple": "Mar+new+noadmin",
+      "hypothesis_ko": "3월 신규 방문자 중 계정 페이지를 방문하지 않는 사용자는 체류시간이 낮고 종료율도 중앙값과 비슷할 것이다.",
+      "risk_ko": "관찰값이 적어 3월 신규 방문자의 행동이 계절적 요인이나 다른 변수에 따라 달라질 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    }
+  ]
+}

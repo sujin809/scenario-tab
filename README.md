@@ -23,7 +23,7 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 3. **시나리오 명세** — 가설을 생성기가 조정할 확률과 보존할 관계로 옮깁니다. 위 사례에서는 사용률이 높은 상태가 이어질 확률을 높이고 한도·청구액·납부액의 일관성을 유지합니다. 예측 대상인 미래 연체 여부는 고정하지 않습니다.
 4. **Adaptive DAG를 이용한 생성** — 변수 간 의존 관계를 방향성 비순환 그래프(DAG)로 표현합니다. 각 변수의 값을 앞서 생성한 변수에 따라 순서대로 뽑고, 명세가 지정한 조건부 분포를 조정해 다양한 행을 만듭니다.
 
-**현재 구현 범위**　학습표에서 두 조건씩은 함께 나타나지만 세 조건을 동시에 만족하는 수가 예상보다 적은 경우를 찾습니다. GPT가 집단 가설과 추가 행동을 제안합니다. 기본 Adaptive DAG 합성표에서 각 조건과 조건 쌍의 빈도를 유지하며 세 번째 행동을 바꾸고 영향을 받은 변수를 다시 생성합니다. 조건을 충족한 행이 실제로 가린 집단을 얼마나 복원하는지도 따로 확인합니다. [방법과 수식](research/METHOD.md) · [시나리오 명세 양식](research/SCENARIO_TEMPLATE.md)
+**현재 구현 범위**　두 조건씩은 함께 나타나지만 세 조건을 모두 만족하는 수가 예상보다 적은 경우를 찾습니다. GPT가 집단 가설과 검증할 추가 행동을 제안합니다. Adaptive DAG는 두 조건씩만 만족한 부분집단을 참조해 세 조건을 모두 만족하는 집단을 생성합니다. 같은 조건의 기본 합성 행을 반복하거나 표본 수까지 맞췄을 때도 차이가 남는지 검증합니다. [방법과 수식](research/METHOD.md) · [시나리오 명세 양식](research/SCENARIO_TEMPLATE.md)
 
 ## 시나리오 유형
 
@@ -46,21 +46,21 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
-[16쪽 보고서](research/experiments/2026-12-27-interaction/SJDS_results.pdf) · [12개 시트 결과표](research/experiments/2026-12-27-interaction/SJDS_tables.xlsx) · [UMAP과 재현 절차](research/experiments/2026-12-27-interaction/) · [이전 실험](research/experiments/2026-12-27-three-tables/)
+[35쪽 보고서](research/experiments/2026-12-27-conditional-groups/SJDS_results.pdf) · [17개 시트 결과표](research/experiments/2026-12-27-conditional-groups/SJDS_tables.xlsx) · [UMAP과 재현 절차](research/experiments/2026-12-27-conditional-groups/) · [직전 실험](research/experiments/2026-12-27-interaction/)
 
-**기존 분포 재현**　[방법별 비교표](research/experiments/2026-12-27-interaction/results/benchmark.csv)의 Ours는 Adaptive DAG입니다. 기존 CTGAN, TVAE, TabDDPM과의 비교 측정값을 재사용했습니다. 세 표에서 Ours의 Pairwise TVD가 가장 낮았습니다.
+**기존 분포 재현**　[방법별 비교표](research/experiments/2026-12-27-conditional-groups/results/benchmark.csv)의 Ours는 Adaptive DAG입니다. CTGAN, TVAE, TabDDPM과 비교한 기존 측정값을 사용했습니다. 세 표에서 Ours의 Pairwise TVD가 가장 낮았습니다.
 
-**새 집단 생성**　각 표에서 한 집단씩 가린 뒤 학습표별로 GPT가 제안한 세 가설 중 사전 1순위를 검증했습니다. 가린 실측 전체의 커버리지가 기본 합성보다 오른 분할은 이전 3개에서 이번 11개로 늘었습니다.
+**가린 집단 복원**　다섯 집단을 하나씩 가리면서 남은 네 집단의 집계로 매번 새 가설 세 개를 받았습니다. 다음은 평가 전에 고른 첫 가설로 가린 실측 전체를 평가한 결과입니다.
 
-| 데이터셋 | Type 1 커버리지 | 이전 Type 2 커버리지 | 이번 Type 2 커버리지 | Type 1 정밀도 | 이번 Type 2 정밀도 |
+| 데이터셋 | Type 1 커버리지 | 직전 Type 2 커버리지 | 이번 Type 2 커버리지 | Type 1 정밀도 | 이번 Type 2 정밀도 |
 |---|---:|---:|---:|---:|---:|
-| Adult | 9.68% | 8.07% | 10.17% | 5.03% | 5.30% |
-| Credit | 7.01% | 7.65% | 7.31% | 2.89% | 3.11% |
-| Shoppers | 9.15% | 6.60% | 10.42% | 2.11% | 2.32% |
+| Adult | 9.68% | 10.17% | 10.41% | 5.03% | 94.97% |
+| Credit | 7.01% | 7.31% | 2.05% | 2.89% | 21.98% |
+| Shoppers | 9.15% | 10.42% | 36.90% | 2.11% | 53.20% |
 
-학습표에 없던 조건을 제안한 13개 분할 중 8개에서는 가린 실측에 같은 조건을 만족하는 행이 있었습니다. 그중 7개에서 같은 조건의 실측을 더 넓게 복원했습니다. 이 8가지 조건은 기본 생성기에서도 세 번 중 한 번 이상 나타났습니다. Credit의 다섯 첫 제안은 가린 실측에서도 관찰되지 않았습니다. **새로운 집단의 발견을 입증하기에는 근거가 부족합니다.**
+**신규성**　학습표에 없던 첫 제안 10개 모두 가린 실측에서 확인됐지만 기본 생성기도 드물게 만들었습니다. 같은 조건의 기본 합성 행을 3천 행까지 반복하면 해당 실측의 46.28%, 이번 방식으로 3천 행을 생성하면 95.79%를 복원했습니다. 반복하기 전의 행 수까지 맞추면 46.28%와 46.18%입니다. 드문 조건의 사례를 대량으로 생성할 수 있었지만 독자적인 집단 발견은 아직 입증되지 않았습니다.
 
-**예측 효용**　집단별 과제에서 사전 1순위가 세 기본 비교군을 모두 앞선 경우는 15개 중 2개였습니다. 예측 상위 100명에서 한 명씩 차이가 났고 두 경우 모두 기본 합성 대비 95% 구간에 0이 포함됐습니다.
+**집단별 예측**　15개 과제 중 3개에서 네 비교군보다 실제 양성을 많이 찾았습니다. 세 경우 모두 기본 합성과의 차이에 대한 95% 구간이 0을 포함했습니다.
 
 ## 저장소 구조
 
@@ -72,6 +72,7 @@ scenario-tab/
 │   ├── SCENARIO_TEMPLATE.md     # 가설별 근거와 검증 기준
 │   ├── UPDATES.md               # 연구 결정과 변경 이유
 │   ├── experiments/             # 실험별 코드, 설정, 집계표와 보고서
+│   │   ├── 2026-12-27-conditional-groups/
 │   │   └── 2026-12-27-credit/
 │   │       ├── replay/          # 학습표별 GPT 제안과 재현 코드
 │   │       └── verify_results.py
@@ -112,8 +113,9 @@ python -m pip install -r research/experiments/2026-12-27-credit/replay/requireme
 
 ### 세 데이터셋 결과 확인
 
-저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-interaction/README.md)
+저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-conditional-groups/README.md)
 
+    python3 research/experiments/2026-12-27-conditional-groups/verify.py
     python3 research/experiments/2026-12-27-interaction/verify.py
     python3 research/experiments/2026-12-27-three-tables/verify.py
 
@@ -148,7 +150,7 @@ python "$study/verify_results.py" --results "$study/replay/audit"
 | `D` | Credit 원본 엑셀 파일의 절대 경로 | 재현 시 지정 |
 | `F` | 보고서를 저장할 폴더 | `replay/output/` |
 
-## 주요 결과
+## 이전 Credit 단일 실험 결과
 
 **기존 분포 재현**　이전 Credit 실험에서 Adaptive DAG로 10,000행을 생성했습니다. 변수 쌍의 평균 분포 차이는 0.0463, 실측·합성 판별 AUC는 0.6386이었습니다. 합성표로 학습한 채무불이행 예측 모델은 실측 평가표에서 AUC 0.7692, F1 0.4628을 기록했습니다. [세 데이터셋의 방법별 비교표](research/experiments/2026-12-27-interaction/results/benchmark.csv)
 

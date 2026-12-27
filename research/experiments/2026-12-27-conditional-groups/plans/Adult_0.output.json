@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008948,
+  "plans": [
+    {
+      "triple": "married+private+farm",
+      "hypothesis_ko": "기혼자 중 민간 고용 농림어업 종사자는 자본이득 및 손실 발생이 매우 드물다.",
+      "risk_ko": "관찰된 0건은 표본 부족이나 특정 시기 편중 때문일 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "degree+self+manager",
+      "hypothesis_ko": "학사 이상 자영업 관리직 종사자는 자본이득과 손실 비율이 일반 인구보다 높다.",
+      "risk_ko": "높은 비율은 특정 고소득층에 편중되어 전체 대표성을 떨어뜨릴 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "school+married+gov",
+      "hypothesis_ko": "고졸 기혼 공공부문 종사자는 자본이득과 손실 비율이 중간 정도로 나타난다.",
+      "risk_ko": "공공부문 특성상 변동성이 적어 자본손실이 과소평가될 가능성이 있다.",
+      "first": "higher",
+      "second": "higher"
+    }
+  ]
+}

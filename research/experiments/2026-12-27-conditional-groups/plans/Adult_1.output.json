@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009132,
+  "plans": [
+    {
+      "triple": "college+never+tech",
+      "hypothesis_ko": "대학 일부 이수, 미혼, 기술 지원직 조합은 자본이득과 자본손실 발생률이 낮아 관찰되지 않음.",
+      "risk_ko": "관찰된 0건은 표본 크기 부족이나 특정 직종 내 비공개 소득 때문일 수 있음.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "never+sales+fixed",
+      "hypothesis_ko": "미혼, 판매직, 주 40시간 근무 조합은 자본이득과 손실 발생률이 낮아 관찰되지 않음.",
+      "risk_ko": "판매직 내 근무시간 변동성이나 비공식 노동이 데이터 누락을 초래했을 수 있음.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "degree+self+manager",
+      "hypothesis_ko": "학사 이상, 자영업, 관리직 조합은 자본이득과 손실 발생률이 훈련 데이터보다 높음.",
+      "risk_ko": "자영업 관리직 내 소득 변동성이나 자본 거래 빈도 차이가 예측 실패 원인일 수 있음.",
+      "first": "higher",
+      "second": "higher"
+    }
+  ]
+}

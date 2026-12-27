@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000914,
+  "plans": [
+    {
+      "triple": "divorce+office+fixed",
+      "hypothesis_ko": "이혼한 사무 지원직 주 40시간 근무자는 자본이득과 자본손실 발생률이 낮을 것이다.",
+      "risk_ko": "관찰된 교차가 0으로, 표본 부족이나 다른 변수 영향으로 실제 발생률이 다를 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "degree+self+manager",
+      "hypothesis_ko": "학사 이상 자영업 관리직은 자본이득과 자본손실 발생률이 높을 것이다.",
+      "risk_ko": "관찰된 발생률이 높지만, 자영업 특성이나 관리직 스트레스가 영향을 미칠 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "low+school+short",
+      "hypothesis_ko": "26세 이하 고졸 주 35시간 미만 근무자는 자본이득과 자본손실 발생률이 낮을 것이다.",
+      "risk_ko": "젊고 근무시간이 짧아 자본 거래 기회가 적어 발생률이 낮을 수 있으나, 경제적 상황 변화에 따라 달라질 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    }
+  ]
+}

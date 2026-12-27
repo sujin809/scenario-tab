@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000864,
+  "plans": [
+    {
+      "triple": "married+private+manager",
+      "hypothesis_ko": "기혼자 중 민간 고용 관리직은 자본이득과 손실 비율이 높을 것이다.",
+      "risk_ko": "관찰 수가 적고 기대치 대비 크게 낮아 우연일 수 있다.",
+      "first": "higher",
+      "second": "higher"
+    },
+    {
+      "triple": "low+married+sales",
+      "hypothesis_ko": "젊은 기혼 판매직은 자본이득과 손실 비율이 낮을 것이다.",
+      "risk_ko": "관찰 수가 적어 통계적 불안정성이 크다.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "school+married+service",
+      "hypothesis_ko": "고졸 기혼 기타 서비스직은 자본이득 비율은 높고 자본손실은 낮을 것이다.",
+      "risk_ko": "관찰 수가 기대치보다 적고 다른 조건과 상호작용 가능성 있다.",
+      "first": "higher",
+      "second": "lower"
+    }
+  ]
+}

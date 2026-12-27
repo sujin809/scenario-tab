@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0010768,
+  "plans": [
+    {
+      "triple": "idle6+full4+idle3",
+      "hypothesis_ko": "4월과 7월 미사용, 6월 전액 납부 조합은 8월 납부액 0 비율이 낮고 청구액 양수 비율도 낮아 보인다.",
+      "risk_ko": "관찰된 건수가 기대보다 훨씬 적고, 다른 시작 월에서 유사 패턴이 적어 일반화가 어려울 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "idle5+roll2+positive4",
+      "hypothesis_ko": "5월 미사용, 6월 청구액 양수, 8월 이월 조합은 8월 납부액 0 비율이 매우 낮고 청구액 양수 비율이 매우 높다.",
+      "risk_ko": "동일 패턴이 다른 시작 월에서 적게 관찰되어 시간적 일관성이 약할 수 있다.",
+      "first": "lower",
+      "second": "higher"
+    },
+    {
+      "triple": "roll6+full5+roll4",
+      "hypothesis_ko": "4월과 6월 이월, 5월 전액 납부 조합은 8월 납부액 0 비율이 낮고 청구액 양수 비율이 매우 높다.",
+      "risk_ko": "관찰 건수가 상대적으로 많지만, 일부 기간에 편중되어 있어 대표성이 제한될 수 있다.",
+      "first": "lower",
+      "second": "higher"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000922,
+  "plans": [
+    {
+      "triple": "Mar+new+noadmin",
+      "hypothesis_ko": "3월 신규 방문자 중 계정 페이지 미방문자는 체류시간과 종료율이 낮을 것이다.",
+      "risk_ko": "관찰수가 적어 통계적 신뢰도가 낮고, 3월 방문 특성이 다른 달과 다를 수 있다.",
+      "first": "lower",
+      "second": "lower"
+    },
+    {
+      "triple": "noinfo+noadmin+bounce",
+      "hypothesis_ko": "정보 페이지와 계정 페이지 모두 미방문하며 이탈률이 양수인 집단은 체류시간이 낮고 종료율은 높을 것이다.",
+      "risk_ko": "관찰값이 기대값보다 적어 데이터 부족 가능성, 다른 변수 영향 배제 어려움.",
+      "first": "lower",
+      "second": "higher"
+    },
+    {
+      "triple": "new+noadmin+few",
+      "hypothesis_ko": "신규 방문자 중 계정 페이지 미방문하며 상품 페이지 소수 열람자는 체류시간이 낮고 종료율은 높을 것이다.",
+      "risk_ko": "상품 페이지 열람 수가 적어 행동 패턴이 다양할 수 있고, 신규 방문자 특성 혼재 가능성.",
+      "first": "lower",
+      "second": "higher"
+    }
+  ]
+}

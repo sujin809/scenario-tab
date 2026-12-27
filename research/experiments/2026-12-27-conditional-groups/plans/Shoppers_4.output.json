@@ -1,0 +1,27 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008904,
+  "plans": [
+    {
+      "triple": "return+info+admin",
+      "hypothesis_ko": "재방문, 정보 페이지 방문, 계정 페이지 방문 조합은 독립적 메커니즘으로 인해 관찰되지 않음.",
+      "risk_ko": "예상과 달리 0 관찰이 데이터 부족이나 특정 시기 편향 때문일 수 있음.",
+      "first": "higher",
+      "second": "lower"
+    },
+    {
+      "triple": "new+noadmin+few",
+      "hypothesis_ko": "신규 방문, 계정 페이지 미방문, 상품 페이지 소수 열람 조합은 낮은 종료율과 높은 체류시간을 보임.",
+      "risk_ko": "관찰된 종료율이 높아 독립 가정이 실패했을 가능성 있음.",
+      "first": "lower",
+      "second": "higher"
+    },
+    {
+      "triple": "info+admin+deep",
+      "hypothesis_ko": "정보 페이지 방문, 계정 페이지 방문, 상품 페이지 다수 열람 조합은 높은 체류시간과 낮은 종료율을 특징으로 함.",
+      "risk_ko": "낮은 관찰 수가 실제 행동 다양성을 반영하지 못할 수 있음.",
+      "first": "higher",
+      "second": "lower"
+    }
+  ]
+}

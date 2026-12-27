@@ -4,6 +4,13 @@
 
 최신 결정부터 읽는다. 같은 날에는 가장 최근에 합의한 내용을 맨 위에 둔다. 각 실험의 결과가 어떤 주장까지 뒷받침하는지 기록한다.
 
+## 2026-12-27 · 드문 집단을 많이 만드는 효과와 새로운 관계 생성의 구분
+
+- **변경 이유**　직전 방법은 한 표의 일부만 바꿔 두 유형이 대부분 겹쳤다. Credit에서 첫 가설의 조건을 만족하는 실측도 없었다. [이번 실험](experiments/2026-12-27-conditional-groups/)에서는 두 학습 부분에서 모두 근거를 요구하고 Credit은 다른 월의 유사한 패턴도 확인했다. 가설마다 조건부 Adaptive DAG로 3천 행 전체를 따로 생성했다. 유형 정의와 검증용 분할은 유지했다.
+- **관찰**　[첫 제안](experiments/2026-12-27-conditional-groups/results/primary.csv) 중 학습에 없던 10개 모두 가린 실측과 기본 생성 표본에서 확인됐다. 전체 커버리지는 기본 8.61%, 직전 9.30%, 이번 16.45%다. 개선은 6/15에 그쳤고 두 Shoppers 사례의 기여가 컸다. [집단별 예측](experiments/2026-12-27-conditional-groups/results/utility_primary.csv)은 3/15에서 네 대조군을 앞섰으나 모두 기본 대비 차이의 95% 구간이 0을 포함했다.
+- **한계**　[동일 조건과 행 수](experiments/2026-12-27-conditional-groups/results/fair.csv)로 맞춘 10개에서 해당 실측 복원율은 기본 46.28%, 이번 46.18%다. 독자적 집단 발견과 예측 효용은 미입증이다. [평가용 405,000행](experiments/2026-12-27-conditional-groups/results/collisions.csv) 중 원본과 전 열이 일치한 11,947행이 있었다. [전달용](experiments/2026-12-27-conditional-groups/results/delivery.csv)은 평가 후 입력 중복까지 제거하고 재생성해 일치가 0이다. 가린 표가 필요한 처리를 채점에 반영하지 않았다.
+- **남은 질문**　같은 조건을 만족하는 기본 표본을 충분히 모았을 때도 강제하지 않은 변수의 관계를 독립 실측에 더 가깝게 만들 수 있는가? 저조한 Credit 복원을 개선하려면 학습 근거만으로 언제 제안을 보류해야 하는가?
+
 ## 2026-12-27 · 세 사건의 관계를 바꾼 제안과 명세
 
 - **요청과 결정**　기존 합성 방법과 비교할 때는 Adaptive DAG만 Ours로 남긴다. 이전 내부 변형과 기록은 보존한다. [비교표](experiments/2026-12-27-interaction/results/benchmark.csv) · [연구 규칙](../AGENTS.md)
