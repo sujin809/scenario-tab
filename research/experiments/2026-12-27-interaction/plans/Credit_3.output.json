@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009768,
+  "plans": [
+    {
+      "triple": "idle5+full4+idle3",
+      "situation_ko": "5월 미사용, 6월 전액 납부, 7월 미사용인 고객군",
+      "reason_ko": "5월과 7월 미사용은 많지만 6월 전액 납부와의 조합이 관찰되지 않아, 3개월 연속 특정 패턴의 미사용과 납부가 숨겨진 집단일 가능성 있음",
+      "forecast": "higher"
+    },
+    {
+      "triple": "idle4+full3+idle2",
+      "situation_ko": "6월 미사용, 7월 전액 납부, 8월 미사용인 고객군",
+      "reason_ko": "6월과 8월 미사용이 빈번하지만 7월 납부와 함께 나타나는 조합은 관찰되지 않아, 이 시기에 특정 행동 패턴을 보이는 소수 집단 존재 가능성 높음",
+      "forecast": "higher"
+    },
+    {
+      "triple": "idle6+full5+idle4",
+      "situation_ko": "4월 미사용, 5월 전액 납부, 6월 미사용인 고객군",
+      "reason_ko": "4월과 6월 미사용이 많고 5월 전액 납부와의 조합이 관찰되지 않아, 3개월 연속 행동 패턴 조합이 과소 관찰된 집단일 가능성 있음",
+      "forecast": "higher"
+    }
+  ]
+}

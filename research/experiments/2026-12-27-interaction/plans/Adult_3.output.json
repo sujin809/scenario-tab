@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008432,
+  "plans": [
+    {
+      "triple": "married+self+sales",
+      "situation_ko": "기혼자가 배우자와 함께 살면서 자영업 판매직에 종사하는 경우",
+      "reason_ko": "기혼, 자영업, 판매직 각 쌍의 빈도는 충분하지만 세 가지가 동시에 관찰되지 않아 이 조합이 과소관찰된 것으로 보임",
+      "forecast": "higher"
+    },
+    {
+      "triple": "degree+gov+office",
+      "situation_ko": "학사 이상 학력을 가진 공공부문 사무직 종사자",
+      "reason_ko": "학사 이상, 공공부문, 사무직 쌍 빈도가 높지만 세 가지가 동시에 관찰된 수가 기대치보다 적어 이 하위집단 탐색 필요",
+      "forecast": "higher"
+    },
+    {
+      "triple": "college+professional+overtime",
+      "situation_ko": "대학 일부 이수한 전문직 종사자가 주 40시간 초과 근무하는 경우",
+      "reason_ko": "대학 일부 이수, 전문직, 초과근무 쌍 빈도가 높으나 세 가지가 동시에 나타난 빈도는 기대보다 낮음",
+      "forecast": "higher"
+    }
+  ]
+}

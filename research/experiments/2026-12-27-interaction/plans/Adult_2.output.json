@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008536,
+  "plans": [
+    {
+      "triple": "married+private+manager",
+      "situation_ko": "기혼이며 민간 고용 관리직에 종사하는 소규모 집단",
+      "reason_ko": "기혼, 민간 고용, 관리직 각 쌍의 빈도는 높으나 세 조건이 동시에 나타나는 경우가 매우 적어 주목할 만함",
+      "forecast": "higher"
+    },
+    {
+      "triple": "school+married+service",
+      "situation_ko": "고졸 학력에 기혼이며 기타 서비스직에 종사하는 집단",
+      "reason_ko": "고졸과 기혼, 기혼과 서비스직 쌍은 빈번하지만 세 조건이 동시에 나타나는 빈도는 낮아 추가 탐색이 필요함",
+      "forecast": "higher"
+    },
+    {
+      "triple": "low+married+sales",
+      "situation_ko": "27세 이하 기혼자로 판매직에 종사하는 젊은 기혼자 집단",
+      "reason_ko": "젊음과 기혼, 기혼과 판매직 쌍은 존재하지만 세 조건 동시 관찰이 적어 잠재적 미관찰 하위집단 가능성 있음",
+      "forecast": "higher"
+    }
+  ]
+}

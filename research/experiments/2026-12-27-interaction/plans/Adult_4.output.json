@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009048,
+  "plans": [
+    {
+      "triple": "divorce+office+fixed",
+      "situation_ko": "이혼한 사람이 사무 지원직에서 주 40시간 근무하는 경우가 관찰되지 않음.",
+      "reason_ko": "이혼과 사무 지원직, 주 40시간 근무의 쌍(pair) 빈도는 충분하지만 세 가지가 동시에 나타나지 않아, 이 조합이 실제로 존재할 가능성을 탐색할 가치가 있음.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "college+divorce+sales",
+      "situation_ko": "대학 일부 이수한 이혼자가 판매직에 종사하는 경우가 관찰되지 않음.",
+      "reason_ko": "대학 일부 이수와 이혼, 판매직의 쌍 빈도가 존재하나 세 가지가 동시에 관찰되지 않아, 이 조합의 잠재적 존재 가능성을 검토할 만함.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "degree+self+manager",
+      "situation_ko": "학사 이상 학위 소지자가 자영업을 하면서 관리직인 경우가 관찰되었으나 기대치보다 적음.",
+      "reason_ko": "학사 이상, 자영업, 관리직의 쌍 빈도가 높아 이 세 가지 조건이 동시에 나타날 가능성이 있으므로, 이 조합의 실제 분포를 더 탐구할 필요가 있음.",
+      "forecast": "higher"
+    }
+  ]
+}

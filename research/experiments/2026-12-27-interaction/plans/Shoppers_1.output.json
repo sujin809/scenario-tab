@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008932,
+  "plans": [
+    {
+      "triple": "return+noinfo+admin",
+      "situation_ko": "재방문했지만 정보 페이지는 방문하지 않고 계정 페이지만 방문한 사용자 그룹입니다.",
+      "reason_ko": "재방문과 계정 페이지 방문은 빈번하지만 정보 페이지 미방문과의 조합이 관찰되지 않아, 세 조건의 결합 효과를 탐색할 가치가 있습니다.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "admin+typical+bounce",
+      "situation_ko": "계정 페이지를 방문하고 상품 페이지를 1개 열람했으며 이탈률이 양수인 방문자입니다.",
+      "reason_ko": "계정 방문과 상품 1개 열람, 이탈률 양수의 쌍 조합은 존재하지만 세 조건이 동시에 관찰되지 않아, 이 조합의 행동 특성을 살펴볼 필요가 있습니다.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "Mar+deep+high_exit",
+      "situation_ko": "3월에 방문하여 상품 페이지를 다수 열람하고 종료율이 높은 사용자 집단입니다.",
+      "reason_ko": "3월 방문, 다수 상품 열람, 높은 종료율의 쌍 조합은 있지만 세 조건이 동시에 관찰되지 않아, 이 시기와 행동 패턴의 상관성을 분석할 만합니다.",
+      "forecast": "higher"
+    }
+  ]
+}

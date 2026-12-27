@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008964,
+  "plans": [
+    {
+      "triple": "married+private+farm",
+      "situation_ko": "기혼자가 민간 고용 상태에서 농림어업에 종사하는 경우",
+      "reason_ko": "기혼, 민간 고용, 농림어업 각각의 쌍(pair) 빈도는 충분하지만 세 조건이 동시에 관찰된 경우가 없어, 이 조합이 과소관찰되었음을 시사함",
+      "forecast": "higher"
+    },
+    {
+      "triple": "low+college+craft",
+      "situation_ko": "26세 이하 대학 일부 이수자가 기능직에 종사하는 경우",
+      "reason_ko": "젊은 연령, 대학 일부 이수, 기능직 각각의 쌍 빈도가 존재하나 세 조건이 동시에 관찰된 경우가 적어, 이 하위집단이 과소관찰되었을 가능성이 높음",
+      "forecast": "higher"
+    },
+    {
+      "triple": "married+machine+fixed",
+      "situation_ko": "기혼자가 기계 조작직에 고용되어 주 40시간 근무하는 경우",
+      "reason_ko": "기혼, 기계 조작직, 주 40시간 근무 각각의 쌍 빈도는 있으나 세 조건이 동시에 나타난 빈도가 낮아, 이 조합의 하위집단 탐색이 필요함",
+      "forecast": "higher"
+    }
+  ]
+}

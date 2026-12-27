@@ -23,7 +23,7 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 3. **시나리오 명세** — 가설을 생성기가 조정할 확률과 보존할 관계로 옮깁니다. 위 사례에서는 사용률이 높은 상태가 이어질 확률을 높이고 한도·청구액·납부액의 일관성을 유지합니다. 예측 대상인 미래 연체 여부는 고정하지 않습니다.
 4. **Adaptive DAG를 이용한 생성** — 변수 간 의존 관계를 방향성 비순환 그래프(DAG)로 표현합니다. 각 변수의 값을 앞서 생성한 변수에 따라 순서대로 뽑고, 명세가 지정한 조건부 분포를 조정해 다양한 행을 만듭니다.
 
-**현재 구현 범위**　이전 Credit 실험에서는 미리 만든 후보의 추출 확률을 조정했습니다. 이번에는 각 학습표에서 GPT가 제안한 두 조건을 Adaptive DAG의 노드 확률에 직접 반영하고, 나머지 변수를 이어서 생성했습니다. [방법과 수식](research/METHOD.md) · [시나리오 명세 양식](research/SCENARIO_TEMPLATE.md)
+**현재 구현 범위**　학습표에서 두 조건씩은 함께 나타나지만 세 조건을 동시에 만족하는 수가 예상보다 적은 경우를 찾습니다. GPT가 집단 가설과 추가 행동을 제안합니다. 기본 Adaptive DAG 합성표에서 각 조건과 조건 쌍의 빈도를 유지하며 세 번째 행동을 바꾸고 영향을 받은 변수를 다시 생성합니다. 조건을 충족한 행이 실제로 가린 집단을 얼마나 복원하는지도 따로 확인합니다. [방법과 수식](research/METHOD.md) · [시나리오 명세 양식](research/SCENARIO_TEMPLATE.md)
 
 ## 시나리오 유형
 
@@ -46,17 +46,21 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
-[12쪽 보고서](research/experiments/2026-12-27-three-tables/SJDS_results.pdf) · [결과표](research/experiments/2026-12-27-three-tables/SJDS_tables.xlsx) · [집단별 UMAP과 재현 절차](research/experiments/2026-12-27-three-tables/)
+[16쪽 보고서](research/experiments/2026-12-27-interaction/SJDS_results.pdf) · [12개 시트 결과표](research/experiments/2026-12-27-interaction/SJDS_tables.xlsx) · [UMAP과 재현 절차](research/experiments/2026-12-27-interaction/) · [이전 실험](research/experiments/2026-12-27-three-tables/)
 
-기존 분포 재현 실험에서 Adaptive DAG는 세 데이터셋 모두 보관된 비교 방법 중 Pairwise TVD가 가장 낮았습니다. 집단을 하나씩 가린 15개 분할에서 사전에 추천한 첫 번째 가설의 조건 충족률은 모두 증가했습니다. 가린 집단을 더 넓게 복원한 경우는 3개였습니다.
+**기존 분포 재현**　[방법별 비교표](research/experiments/2026-12-27-interaction/results/benchmark.csv)의 Ours는 Adaptive DAG입니다. 기존 CTGAN, TVAE, TabDDPM과의 비교 측정값을 재사용했습니다. 세 표에서 Ours의 Pairwise TVD가 가장 낮았습니다.
 
-| 데이터셋 | Type 1 커버리지 | Type 2 사전 1순위 커버리지 | Type 1 정밀도 | Type 2 사전 1순위 정밀도 |
-|---|---:|---:|---:|---:|
-| Adult | 9.68% | 8.07% | 5.03% | 4.88% |
-| Credit | 7.01% | 7.65% | 2.89% | 2.54% |
-| Shoppers | 9.15% | 6.60% | 2.11% | 1.40% |
+**새 집단 생성**　각 표에서 한 집단씩 가린 뒤 학습표별로 GPT가 제안한 세 가설 중 사전 1순위를 검증했습니다. 가린 실측 전체의 커버리지가 기본 합성보다 오른 분할은 이전 3개에서 이번 11개로 늘었습니다.
 
-각 표의 다섯 집단을 같은 비중으로 평균했습니다. 집단별 예측에서 사전 1순위가 상위 100명의 실제 해당자를 세 비교군보다 많이 찾은 경우는 15개 중 한 개였습니다. 차이는 한 명이었고 재표집 구간은 0을 포함했습니다. 현재 결과로 새로운 집단의 자율 발견과 일관된 예측 이득을 주장하기 어렵습니다.
+| 데이터셋 | Type 1 커버리지 | 이전 Type 2 커버리지 | 이번 Type 2 커버리지 | Type 1 정밀도 | 이번 Type 2 정밀도 |
+|---|---:|---:|---:|---:|---:|
+| Adult | 9.68% | 8.07% | 10.17% | 5.03% | 5.30% |
+| Credit | 7.01% | 7.65% | 7.31% | 2.89% | 3.11% |
+| Shoppers | 9.15% | 6.60% | 10.42% | 2.11% | 2.32% |
+
+학습표에 없던 조건을 제안한 13개 분할 중 8개에서는 가린 실측에 같은 조건을 만족하는 행이 있었습니다. 그중 7개에서 같은 조건의 실측을 더 넓게 복원했습니다. 이 8가지 조건은 기본 생성기에서도 세 번 중 한 번 이상 나타났습니다. Credit의 다섯 첫 제안은 가린 실측에서도 관찰되지 않았습니다. **새로운 집단의 발견을 입증하기에는 근거가 부족합니다.**
+
+**예측 효용**　집단별 과제에서 사전 1순위가 세 기본 비교군을 모두 앞선 경우는 15개 중 2개였습니다. 예측 상위 100명에서 한 명씩 차이가 났고 두 경우 모두 기본 합성 대비 95% 구간에 0이 포함됐습니다.
 
 ## 저장소 구조
 
@@ -108,8 +112,9 @@ python -m pip install -r research/experiments/2026-12-27-credit/replay/requireme
 
 ### 세 데이터셋 결과 확인
 
-저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-three-tables/README.md)
+저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-interaction/README.md)
 
+    python3 research/experiments/2026-12-27-interaction/verify.py
     python3 research/experiments/2026-12-27-three-tables/verify.py
 
 ### 이전 Credit 결과 확인
@@ -145,7 +150,7 @@ python "$study/verify_results.py" --results "$study/replay/audit"
 
 ## 주요 결과
 
-**기존 분포 재현**　이전 Credit 실험에서 Adaptive DAG로 10,000행을 생성했습니다. 변수 쌍의 평균 분포 차이는 0.0463, 실측·합성 판별 AUC는 0.6386이었습니다. 합성표로 학습한 채무불이행 예측 모델은 실측 평가표에서 AUC 0.7692, F1 0.4628을 기록했습니다. [세 데이터셋의 방법별 비교표](sjds_dag/results/benchmark.csv)
+**기존 분포 재현**　이전 Credit 실험에서 Adaptive DAG로 10,000행을 생성했습니다. 변수 쌍의 평균 분포 차이는 0.0463, 실측·합성 판별 AUC는 0.6386이었습니다. 합성표로 학습한 채무불이행 예측 모델은 실측 평가표에서 AUC 0.7692, F1 0.4628을 기록했습니다. [세 데이터셋의 방법별 비교표](research/experiments/2026-12-27-interaction/results/benchmark.csv)
 
 **가린 집단 복원**　각 학습표에서 GPT-4.1-mini가 시나리오 다섯 개를 제안했습니다. 아래 수치는 각 군집에서 세 번의 생성 결과를 평균한 뒤 다섯 군집에 같은 가중치를 준 값입니다.
 

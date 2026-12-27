@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008556,
+  "plans": [
+    {
+      "triple": "return+typical+bounce",
+      "situation_ko": "재방문 고객이 상품을 1개만 열람하고 이탈하는 경우",
+      "reason_ko": "재방문과 상품 1개 열람은 빈번하지만 이탈률 양수는 상대적으로 적어, 이 조합이 과소관찰된 가능성이 있음",
+      "forecast": "higher"
+    },
+    {
+      "triple": "admin+typical+bounce",
+      "situation_ko": "계정 페이지 방문 후 상품 1개 열람하고 이탈하는 신규 사용자가 적음",
+      "reason_ko": "계정 방문과 상품 1개 열람은 관찰되나 이탈률 양수가 적어, 이 조합이 덜 관찰된 하위집단임을 시사",
+      "forecast": "higher"
+    },
+    {
+      "triple": "Mar+new+high_exit",
+      "situation_ko": "3월에 신규 방문하고 종료율이 높은 사용자가 적음",
+      "reason_ko": "3월 신규 방문과 종료율 상위 구간은 관찰되나 이 조합이 적어, 계절적 요인과 신규 방문자의 높은 종료율 조합 탐색 가치 있음",
+      "forecast": "higher"
+    }
+  ]
+}

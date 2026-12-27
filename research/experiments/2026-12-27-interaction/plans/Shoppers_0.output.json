@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000886,
+  "plans": [
+    {
+      "triple": "info+typical+bounce",
+      "situation_ko": "정보 페이지를 방문하고 상품 페이지를 한 개만 열람한 후 이탈하는 사용자가 존재할 수 있습니다.",
+      "reason_ko": "이 조합은 관측값이 0이지만 기대값이 10 이상으로, 쌍(pair) 빈도 기반으로는 충분히 발생할 가능성이 있어 탐색할 가치가 있습니다.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "Nov+deep+high_exit",
+      "situation_ko": "11월에 방문하여 상품 페이지를 많이 열람하고 종료율이 높은 사용자가 있을 수 있습니다.",
+      "reason_ko": "관측값은 적지만 기대값 대비 차이가 크고, 세 쌍의 빈도 모두 의미 있게 나타나 반복적으로 관찰되어 신뢰할 만합니다.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "new+noadmin+few",
+      "situation_ko": "신규 방문자가 계정 페이지를 방문하지 않고 상품 페이지를 소수 열람하는 경우가 있을 수 있습니다.",
+      "reason_ko": "관측값과 기대값 간 차이가 크고, 쌍 빈도도 충분히 뒷받침하여 현실적인 사용자 행동 패턴으로 보입니다.",
+      "forecast": "higher"
+    }
+  ]
+}

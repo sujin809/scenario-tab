@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008476,
+  "plans": [
+    {
+      "triple": "info+noadmin+deep",
+      "situation_ko": "정보 페이지는 방문하지만 계정 페이지는 방문하지 않고, 상품 페이지를 많이 보는 고객층입니다.",
+      "reason_ko": "정보 페이지 방문과 상품 페이지 다수 열람은 각각 충분히 관찰되었고, 계정 페이지 미방문과도 쌍으로 자주 나타나므로 이 조합의 잠재적 존재 가능성이 높습니다.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "Mar+deep+high_exit",
+      "situation_ko": "3월에 방문하여 상품 페이지를 많이 보고, 종료율이 높은 고객 그룹입니다.",
+      "reason_ko": "3월 방문과 상품 페이지 다수 열람, 종료율 상위 구간 쌍들이 각각 관찰되어 이 세 조건의 결합 가능성이 충분히 있습니다.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "Dec+weekend+info",
+      "situation_ko": "12월 주말에 방문하여 정보 페이지를 방문하는 고객층입니다.",
+      "reason_ko": "12월 방문과 주말 방문, 정보 페이지 방문 쌍들이 각각 관찰되어 이 조합이 존재할 가능성이 높습니다.",
+      "forecast": "higher"
+    }
+  ]
+}

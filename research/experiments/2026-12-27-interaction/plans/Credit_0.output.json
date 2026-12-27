@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009476,
+  "plans": [
+    {
+      "triple": "late6+roll5+late4",
+      "situation_ko": "4월과 5월에 연체 및 이월이 있으나 6월 연체는 관찰되지 않은 고객군",
+      "reason_ko": "4월 연체와 5월 이월 빈도는 높으나 6월 연체가 전혀 관찰되지 않아 세 번째 행동이 독립적이지 않을 가능성이 높음",
+      "forecast": "higher"
+    },
+    {
+      "triple": "late4+roll3+late2",
+      "situation_ko": "6월과 7월에 연체 및 이월이 있으나 8월 연체는 관찰되지 않은 고객군",
+      "reason_ko": "6월 연체와 7월 이월 빈도는 높으나 8월 연체가 전혀 관찰되지 않아 세 번째 행동의 결합 효과를 탐색할 가치가 있음",
+      "forecast": "higher"
+    },
+    {
+      "triple": "full5+late4+full2",
+      "situation_ko": "5월과 8월에 전액 납부가 있으나 6월 연체가 관찰되지 않은 고객군",
+      "reason_ko": "5월과 8월 전액 납부 빈도는 있으나 6월 연체가 전혀 관찰되지 않아 비정상적 결합 가능성을 시사함",
+      "forecast": "higher"
+    }
+  ]
+}

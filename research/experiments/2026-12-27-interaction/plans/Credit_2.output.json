@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009412,
+  "plans": [
+    {
+      "triple": "late6+roll5+late4",
+      "situation_ko": "6월과 5월에 연체와 이월이 발생했으나 4월에도 연체가 함께 나타나는 경우가 관찰되지 않음.",
+      "reason_ko": "3개월 연속 연체 및 이월 조합의 쌍 빈도가 높아 이 조합의 발생 가능성을 탐색할 가치가 있음.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "late4+roll3+late2",
+      "situation_ko": "7월과 8월에 연체와 이월이 발생했으나 6월에도 연체가 함께 나타나는 경우가 관찰되지 않음.",
+      "reason_ko": "연속된 3개월 연체 및 이월 쌍 빈도가 높아 이 세 달 조합의 발생 가능성을 탐색할 만함.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "idle6+full4+idle3",
+      "situation_ko": "6월에 전액 납부가 있으면서 4월과 7월에는 미사용 상태가 동시에 나타나는 경우가 관찰되지 않음.",
+      "reason_ko": "미사용과 전액 납부 쌍 빈도가 적지 않고 다른 기간에도 비슷한 패턴이 있어 실제 존재 가능성이 있음.",
+      "forecast": "higher"
+    }
+  ]
+}

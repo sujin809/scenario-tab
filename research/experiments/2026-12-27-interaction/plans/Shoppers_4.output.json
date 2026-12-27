@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008548,
+  "plans": [
+    {
+      "triple": "return+info+admin",
+      "situation_ko": "재방문한 사용자가 정보 페이지와 계정 페이지를 모두 방문하는 경우가 관찰되지 않음.",
+      "reason_ko": "정보 페이지 방문과 계정 페이지 방문의 쌍 빈도는 높으나, 재방문과 결합된 경우가 전혀 없어 이 조합의 잠재적 패턴 탐색이 필요함.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "info+admin+bounce",
+      "situation_ko": "정보 페이지와 계정 페이지 방문 후 이탈률이 높은 사용자 그룹이 상대적으로 적음.",
+      "reason_ko": "정보-계정 방문과 이탈률 쌍 빈도가 높아 이 조합에서 이탈률이 더 높거나 낮을 가능성 탐색 가치 있음.",
+      "forecast": "higher"
+    },
+    {
+      "triple": "Nov+deep+high_exit",
+      "situation_ko": "11월에 다수 상품 페이지를 열람하고 종료율이 높은 사용자는 적게 관찰됨.",
+      "reason_ko": "11월 방문과 다수 열람, 종료율 쌍 빈도가 일정 수준 있어 이 조합에서 종료율이 실제로 더 높을지 탐색 필요.",
+      "forecast": "higher"
+    }
+  ]
+}
