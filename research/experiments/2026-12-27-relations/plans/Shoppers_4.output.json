@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011432,
+  "plans": [
+    {
+      "triple": "return+info+admin",
+      "model_pair": "time/exit",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "재방문, 정보 페이지 방문, 계정 페이지 방문이 동시에 관찰되지 않는 현상은 상품 체류 시간과 종료율 간의 관계에서 차이가 더 커질 것으로 예상됩니다.",
+      "rationale_ko": "재방문과 정보 및 계정 페이지 방문이 모두 없을 때, 상품 체류 시간과 종료율 간 차이가 전체보다 더 커져, 이 조합이 적은 상황에서 시간과 종료율 관계의 불균형이 심화될 가능성이 있습니다."
+    },
+    {
+      "triple": "info+admin+bounce",
+      "model_pair": "back/time",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "정보 페이지 방문, 계정 페이지 방문, 이탈률 양수 조합에서는 재방문과 상품 체류 시간 관계의 차이가 더 커질 것으로 봅니다.",
+      "rationale_ko": "이 조합에서 재방문과 체류 시간 간 차이가 전체보다 커, 정보와 계정 페이지 방문이 이탈률과 함께 있을 때 재방문 행동과 체류 시간의 관계가 더 뚜렷해질 수 있습니다."
+    },
+    {
+      "triple": "new+noadmin+few",
+      "model_pair": "info/exit",
+      "model_change": "lower",
+      "test_change": "higher",
+      "hypothesis_ko": "신규 방문, 계정 페이지 미방문, 상품 페이지 소수 열람 조합에서는 정보 페이지 방문과 종료율 간 차이가 감소할 것으로 예상합니다.",
+      "rationale_ko": "이 조합에서 정보 페이지 방문과 종료율 간 차이가 전체보다 작아, 신규 방문자가 계정 페이지를 방문하지 않고 적은 페이지를 볼 때 정보 페이지 방문과 종료율 관계가 약해질 가능성이 있습니다."
+    }
+  ]
+}

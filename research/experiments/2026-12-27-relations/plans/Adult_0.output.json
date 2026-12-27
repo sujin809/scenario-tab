@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011504,
+  "plans": [
+    {
+      "triple": "married+private+farm",
+      "model_pair": "edu/work",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "한국에서는 기혼자가 민간 고용 농림어업에 종사하는 경우가 드물어 관찰값이 0으로 나타났지만, 교육 수준과 노동 시간 관계에서는 긍정적 영향이 예상된다.",
+      "rationale_ko": "교육 수준이 높은 집단에서 민간 고용과 노동 시간의 상관관계가 강하게 나타나며, 이로 인해 전체 집단보다 교육과 노동 간 차이가 더 커질 것으로 예상한다. 반면, 가족과 나이 관계는 약화될 것이다."
+    },
+    {
+      "triple": "school+married+gov",
+      "model_pair": "job/work",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "한국에서 고졸 기혼자가 공공부문에 종사하는 경우가 적지만, 직업과 노동 시간 관계에서는 강한 양의 차이가 나타난다.",
+      "rationale_ko": "공공부문 종사자의 직업과 노동 시간 간 차이가 뚜렷하여 전체보다 더 큰 차이가 예상되며, 나이와 가족 관계는 상대적으로 약화될 것이다."
+    },
+    {
+      "triple": "degree+self+manager",
+      "model_pair": "work/gain",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "한국에서 학사 이상 자영업 관리직은 자본 이득과 노동 시간 간 관계가 강해 전체보다 차이가 더 커질 것이다.",
+      "rationale_ko": "자영업 관리직은 자본 이득과 노동 시간의 긍정적 상관관계가 강해 전체 집단보다 더 높은 차이를 보일 것으로 예상하며, 나이와 가족 관계는 감소할 것이다."
+    }
+  ]
+}

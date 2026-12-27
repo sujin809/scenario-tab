@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.001156,
+  "plans": [
+    {
+      "triple": "divorce+office+fixed",
+      "model_pair": "age/gain",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "이혼, 사무 지원직, 주 40시간 근무 조합은 자본 이득과 연령의 상호작용에서 자본 이득 비율이 더 높을 것으로 예상된다.",
+      "rationale_ko": "이 조합은 관찰되지 않았으나, 연령과 자본 이득 간 차이가 크고, 두 이벤트가 동시에 만족되는 집단에서 자본 이득 비율이 더 높아 이 조합에서 자본 이득 관련 차이가 더 커질 가능성이 있다."
+    },
+    {
+      "triple": "college+divorce+sales",
+      "model_pair": "age/family",
+      "model_change": "lower",
+      "test_change": "higher",
+      "hypothesis_ko": "대학 일부 이수, 이혼, 판매직 조합은 연령과 가족 동거 여부 간 차이가 더 낮을 것으로 예상된다.",
+      "rationale_ko": "이 조합은 관찰되지 않았으며, 연령과 가족 동거 간 차이가 전체적으로 크지만, 두 이벤트 만족 집단에서는 차이가 더 감소하여 이 조합에서는 차이가 더 낮아질 가능성이 있다."
+    },
+    {
+      "triple": "degree+self+manager",
+      "model_pair": "work/gain",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "학사 이상, 자영업, 관리직 조합은 주 40시간 이상 근무와 자본 이득 간 차이가 더 커질 것으로 예상된다.",
+      "rationale_ko": "이 조합은 관찰 수가 적고, 주 40시간 이상 근무와 자본 이득 간 차이가 전체적으로 양의 값을 가지며, 두 이벤트 만족 집단에서는 차이가 더 커져 이 조합에서 차이가 증가할 가능성이 있다."
+    }
+  ]
+}

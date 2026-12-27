@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0012104,
+  "plans": [
+    {
+      "triple": "return+typical+bounce",
+      "model_pair": "admin/info",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "재방문하면서 상품 페이지를 1개만 열람하고 이탈률이 양수인 경우, 계정 페이지 방문과 정보 페이지 방문 간 차이가 더 뚜렷할 것이다.",
+      "rationale_ko": "이 조건에서 admin/info의 D값은 전체 17.13에서 부분집단 -36.48로 크게 감소하나, 모델링에서는 더 높은 차이를 보일 것으로 예측하여, 한국 쇼핑객은 재방문 시 정보와 계정 페이지 방문 간 상관관계가 더 강하게 나타날 가능성이 있다."
+    },
+    {
+      "triple": "noinfo+noadmin+bounce",
+      "model_pair": "back/time",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "정보 페이지와 계정 페이지를 방문하지 않고 이탈률이 양수인 경우, 재방문과 상품 체류 시간 간 차이가 더 커질 것이다.",
+      "rationale_ko": "전체 D값 24.39에서 부분집단 15.76으로 감소하지만, 모델에서는 더 높은 차이를 예측하여, 한국에서는 이탈률이 높은 비회원 방문자가 재방문과 체류 시간 행동에서 더 뚜렷한 차이를 보일 수 있다."
+    },
+    {
+      "triple": "new+noadmin+few",
+      "model_pair": "info/time",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "신규 방문자이면서 계정 페이지를 방문하지 않고 상품 페이지를 적게 본 경우, 정보 페이지 방문과 체류 시간 간 차이가 더 커질 것이다.",
+      "rationale_ko": "전체 D값 33.87에서 부분집단 7.43으로 감소하지만, 모델에서는 더 높은 차이를 예측하여, 한국 신규 방문자는 정보 페이지 방문 시 체류 시간 차이가 더 뚜렷하게 나타날 가능성이 있다."
+    }
+  ]
+}

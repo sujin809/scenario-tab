@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011664,
+  "plans": [
+    {
+      "triple": "info+noadmin+deep",
+      "model_pair": "bounce/exit",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "한국에서는 정보 페이지를 방문하고 계정 페이지를 방문하지 않으며 상품 페이지를 많이 보는 사용자가 이탈률과 종료율이 더 높을 것이다.",
+      "rationale_ko": "이 조합은 관찰값이 없고 기대값이 존재하며, bounce/exit 관계에서 전체 및 부분 집단에서 차이가 크고 양수이므로, 두 이벤트가 모두 참일 때 이탈과 종료가 더 자주 발생할 것으로 예상된다."
+    },
+    {
+      "triple": "admin+few+bounce",
+      "model_pair": "time/exit",
+      "model_change": "lower",
+      "test_change": "lower",
+      "hypothesis_ko": "한국에서는 계정 페이지를 방문하고 상품 페이지를 적게 보며 이탈하는 사용자가 상품 체류 시간과 종료율 간 차이가 더 작을 것이다.",
+      "rationale_ko": "time/exit 관계에서 전체 및 부분 집단 차이가 음수로 크고, 이 조합은 관찰값이 기대값보다 적어, 이탈하는 그룹에서 체류 시간과 종료율의 차이가 낮아질 것으로 예측된다."
+    },
+    {
+      "triple": "Dec+weekend+deep",
+      "model_pair": "adminTime/infoTime",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "한국에서는 12월 주말에 방문하고 상품 페이지를 많이 보는 사용자가 계정 페이지 체류 시간과 정보 페이지 체류 시간 간 차이가 더 클 것이다.",
+      "rationale_ko": "adminTime/infoTime 관계에서 전체 및 부분 집단 차이가 양수이며, 이 조합은 관찰값이 기대값보다 적지만 두 시간 변수 간 차이가 커서, 해당 그룹에서 두 체류 시간 간 차이가 더 커질 것으로 예상된다."
+    }
+  ]
+}

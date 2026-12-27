@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011388,
+  "plans": [
+    {
+      "triple": "married+private+manager",
+      "model_pair": "edu/work",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "한국에서는 기혼자이면서 민간 고용에 종사하는 관리직이 학력과 주당 근무시간 관계에서 더 강한 상관성을 보일 것이다.",
+      "rationale_ko": "기혼+민간+관리직 집단은 학사 이상과 주 40시간 초과 근무 간 차이가 전체보다 크고, 가족과 나이 관련 차이는 더 작아 해당 집단에서 학력과 근무시간 관계가 더 두드러질 것으로 예상된다."
+    },
+    {
+      "triple": "high+never+short",
+      "model_pair": "job/loss",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "한국에서 48세 이상 미혼이며 주 35시간 미만 근무자는 자본 손실과 직업 유형 간 차이가 전체보다 클 것이다.",
+      "rationale_ko": "이 집단은 자본 손실과 직업 간 차이가 전체보다 크고, 학력과 가족 관계 차이는 더 작아 자본 손실과 직업 관계가 더 강할 것으로 본다."
+    },
+    {
+      "triple": "low+married+sales",
+      "model_pair": "private/work",
+      "model_change": "lower",
+      "test_change": "higher",
+      "hypothesis_ko": "한국에서 27세 이하 기혼자 판매직은 민간 고용과 주당 근무시간 관계에서 전체보다 차이가 작을 것이다.",
+      "rationale_ko": "이 집단은 민간 고용과 근무시간 차이가 전체보다 작고, 학력과 가족 관계 차이는 더 크므로 민간 고용과 근무시간 관계가 약해질 것으로 예상된다."
+    }
+  ]
+}

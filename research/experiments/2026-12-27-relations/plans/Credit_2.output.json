@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.001302,
+  "plans": [
+    {
+      "triple": "full4+idle3+zero5",
+      "model_pair": "amount3/amount2",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "6월 전액 납부와 7월 미사용, 5월 청구액 0 조합은 8월 납부액 2000 초과 비율을 더 높일 것이다.",
+      "rationale_ko": "6월 전액 납부와 7월 미사용은 8월 납부액 증가와 관련된 긍정적 신호이며, 5월 청구액 0은 신용 사용 패턴의 변화를 나타내어 8월 납부액 증가에 영향을 줄 수 있다."
+    },
+    {
+      "triple": "idle5+idle2+zero4",
+      "model_pair": "amount5/amount4",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "5월 미사용, 8월 미사용, 6월 청구액 0 조합은 5월 납부액 2000 초과 비율을 더 높일 것이다.",
+      "rationale_ko": "5월과 8월 미사용은 신용 사용 감소를 의미하지만, 6월 청구액 0은 일시적 청구액 부재로 5월 납부액 증가 가능성을 높일 수 있다."
+    },
+    {
+      "triple": "roll6+roll3+zero3",
+      "model_pair": "amount5/amount4",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "4월 이월, 7월 이월, 7월 청구액 0 조합은 5월 납부액 2000 초과 비율을 더 높일 것이다.",
+      "rationale_ko": "4월과 7월 이월은 신용 잔액 누적을 의미하며, 7월 청구액 0은 일시적 청구액 부재로 5월 납부액 증가와 연관될 수 있다."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011332,
+  "plans": [
+    {
+      "triple": "married+self+sales",
+      "model_pair": "edu/work",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "기혼이며 자영업에 종사하는 판매직 인구는 학력과 주당 근무시간 관계에서 특이한 패턴을 보일 것이다.",
+      "rationale_ko": "이 집단은 관찰 빈도가 0으로 매우 드물며, 학력과 근무시간 간 차이가 전체보다 더 크게 나타나 학력과 근무시간 관계에서 더 높은 차이를 보일 것으로 예상한다. 반면 가족구성 관련 차이는 낮을 것이다."
+    },
+    {
+      "triple": "high+never+short",
+      "model_pair": "job/gain",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "47세 이상 미혼이며 주 35시간 미만 근무하는 인구는 관리·전문직과 자본 이득 관계에서 더 강한 차이를 보일 것이다.",
+      "rationale_ko": "이 그룹은 관리·전문직과 자본 이득 간 차이가 전체보다 높아 해당 관계에서 더 높은 차이를 보일 것으로 예측되나, 교육과 가족 관계에서는 차이가 낮을 것이다."
+    },
+    {
+      "triple": "low+school+short",
+      "model_pair": "family/job",
+      "model_change": "lower",
+      "test_change": "higher",
+      "hypothesis_ko": "27세 이하 고졸이며 주 35시간 미만 근무하는 인구는 가족과 직업 관계에서 차이가 줄어들 것이다.",
+      "rationale_ko": "이 집단은 가족과 직업 간 차이가 전체보다 낮아 해당 관계에서 차이가 감소할 것으로 예상되며, 민간 고용과 자본 손실 관계에서는 차이가 증가할 가능성이 있다."
+    }
+  ]
+}

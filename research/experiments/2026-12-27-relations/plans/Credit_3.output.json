@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0012724,
+  "plans": [
+    {
+      "triple": "idle6+roll2+positive5",
+      "model_pair": "paid5/paid4",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "4월 미사용과 8월 이월이 있으면서 5월 청구액이 양수인 경우, 5월과 4월 납부액 양수 비율 차이가 더 커질 것이다.",
+      "rationale_ko": "해당 집단은 5월 청구액 양수가 관찰되었고, 4월 미사용과 8월 이월이 있어 5월 납부 양수 비율 차이가 전체보다 더 높아질 가능성이 있다."
+    },
+    {
+      "triple": "idle4+roll2+positive3",
+      "model_pair": "paid5/paid4",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "6월 미사용, 8월 이월, 7월 청구액 양수 조합에서는 5월과 4월 납부액 양수 비율 차이가 전체보다 증가할 것이다.",
+      "rationale_ko": "7월 청구액 양수와 6월 미사용이 결합되어 5월과 4월 납부 양수 차이가 더 뚜렷해질 것으로 예상된다."
+    },
+    {
+      "triple": "idle5+full3+idle2",
+      "model_pair": "above3/amount2",
+      "model_change": "higher",
+      "test_change": "lower",
+      "hypothesis_ko": "5월 미사용, 7월 전액 납부, 8월 미사용 조합에서는 7월 청구액과 8월 납부액 초과 비율 차이가 전체보다 커질 것이다.",
+      "rationale_ko": "7월 전액 납부가 포함되어 7월 청구액과 8월 납부액 초과 차이가 더욱 명확해질 가능성이 있다."
+    }
+  ]
+}

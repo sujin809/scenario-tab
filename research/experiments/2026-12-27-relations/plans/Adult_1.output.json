@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.001102,
+  "plans": [
+    {
+      "triple": "college+never+tech",
+      "model_pair": "age/family",
+      "model_change": "lower",
+      "test_change": "lower",
+      "hypothesis_ko": "대학 일부 이수자 중 미혼이며 기술 지원직에 종사하지 않는 집단은 나이가 많고 부모와 함께 사는 비율이 낮을 것이다.",
+      "rationale_ko": "기술 지원직 미종사와 미혼 상태는 나이와 가족 동거 여부에 부정적 영향을 미쳐, 해당 집단에서 나이 많음과 부모와 거주 비율이 더 낮을 것으로 예상된다."
+    },
+    {
+      "triple": "never+sales+fixed",
+      "model_pair": "age/private",
+      "model_change": "lower",
+      "test_change": "lower",
+      "hypothesis_ko": "미혼이며 판매직이고 주 40시간 근무하지 않는 집단은 민간 고용 비율이 낮고 나이가 적을 것이다.",
+      "rationale_ko": "판매직 미종사와 미혼 상태는 민간 고용과 나이 분포에 부정적 영향을 미쳐, 해당 집단에서 민간 고용 비율과 나이가 더 낮을 것으로 예상된다."
+    },
+    {
+      "triple": "degree+self+manager",
+      "model_pair": "work/gain",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "학사 이상이며 자영업자이고 관리직인 집단은 주 40시간 초과 근무와 자본 이득 보유 비율이 높을 것이다.",
+      "rationale_ko": "관리직과 자영업은 근무 시간과 자본 이득에 긍정적 영향을 미쳐, 해당 집단에서 주 40시간 초과 근무와 자본 이득 보유 비율이 더 높을 것으로 예상된다."
+    }
+  ]
+}

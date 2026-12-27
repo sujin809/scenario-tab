@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0012292,
+  "plans": [
+    {
+      "triple": "info+typical+bounce",
+      "model_pair": "admin/time",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "한국에서는 정보 페이지 방문과 상품 페이지 1개 열람, 이탈률 양수 조합이 매우 드물어, 이 조합에 해당하는 사용자는 계정 페이지 방문과 체류 시간이 상대적으로 더 높을 것이다.",
+      "rationale_ko": "관찰된 0건과 기대 10.41건의 큰 차이로 이 조합은 희귀하며, admin/time 관계에서 D가 26.04로 양수이므로, 이 조합에서는 admin 방문 시 체류 시간이 더 길어질 가능성이 있다."
+    },
+    {
+      "triple": "return+noadmin+nobounce",
+      "model_pair": "pages/adminTime",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "한국에서는 재방문하면서 계정 페이지 미방문, 이탈률 0인 경우가 기대보다 적어, 이 사용자들은 상품 페이지 수와 계정 페이지 체류 시간의 관계가 더 강할 것이다.",
+      "rationale_ko": "관찰 116건이 기대 183.27건보다 적고, pages/adminTime 관계 D가 27.06으로 양수이므로, 이 조합에서는 페이지 수가 많을수록 계정 체류 시간도 증가하는 경향이 강해질 것이다."
+    },
+    {
+      "triple": "Nov+new+info",
+      "model_pair": "admin/exit",
+      "model_change": "lower",
+      "test_change": "lower",
+      "hypothesis_ko": "한국 11월 신규 방문자가 정보 페이지를 방문하는 경우가 기대보다 적으며, 이 조합에서는 계정 페이지 방문과 종료율 간 음의 관계가 더 뚜렷할 것이다.",
+      "rationale_ko": "관찰 45건이 기대 80.5건보다 적고, admin/exit 관계 D가 -42.45로 음수이므로, 이 조합에서는 계정 방문 시 종료율 감소 효과가 더 강해질 가능성이 있다."
+    }
+  ]
+}

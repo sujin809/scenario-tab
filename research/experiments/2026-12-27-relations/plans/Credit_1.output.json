@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0014164,
+  "plans": [
+    {
+      "triple": "idle4+roll2+positive3",
+      "model_pair": "bill5/paid4",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "6월 미사용과 8월 이월이 7월 청구액 양수와 결합된 경우, 5월 청구액 양수와 6월 납부액 양수 간의 관계가 더 강해질 것이다.",
+      "rationale_ko": "6월 미사용과 8월 이월은 7월 청구액 양수와 관련된 긍정적 신호로, 5월 청구액 양수와 6월 납부액 양수 간의 차이(D)가 전체보다 더 커져서 상호작용이 강화될 것으로 예상된다."
+    },
+    {
+      "triple": "idle5+roll2+positive4",
+      "model_pair": "bill6/paid5",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "5월 미사용과 8월 이월이 6월 청구액 양수와 결합된 경우, 6월 청구액 양수와 5월 납부액 양수 간의 관계가 더 강해질 것이다.",
+      "rationale_ko": "5월 미사용과 8월 이월은 6월 청구액 양수와 관련된 긍정적 신호로, 6월 청구액 양수와 5월 납부액 양수 간의 차(D)가 전체보다 더 커져서 상호작용이 강화될 것으로 예상된다."
+    },
+    {
+      "triple": "late6+roll5+late3",
+      "model_pair": "paid6/paid5",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "4월 연체와 5월 이월이 7월 연체와 결합된 경우, 4월 납부액 양수와 5월 납부액 양수 간의 관계가 더 강해질 것이다.",
+      "rationale_ko": "연체와 이월이 동시에 발생하는 경우, 4월과 5월 납부액 양수 간의 차(D)가 전체보다 더 커져서 납부 패턴의 변화가 더 뚜렷해질 것으로 예상된다."
+    }
+  ]
+}

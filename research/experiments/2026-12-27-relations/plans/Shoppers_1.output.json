@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0011792,
+  "plans": [
+    {
+      "triple": "return+noinfo+admin",
+      "model_pair": "pages/time",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "재방문하면서 정보 페이지를 방문하지 않고 계정 페이지를 방문하는 경우가 적어 보이나, 상품 페이지 수 대비 체류 시간 증가와 관련이 있다.",
+      "rationale_ko": "관찰된 0건 대비 기대값 40.66으로 부족하며, pages/time 관계에서 D가 높아 재방문과 계정 페이지 방문 시 상품 페이지 체류 시간이 상대적으로 길어질 가능성이 있다. 따라서 pages/time D는 전체보다 높게 나타날 것이다."
+    },
+    {
+      "triple": "admin+typical+bounce",
+      "model_pair": "info/time",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "계정 페이지 방문과 상품 페이지 1개 열람, 이탈률 양수 조합은 드물지만 정보 페이지 체류 시간과 관련성이 높다.",
+      "rationale_ko": "관찰 0건, 기대 14.84로 부족하며 info/time 관계에서 D가 높아 계정 페이지 방문과 이탈률 양수 시 정보 페이지 체류 시간이 증가하는 경향이 있다. 따라서 info/time D는 전체보다 높을 것이다."
+    },
+    {
+      "triple": "return+admin+few",
+      "model_pair": "adminTime/infoTime",
+      "model_change": "higher",
+      "test_change": "higher",
+      "hypothesis_ko": "재방문과 계정 페이지 방문, 소수 상품 페이지 열람 조합은 관찰되었으며, 계정과 정보 페이지 체류 시간과 밀접한 관련이 있다.",
+      "rationale_ko": "관찰 55건, 기대 169.11로 부족하지만 adminTime/infoTime 관계에서 D가 높아 계정 페이지 체류 시간이 정보 페이지 체류 시간보다 상대적으로 증가하는 경향이 있다. 따라서 adminTime/infoTime D는 전체보다 높게 나타날 것이다."
+    }
+  ]
+}

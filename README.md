@@ -46,21 +46,22 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
-[35쪽 보고서](research/experiments/2026-12-27-conditional-groups/SJDS_results.pdf) · [17개 시트 결과표](research/experiments/2026-12-27-conditional-groups/SJDS_tables.xlsx) · [UMAP과 재현 절차](research/experiments/2026-12-27-conditional-groups/) · [직전 실험](research/experiments/2026-12-27-interaction/)
+[미팅 메모](research/experiments/2026-12-27-relations/MEETING.md) · [15쪽 발표 자료](research/experiments/2026-12-27-relations/SJDS_meeting.pdf) · [23개 시트 결과표](research/experiments/2026-12-27-relations/SJDS_tables.xlsx) · [UMAP과 재현 절차](research/experiments/2026-12-27-relations/) · [직전 단일 가설 실험](research/experiments/2026-12-27-conditional-groups/)
 
-**기존 분포 재현**　[방법별 비교표](research/experiments/2026-12-27-conditional-groups/results/benchmark.csv)의 Ours는 Adaptive DAG입니다. CTGAN, TVAE, TabDDPM과 비교한 기존 측정값을 사용했습니다. 세 표에서 Ours의 Pairwise TVD가 가장 낮았습니다.
+**기존 분포 재현**　[기존 비교표](research/experiments/2026-12-27-relations/results/benchmark.csv)에서 Ours는 Adaptive DAG입니다. CTGAN, TVAE, TabDDPM과 같은 벤치마크에서 측정한 수치를 재사용했습니다.
 
-**가린 집단 복원**　다섯 집단을 하나씩 가리면서 남은 네 집단의 집계로 매번 새 가설 세 개를 받았습니다. 다음은 평가 전에 고른 첫 가설로 가린 실측 전체를 평가한 결과입니다.
+**제안한 집단의 실재**　다섯 집단을 하나씩 가리고 학습표의 집계만으로 세 가지 가설을 미리 선택했습니다. 45개 중 학습표에 없던 14개 조건은 모두 가린 실측에 있었습니다. 이 중 직전 세 제안에 없었던 두 조건에 해당하는 사람은 [Credit 1,434명](research/experiments/2026-12-27-relations/figures/Credit_case.png), [Adult 162명](research/experiments/2026-12-27-relations/figures/Adult_case.png)이었습니다. Type 1도 14개 조건을 드물게 생성했고 선택하지 않은 미관측 후보 5개도 모두 실측에 존재했습니다.
 
-| 데이터셋 | Type 1 커버리지 | 직전 Type 2 커버리지 | 이번 Type 2 커버리지 | Type 1 정밀도 | 이번 Type 2 정밀도 |
+**가린 집단 전체 복원**　가설 하나에만 집중하던 방식에서 학습 근거에 따라 세 가설에 생성량을 배분하는 방식으로 바꿨습니다. 가설마다 변수 관계 하나를 생성에 반영하고 다른 하나는 검증용으로 남겼습니다.
+
+| 데이터셋 | Type 1 커버리지 | 직전 한 가설 | 이번 세 가설 | 직전 정밀도 | 이번 정밀도 |
 |---|---:|---:|---:|---:|---:|
-| Adult | 9.68% | 10.17% | 10.41% | 5.03% | 94.97% |
-| Credit | 7.01% | 7.31% | 2.05% | 2.89% | 21.98% |
-| Shoppers | 9.15% | 10.42% | 36.90% | 2.11% | 53.20% |
+| Adult | 9.68% | 10.41% | 12.43% | 94.97% | 46.47% |
+| Credit | 7.01% | 2.05% | 5.87% | 21.98% | 8.60% |
+| Shoppers | 9.15% | 36.90% | 50.31% | 53.20% | 38.71% |
+| 평균 | 8.61% | 16.45% | 22.87% | 56.72% | 31.26% |
 
-**신규성**　학습표에 없던 첫 제안 10개 모두 가린 실측에서 확인됐지만 기본 생성기도 드물게 만들었습니다. 같은 조건의 기본 합성 행을 3천 행까지 반복하면 해당 실측의 46.28%, 이번 방식으로 3천 행을 생성하면 95.79%를 복원했습니다. 반복하기 전의 행 수까지 맞추면 46.28%와 46.18%입니다. 드문 조건의 사례를 대량으로 생성할 수 있었지만 독자적인 집단 발견은 아직 입증되지 않았습니다.
-
-**집단별 예측**　15개 과제 중 3개에서 네 비교군보다 실제 양성을 많이 찾았습니다. 세 경우 모두 기본 합성과의 차이에 대한 95% 구간이 0을 포함했습니다.
+**한계**　미관측 집단의 검증용 관계가 달라지는 방향을 GPT가 맞힌 경우는 9개 중 2개였습니다. 집단별 예측 15개 중 3개에서 Type 2가 네 비교군을 앞섰으나 세 경우 모두 Type 1과의 차이에 대한 95% 구간이 0을 포함했습니다.
 
 ## 저장소 구조
 
@@ -72,6 +73,7 @@ scenario-tab/
 │   ├── SCENARIO_TEMPLATE.md     # 가설별 근거와 검증 기준
 │   ├── UPDATES.md               # 연구 결정과 변경 이유
 │   ├── experiments/             # 실험별 코드, 설정, 집계표와 보고서
+│   │   ├── 2026-12-27-relations/
 │   │   ├── 2026-12-27-conditional-groups/
 │   │   └── 2026-12-27-credit/
 │   │       ├── replay/          # 학습표별 GPT 제안과 재현 코드
@@ -113,8 +115,9 @@ python -m pip install -r research/experiments/2026-12-27-credit/replay/requireme
 
 ### 세 데이터셋 결과 확인
 
-저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-conditional-groups/README.md)
+저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-relations/README.md)
 
+    python3 research/experiments/2026-12-27-relations/verify.py
     python3 research/experiments/2026-12-27-conditional-groups/verify.py
     python3 research/experiments/2026-12-27-interaction/verify.py
     python3 research/experiments/2026-12-27-three-tables/verify.py
