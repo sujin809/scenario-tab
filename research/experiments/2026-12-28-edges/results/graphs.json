@@ -1,0 +1,2146 @@
+[
+  {
+    "dataset": "Adult",
+    "fold": 0,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "자영업자의 영업시간은 나이보다 운영 일정에 좌우될 수 있다.",
+    "condition": "기혼·배우자 동거 · 자영업 · 농림어업",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "기존 계수 조정",
+    "reason": "두 절반 검증 통과",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": -0.2666412566883414,
+    "center": 0.7232606438213914,
+    "x_event": "나이 35 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 0,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "배우자와 사는 사람이 자격을 활용해 전문 분야에 재취업하는 경우를 상정한다.",
+    "condition": "기혼·배우자 동거 · 주 35시간 미만 근무 · 연령 26 이하",
+    "child": "occupation",
+    "inspected_parent": "education",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "학사 이상",
+    "y_event": "관리·전문직"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 0,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "기능직에서 숙련자에게 추가 작업이 몰릴 수 있다.",
+    "condition": "학사 이상 · 공공부문 종사 · 기능직",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 35 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 0,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "자영업자의 영업시간은 나이보다 운영 일정에 좌우될 수 있다.",
+    "condition": "학력 9th · 기계 조작직 · 자영업",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 35 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 0,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "배우자와 사는 사람이 자격을 활용해 전문 분야에 재취업하는 경우를 상정한다.",
+    "condition": "주당 근로시간 8 · 연령 26 이하 · 기혼·배우자 동거",
+    "child": "occupation",
+    "inspected_parent": "education",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "학사 이상",
+    "y_event": "관리·전문직"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 0,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "기능직에서 숙련자에게 추가 작업이 몰릴 수 있다.",
+    "condition": "기능직 · 혼인 Widowed · 고용 형태 State-gov",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 35 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 1,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "공공기관의 표준 근무 편성이 연령별 근로시간 차이를 줄일 수 있다.",
+    "condition": "학사 이상 · 공공부문 종사 · 사무 지원직",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 39 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 1,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "판매직의 교대 편성이 연령에 따른 근무시간 차이를 줄일 수 있다.",
+    "condition": "기혼·배우자 동거 · 민간 고용 · 판매직",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 39 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 1,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "공공기관의 표준 근무 편성이 연령별 근로시간 차이를 줄일 수 있다.",
+    "condition": "학력 10th · 공공부문 종사 · 판매직",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 39 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 1,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "판매직의 교대 편성이 연령에 따른 근무시간 차이를 줄일 수 있다.",
+    "condition": "학력 7th-8th · 미혼 · 판매직",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 39 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 2,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "단시간 근무자가 학력에 관계없이 유연한 일자리를 먼저 택할 수 있다.",
+    "condition": "미혼 · 주 35시간 미만 근무 · 연령 48 초과",
+    "child": "occupation",
+    "inspected_parent": "education",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "학사 이상",
+    "y_event": "관리·전문직"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 2,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "민간 부문에서 장기 근속자에게 긴 근무가 집중될 수 있다.",
+    "condition": "기혼·배우자 동거 · 민간 고용 · 농림어업",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 38 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 2,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "단시간 근무자가 학력에 관계없이 유연한 일자리를 먼저 택할 수 있다.",
+    "condition": "혼인 Separated · 고용 형태 Federal-gov · 주 35시간 미만 근무",
+    "child": "occupation",
+    "inspected_parent": "education",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "학사 이상",
+    "y_event": "관리·전문직"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 3,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "표준 근로시간 일자리에서도 자격 요건으로 직무가 분리될 수 있다.",
+    "condition": "미혼 · 주 40시간 근무 · 연령 28 이하",
+    "child": "occupation",
+    "inspected_parent": "education",
+    "action": "유지",
+    "reason": "층별 비교 유지",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "education",
+    "y_event": "occupation"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 3,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "이혼 후 돌봄을 병행하면서 추가 근로를 조절하는 경우를 가정한다.",
+    "condition": "학사 이상 · 사무 지원직 · 이혼",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 37 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 3,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "자영업자가 영업 일정 때문에 학력과 무관하게 장시간 일할 수 있다.",
+    "condition": "자영업 · 판매직 · 연령 28 이하",
+    "child": "hours-per-week",
+    "inspected_parent": "education",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "학사 이상",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 3,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "이혼 후 돌봄을 병행하면서 추가 근로를 조절하는 경우를 가정한다.",
+    "condition": "이혼 · 고용 형태 Self-emp-inc · 운송직",
+    "child": "hours-per-week",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": 0.7077625570776256,
+    "x_event": "나이 37 초과",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 3,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "자영업자가 영업 일정 때문에 학력과 무관하게 장시간 일할 수 있다.",
+    "condition": "혼인 Married-spouse-absent · 기계 조작직 · 자영업",
+    "child": "hours-per-week",
+    "inspected_parent": "education",
+    "action": "유지",
+    "reason": "관계 설명 부족",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "occupation",
+      "workclass",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "학사 이상",
+    "y_event": "주 40시간 초과"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 4,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "공공부문에서 장기 경력이 직무 배치와 연결될 수 있다.",
+    "condition": "기혼·배우자 동거 · 공공부문 종사 · 주 40시간 초과 근무",
+    "child": "occupation",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 36 초과",
+    "y_event": "관리·전문직"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 4,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "장시간 근무가 학위보다 현장 수요에 좌우되는 직무가 있을 수 있다.",
+    "condition": "자영업 · 주 40시간 초과 근무 · 연령 47 초과",
+    "child": "occupation",
+    "inspected_parent": "education",
+    "action": "기존 계수 조정",
+    "reason": "두 절반 검증 통과",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": -0.5552146695140912,
+    "center": 0.4192881745120551,
+    "x_event": "학사 이상",
+    "y_event": "관리·전문직"
+  },
+  {
+    "dataset": "Adult",
+    "fold": 4,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "공공부문에서 장기 경력이 직무 배치와 연결될 수 있다.",
+    "condition": "학력 Prof-school · 주당 근로시간 45 · 공공부문 종사",
+    "child": "occupation",
+    "inspected_parent": "age",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "parent_columns_after": [
+      "workclass",
+      "education",
+      "sex",
+      "age"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "나이 36 초과",
+    "y_event": "관리·전문직"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 0,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "간헐적으로만 결제하는 고객은 청구 후 납부 주기가 일정하지 않을 수 있다.",
+    "condition": "5월 미사용 · 7월 전액 납부 · 8월 미사용",
+    "child": "PAY_AMT3",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 청구액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 0,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "이월을 하면서 일정한 간격으로 일부씩 갚는 고객이 있을 수 있다.",
+    "condition": "5월 미사용 · 8월 이월 · 6월 청구액 양수",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "층별 비교 유지",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "PAY_AMT4",
+    "y_event": "PAY_AMT3"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 0,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "연체가 있는 고객 중 납부 시점이 불규칙한 경우를 생각할 수 있다.",
+    "condition": "4월 연체 · 5월 이월 · 7월 연체",
+    "child": "PAY_AMT2",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": 0.7801818751959863,
+    "x_event": "6월 납부액 양수",
+    "y_event": "8월 납부액 2006 초과"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 0,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "간헐적으로만 결제하는 고객은 청구 후 납부 주기가 일정하지 않을 수 있다.",
+    "condition": "한도 230000 · 8월 미사용 · 6월 이월",
+    "child": "PAY_AMT3",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 청구액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 0,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "이월을 하면서 일정한 간격으로 일부씩 갚는 고객이 있을 수 있다.",
+    "condition": "한도 220000 · 4월 미사용 · 5월 이월",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "층별 비교 유지",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "PAY_AMT4",
+    "y_event": "PAY_AMT3"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 0,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "연체가 있는 고객 중 납부 시점이 불규칙한 경우를 생각할 수 있다.",
+    "condition": "한도 140000 · 6월 전액 납부 · 4월 연체",
+    "child": "PAY_AMT2",
+    "inspected_parent": "PAY_AMT4",
+    "action": "직접 연결 추가",
+    "reason": "두 절반 검증 통과",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0",
+      "PAY_AMT4"
+    ],
+    "shift": -0.5485062557500308,
+    "center": 0.7746031746031746,
+    "x_event": "6월 납부액 양수",
+    "y_event": "8월 납부액 2006 초과"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 1,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "청구액이 없는 달이 낀 고객은 납부가 단속적일 수 있다.",
+    "condition": "4월 미사용 · 6월 전액 납부 · 7월 청구액 0",
+    "child": "PAY_AMT2",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": 0.1806917914300464,
+    "x_event": "6월 납부액 양수",
+    "y_event": "8월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 1,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "전액 납부 기록이 있는 고객 중 청구 단위로 결제하는 경우를 상정한다.",
+    "condition": "4월 미사용 · 6월 전액 납부 · 7월 미사용",
+    "child": "PAY_AMT3",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": 0.4803921568627451,
+    "x_event": "6월 청구액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 1,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "한도가 낮은 고객은 소액을 자주 나눠 갚을 수 있다.",
+    "condition": "5월 미사용 · 한도 50,000 이하 · 6월 청구액 양수",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "기존 계수 조정",
+    "reason": "두 절반 검증 통과",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": -0.1963870064223604,
+    "center": 0.7691448627951499,
+    "x_event": "6월 납부액 양수",
+    "y_event": "7월 납부액 1800 초과"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 1,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "청구액이 없는 달이 낀 고객은 납부가 단속적일 수 있다.",
+    "condition": "한도 100000 · 6월 연체 · 5월 청구액 0",
+    "child": "PAY_AMT2",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": 0.3266932270916334,
+    "x_event": "6월 납부액 양수",
+    "y_event": "8월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 1,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "전액 납부 기록이 있는 고객 중 청구 단위로 결제하는 경우를 상정한다.",
+    "condition": "8월 전액 납부 · 7월 이월 · 8월 납부액 0",
+    "child": "PAY_AMT3",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": 0.6087880935506733,
+    "x_event": "6월 청구액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 2,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "납부 지연이 있는 고객은 청구와 실제 결제 사이 간격이 길어질 수 있다.",
+    "condition": "4월 연체 · 6월 이월 · 7월 연체",
+    "child": "PAY_AMT3",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": 0.9946070878274268,
+    "x_event": "6월 청구액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 2,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "한동안 쓰지 않은 보조 카드는 필요할 때만 정산할 수 있다.",
+    "condition": "4월 미사용 · 6월 전액 납부 · 7월 미사용",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 납부액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 2,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "한도가 큰 고객은 일시적으로 결제를 한 카드에 모을 수 있다.",
+    "condition": "4월 미사용 · 8월 이월 · 한도 240,000 초과",
+    "child": "PAY_AMT3",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": 0.765625,
+    "x_event": "6월 청구액 양수",
+    "y_event": "7월 납부액 1919 초과"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 2,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "납부 지연이 있는 고객은 청구와 실제 결제 사이 간격이 길어질 수 있다.",
+    "condition": "한도 100000 · 4월 미사용 · 6월 연체",
+    "child": "PAY_AMT3",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": 0.6770186335403726,
+    "x_event": "6월 청구액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 2,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "한동안 쓰지 않은 보조 카드는 필요할 때만 정산할 수 있다.",
+    "condition": "한도 260000 · 4월 미사용 · 5월 이월",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": 0.5045045045045045,
+    "x_event": "6월 납부액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 3,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "이월을 거치며 장기간 나눠 갚는 고객이 있을 수 있다.",
+    "condition": "5월 미사용 · 8월 이월 · 6월 청구액 양수",
+    "child": "PAY_AMT2",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 납부액 양수",
+    "y_event": "8월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 3,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "전액을 납부하더라도 매달 결제 규모가 다른 고객이 있을 수 있다.",
+    "condition": "5월 미사용 · 7월 전액 납부 · 8월 미사용",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 납부액 양수",
+    "y_event": "7월 납부액 1800 초과"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 3,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "사용 공백이 있는 고객은 소비와 정산을 특정 시기에만 몰아서 할 수 있다.",
+    "condition": "4월 미사용 · 7월 이월 · 5월 청구액 양수",
+    "child": "PAY_AMT2",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": 0.9594310870301388,
+    "x_event": "6월 청구액 양수",
+    "y_event": "8월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 3,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "이월을 거치며 장기간 나눠 갚는 고객이 있을 수 있다.",
+    "condition": "한도 150000 · 8월 미사용 · 6월 이월",
+    "child": "PAY_AMT2",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 납부액 양수",
+    "y_event": "8월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 3,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "전액을 납부하더라도 매달 결제 규모가 다른 고객이 있을 수 있다.",
+    "condition": "한도 140000 · 6월 전액 납부 · 4월 연체",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": 0.7722772277227723,
+    "x_event": "6월 납부액 양수",
+    "y_event": "7월 납부액 1800 초과"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 3,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "사용 공백이 있는 고객은 소비와 정산을 특정 시기에만 몰아서 할 수 있다.",
+    "condition": "한도 290000 · 5월 미사용 · 6월 이월",
+    "child": "PAY_AMT2",
+    "inspected_parent": "BILL_AMT4",
+    "action": "직접 연결 추가",
+    "reason": "두 절반 검증 통과",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0",
+      "BILL_AMT4"
+    ],
+    "shift": 0.316406952237567,
+    "center": 0.4897959183673469,
+    "x_event": "6월 청구액 양수",
+    "y_event": "8월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 4,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "일시적 자금 부족으로 납부가 늦어진 고객을 가정한다.",
+    "condition": "4월 연체 · 5월 이월 · 7월 연체",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "기존 계수 조정",
+    "reason": "두 절반 검증 통과",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": -1.040051236957379,
+    "center": 0.7852283770651117,
+    "x_event": "6월 납부액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 4,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "이월을 하면서 두 달 이상에 걸쳐 큰 금액을 상환하는 상황을 생각한다.",
+    "condition": "6월 미사용 · 8월 이월 · 7월 청구액 양수",
+    "child": "PAY_AMT2",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 청구액 양수",
+    "y_event": "8월 납부액 2001 초과"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 4,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "일시적 자금 부족으로 납부가 늦어진 고객을 가정한다.",
+    "condition": "한도 140000 · 8월 연체 · 7월 청구액 0",
+    "child": "PAY_AMT3",
+    "inspected_parent": "PAY_AMT4",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "parent_columns_after": [
+      "PAY_3",
+      "PAY_4",
+      "BILL_AMT4",
+      "PAY_AMT4",
+      "LIMIT_BAL",
+      "PAY_2"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "6월 납부액 양수",
+    "y_event": "7월 납부액 양수"
+  },
+  {
+    "dataset": "Credit",
+    "fold": 4,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "이월을 하면서 두 달 이상에 걸쳐 큰 금액을 상환하는 상황을 생각한다.",
+    "condition": "한도 360000 · 5월 미사용 · 6월 이월",
+    "child": "PAY_AMT2",
+    "inspected_parent": "BILL_AMT4",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "payment transition",
+    "parent_columns_before": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "parent_columns_after": [
+      "PAY_2",
+      "PAY_3",
+      "BILL_AMT3",
+      "PAY_AMT3",
+      "LIMIT_BAL",
+      "PAY_0"
+    ],
+    "shift": 0.0,
+    "center": 0.4357366771159874,
+    "x_event": "6월 청구액 양수",
+    "y_event": "8월 납부액 2001 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 0,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "재방문자가 원하는 정보를 찾지 못해 탐색을 반복할 수 있다.",
+    "condition": "재방문 · 계정 페이지 방문 · 상품 페이지 소수 열람 (≤7)",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 538.504 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 0,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "주말에 여러 제품을 여유 있게 비교할 수 있다.",
+    "condition": "주말 방문 · 계정 페이지 방문 · 12월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 페이지 수 16 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 0,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "첫 방문에 상품을 충분히 살펴보는 사람이 있을 수 있다.",
+    "condition": "신규 방문 · 계정 페이지 미방문 · 상품 페이지 소수 열람 (≤7)",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "기존 계수 조정",
+    "reason": "두 절반 검증 통과",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": -0.5819488845983057,
+    "center": 0.1189387008234217,
+    "x_event": "상품 체류 시간 538.504 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 0,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "재방문자가 원하는 정보를 찾지 못해 탐색을 반복할 수 있다.",
+    "condition": "상품 페이지 수 5 · 유입 경로 5 · 재방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 538.504 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 0,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "주말에 여러 제품을 여유 있게 비교할 수 있다.",
+    "condition": "브라우저 1 · 정보 페이지 수 5 · 주말 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 페이지 수 16 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 0,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "첫 방문에 상품을 충분히 살펴보는 사람이 있을 수 있다.",
+    "condition": "정보 페이지 수 1 · 유입 경로 6 · 신규 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 538.504 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 1,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "정보 페이지까지 찾는 과정에서 구매 전 불확실성이 남을 수 있다.",
+    "condition": "신규 방문 · 정보 페이지 방문 · 11월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.6948176583493282,
+    "x_event": "상품 페이지 수 19 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 1,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "계정 관련 절차가 상품 탐색을 방해하는 상황을 가정한다.",
+    "condition": "재방문 · 계정 페이지 방문 · 상품 페이지 소수 열람 (≤8)",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 651 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 1,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "평일에 계획한 상품을 비교하는 방문이 있을 수 있다.",
+    "condition": "평일 방문 · 계정 페이지 미방문 · 10월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 페이지 수 19 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 1,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "정보 페이지까지 찾는 과정에서 구매 전 불확실성이 남을 수 있다.",
+    "condition": "3월 방문 · 유입 경로 11 · 정보 페이지 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.6538461538461539,
+    "x_event": "상품 페이지 수 19 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 1,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "계정 관련 절차가 상품 탐색을 방해하는 상황을 가정한다.",
+    "condition": "계정 페이지 방문 · 상품 페이지 수 2 · 유입 경로 13",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 651 초과",
+    "y_event": "종료율 0.025 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 2,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "재방문자가 후보 상품을 순차적으로 대조할 수 있다.",
+    "condition": "재방문 · 계정 페이지 미방문 · 12월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.3633039363303936,
+    "x_event": "상품 페이지 수 17 초과",
+    "y_event": "종료율 0.0253563 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 2,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "계정 페이지를 건너뛰고 상품 탐색에 집중할 수 있다.",
+    "condition": "신규 방문 · 계정 페이지 미방문 · 상품 페이지 소수 열람 (≤7)",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.1041746457296055,
+    "x_event": "상품 체류 시간 570.267 초과",
+    "y_event": "종료율 0.0253563 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 2,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "주말에 다른 활동을 병행하며 상품을 고를 수 있다.",
+    "condition": "주말 방문 · 정보 페이지 방문 · 상품 페이지 1개 열람",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 570.267 초과",
+    "y_event": "종료율 0.0253563 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 2,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "재방문자가 후보 상품을 순차적으로 대조할 수 있다.",
+    "condition": "운영체제 3 · 재방문 · 주말 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 페이지 수 17 초과",
+    "y_event": "종료율 0.0253563 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 2,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "계정 페이지를 건너뛰고 상품 탐색에 집중할 수 있다.",
+    "condition": "정보 페이지 수 4 · 유입 경로 3 · 계정 페이지 미방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 570.267 초과",
+    "y_event": "종료율 0.0253563 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 3,
+    "branch": "A",
+    "rank": 1,
+    "scenario": "첫 방문자가 메뉴를 익히느라 여러 상품을 오갈 수 있다.",
+    "condition": "신규 방문 · 계정 페이지 미방문 · 3월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 페이지 수 18 초과",
+    "y_event": "종료율 0.0238095 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 3,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "재방문자가 특정 상품에 집중해 상세 내용을 읽을 수 있다.",
+    "condition": "재방문 · 계정 페이지 방문 · 상품 페이지 소수 열람 (≤8)",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "기울기 변화 부호 불일치",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.5142159427873714,
+    "x_event": "상품 체류 시간 608.913 초과",
+    "y_event": "종료율 0.0238095 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 3,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "계정 문제를 해결하는 과정에서 상품 비교가 중단될 수 있다.",
+    "condition": "신규 방문 · 계정 페이지 방문 · 11월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.5905172413793104,
+    "x_event": "상품 페이지 수 18 초과",
+    "y_event": "종료율 0.0238095 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 3,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "첫 방문자가 메뉴를 익히느라 여러 상품을 오갈 수 있다.",
+    "condition": "계정 페이지 수 8 · 유입 경로 1 · 신규 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.6272727272727273,
+    "x_event": "상품 페이지 수 18 초과",
+    "y_event": "종료율 0.0238095 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 3,
+    "branch": "B",
+    "rank": 2,
+    "scenario": "재방문자가 특정 상품에 집중해 상세 내용을 읽을 수 있다.",
+    "condition": "상품 페이지 수 5 · 유입 경로 5 · 재방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 608.913 초과",
+    "y_event": "종료율 0.0238095 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 4,
+    "branch": "A",
+    "rank": 2,
+    "scenario": "평일의 짧은 휴식 중 여러 상품을 빠르게 훑을 수 있다.",
+    "condition": "평일 방문 · 계정 페이지 미방문 · 10월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated",
+    "action": "유지",
+    "reason": "양쪽 검증에서 로그손실 개선 안 됨",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": 0.3025994223505887,
+    "x_event": "상품 페이지 수 19 초과",
+    "y_event": "종료율 0.0277778 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 4,
+    "branch": "A",
+    "rank": 3,
+    "scenario": "정보를 찾아본 뒤 상품의 세부 조건을 집중적으로 비교할 수 있다.",
+    "condition": "신규 방문 · 정보 페이지 방문 · 11월 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "반대 방향",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 631.4 초과",
+    "y_event": "종료율 0.0277778 초과"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 4,
+    "branch": "B",
+    "rank": 1,
+    "scenario": "신규 방문자가 상품 설명을 이해하는 데 시간이 들 수 있다.",
+    "condition": "신규 방문 · 상품 페이지 1개 열람 · 3월 방문",
+    "child": "ProductRelated_Duration",
+    "inspected_parent": "VisitorType",
+    "action": "유지",
+    "reason": "층별 비교 유지",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "Administrative_Duration",
+      "VisitorType"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "Administrative_Duration",
+      "VisitorType"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "VisitorType",
+    "y_event": "ProductRelated_Duration"
+  },
+  {
+    "dataset": "Shoppers",
+    "fold": 4,
+    "branch": "B",
+    "rank": 3,
+    "scenario": "정보를 찾아본 뒤 상품의 세부 조건을 집중적으로 비교할 수 있다.",
+    "condition": "브라우저 6 · 상품 페이지 소수 열람 (≤7) · 정보 페이지 방문",
+    "child": "ExitRates",
+    "inspected_parent": "ProductRelated_Duration",
+    "action": "유지",
+    "reason": "방향 불안정",
+    "component": "categorical DAG",
+    "parent_columns_before": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "parent_columns_after": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative"
+    ],
+    "shift": 0.0,
+    "center": null,
+    "x_event": "상품 체류 시간 631.4 초과",
+    "y_event": "종료율 0.0277778 초과"
+  }
+]

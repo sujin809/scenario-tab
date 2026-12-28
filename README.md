@@ -1,6 +1,8 @@
 # SJDS
 
-**[현재 연구 설정과 미팅 자료 위치](research/experiments/2026-12-28-types/)** · [실험 1](research/experiments/2026-12-28-types/results/benchmark.csv) · [실험 2](research/experiments/2026-12-28-types/results/summary.csv) · [실험 3](research/experiments/2026-12-28-types/results/tasks.csv) · [공동 UMAP](research/experiments/2026-12-28-types/Joint_UMAP_by_dataset.pdf)
+**[현재 연구 설정과 미팅 자료 위치](research/experiments/2026-12-28-edges/)** · [시나리오별 DAG](research/experiments/2026-12-28-edges/results/graphs.json) · [전후 비교](research/experiments/2026-12-28-edges/results/comparison.csv) · [4칸 UMAP](research/experiments/2026-12-28-edges/Joint_UMAP_by_dataset.pdf) · [실험 결과 엑셀](research/experiments/2026-12-28-edges/Results.xlsx)
+
+**[유형 분리 직후의 설정과 결과](research/experiments/2026-12-28-types/)** · [실험 1](research/experiments/2026-12-28-types/results/benchmark.csv) · [실험 2](research/experiments/2026-12-28-types/results/summary.csv) · [실험 3](research/experiments/2026-12-28-types/results/tasks.csv) · [공동 UMAP](research/experiments/2026-12-28-types/Joint_UMAP_by_dataset.pdf)
 
 [행동 가설 명세 개선 후 세 실험](research/experiments/2026-12-28-aligned/) · [미관측 명세별 결과](research/experiments/2026-12-28-aligned/results/overview.csv)
 
@@ -29,7 +31,9 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 3. **시나리오 명세** — 가설을 생성기가 조정할 확률과 보존할 관계로 옮깁니다. 위 사례에서는 사용률이 높은 상태가 이어질 확률을 높이고 한도·청구액·납부액의 일관성을 유지합니다. 예측 대상인 미래 연체 여부는 고정하지 않습니다.
 4. **Adaptive DAG를 이용한 생성** — 변수 간 의존 관계를 방향성 비순환 그래프(DAG)로 표현합니다. 각 변수의 값을 앞서 생성한 변수에 따라 순서대로 뽑고, 명세가 지정한 조건부 분포를 조정해 다양한 행을 만듭니다.
 
-**현재 구현 범위**　[세 표 실험](research/experiments/2026-12-27-verified/)에서 LLM은 사회적 상황과 관측 단서, 예상 행동을 제안했습니다. 학습 통계로 세부 맥락을 찾고 별도 검토 후 실행 조건과 행동 관계를 고정했습니다. Adaptive DAG가 그 조건에 맞는 행을 만듭니다. [시나리오 유형의 수식적 정의](research/SCENARIO_TYPES.md) · [방법](research/METHOD.md) · [명세 양식](research/SCENARIO_TEMPLATE.md)
+**시나리오에 맞춘 연결**　[새 생성 방식](research/experiments/2026-12-28-edges/protocol.md)은 시나리오가 제안한 관계를 학습표에서 점검합니다. 근거가 있을 때만 해당 노드에서 기존 부모의 영향을 조정하거나 먼저 생성한 변수를 직접 연결합니다. 나머지 관계는 유지합니다.
+
+**가설 제안 단계**　[세 표 실험](research/experiments/2026-12-27-verified/)에서 LLM은 사회적 상황과 관측 단서, 예상 행동을 제안했습니다. 학습 통계로 세부 맥락을 찾고 별도 검토 후 실행 조건과 행동 관계를 고정했습니다. Adaptive DAG가 그 조건에 맞는 행을 만듭니다. [시나리오 유형의 수식적 정의](research/SCENARIO_TYPES.md) · [방법](research/METHOD.md) · [명세 양식](research/SCENARIO_TEMPLATE.md)
 
 ## 시나리오 유형
 
@@ -54,6 +58,12 @@ Type 1은 기존 분포 재현, Type 2는 시나리오 기반 생성입니다. T
 [부분집단에 대한 평가 설계와 사후 점검](research/experiments/2026-12-28-partial/)에서는 개별 값과 두 조건씩의 증거가 학습표에 남아 있는지 확인했습니다. Shoppers에서 3월에 처음 방문해 상품 페이지를 한 개 본 기록은 학습표에 없었고 가린 실측에 두 건이 있었습니다. 그중 한 건에 세 번 모두 같은 조건의 가까운 합성 행이 생겼습니다. 아직 집단 내부의 관계를 확인하기에는 실제 사례가 적습니다.
 
 ## 세 데이터셋의 실험 결과
+
+### 시나리오별로 연결을 조정한 15개 분할 실험
+
+[기존 명세 72개 중 7개](research/experiments/2026-12-28-edges/results/comparison.csv)의 생성 방식을 바꿨습니다. 5개는 기존 관계를 조정했고 2개는 두 달 전 정보를 연결했습니다. 목표 관계의 최종 오차는 3.12%p에서 0.22%p로 줄었습니다. [미관측 집단 평가](research/experiments/2026-12-28-edges/results/summary.csv)의 반복 도달은 33개 중 9개로 같았습니다. [집단별 예측](research/experiments/2026-12-28-edges/results/tasks.csv)에서 뚜렷한 개선은 확인하지 못했습니다.
+
+[Credit](research/experiments/2026-12-28-edges/figures/Credit.png) · [Adult](research/experiments/2026-12-28-edges/figures/Adult.png) · [Shoppers](research/experiments/2026-12-28-edges/figures/Shoppers.png)에서 위쪽은 가린 실측을 포함한 전체 원본이고, 아래쪽은 같은 원본에 합성 행을 겹친 그림입니다.
 
 ### 두 하위 유형을 분리한 15개 분할 실험
 
@@ -180,6 +190,10 @@ python -m pip install -r research/experiments/2026-12-27-credit/replay/requireme
 ## 사용 방법
 
 ### 세 데이터셋 결과 확인
+
+[시나리오별 연결 변경 실험](research/experiments/2026-12-28-edges/)의 공개 수치와 그림을 검사합니다.
+
+    python3 research/experiments/2026-12-28-edges/verify.py
 
 저장된 실험의 분할 수, 가설, 생성 예산과 집계 수치를 확인합니다. [전체 재현 환경과 실행 방법](research/experiments/2026-12-27-verified/README.md)
 

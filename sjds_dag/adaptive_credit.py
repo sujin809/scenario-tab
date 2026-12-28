@@ -75,9 +75,14 @@ def prepare(train,random):
  rng=random
  models={(init,True):Dist([0] if init else range(1,6),True) for init in [True,False]}
  for init in (True,False):models[init,False]=Payments(t,init,bills,pays,stat,status,bucket,rng)
- def generate(x,fixed):
+ def generate(x,fixed,*,payment_step=None):
   for i in range(6):
    for bill in ([True,False] if not i else [False,True]):
     col=(bills if bill else pays)[i]
-    if col not in fixed:x[col]=models[i==0,bill].draw(x,i)
+    if col in fixed:continue
+    draw=models[i==0,bill].draw
+    # Optional node-level rule runs before this payment propagates to the bill.
+    if not bill and payment_step is not None:
+     x[col]=payment_step(col,x,i,draw)
+    else:x[col]=draw(x,i)
  return generate

@@ -4,6 +4,10 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 시나리오별로 기존 연결 조정과 직접 연결 추가를 검토한 실험
+
+[실험 결과](2026-12-28-edges/) · [방법](2026-12-28-edges/protocol.md) · [변경한 사례](2026-12-28-edges/results/comparison.csv) · [4칸 UMAP](2026-12-28-edges/Joint_UMAP_by_dataset.pdf) · [엑셀](2026-12-28-edges/Results.xlsx)
+
 ## 관측 집단 확장과 미관측 조건 생성의 분리
 
 [미팅 자료 위치](2026-12-28-types/) · [기본 생성](2026-12-28-types/results/benchmark.csv) · [부분집단 평가](2026-12-28-types/results/summary.csv) · [집단별 예측](2026-12-28-types/results/tasks.csv) · [UMAP](2026-12-28-types/Joint_UMAP_by_dataset.pdf)
