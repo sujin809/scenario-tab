@@ -152,11 +152,12 @@ def pair(name, a, scenarios, mode="fixed"):
     return fig
 
 
-def check_density(data):
+def check_density(name, data):
     """Retain the rows chosen on the original map. Recalculate density on each map."""
     rows = []
     initial = data[0]["low"]
-    for key, d in zip(["fixed", "joint_history", "joint_attributes"], data, strict=True):
+    same_inputs = "joint_history" if name == "Credit" else "joint_core"
+    for key, d in zip(["fixed", same_inputs, "joint_attributes"], data, strict=True):
         tree = cKDTree(d["type1"])
         cutoff = np.quantile(tree.query(d["type1"], k=[31])[0].ravel(), .9)
         sparse = tree.query(d["type2"], k=[30])[0].ravel() >= cutoff
@@ -164,16 +165,21 @@ def check_density(data):
             np.testing.assert_array_equal(initial, sparse)
         rows.append(dict(map=key, type2=len(sparse), radius=cutoff, type2_low=sparse.sum(),
                          low_on_both=(sparse & initial).sum(), changed=(initial != sparse).sum()))
-    pd.DataFrame(rows).to_csv(HERE / "credit_density.csv", index=False)
+    pd.DataFrame(rows).to_csv(HERE / f"{name.lower()}_density.csv", index=False)
 
 
-def compare(data):
+def compare(name, data):
     """Each column has its own embedding, both rows of a column use identical limits."""
     fig = plt.figure(figsize=(15.6, 9.2))
-    fig.text(.5, .95, "Credit   ·   Same rows, different UMAPs", weight="bold", size=23, ha="center")
+    fig.text(.5, .95, f"{name}   ·   Same rows, different UMAPs", weight="bold", size=23, ha="center")
     legend(fig, [(BLUE, "o", "Real Train / Type 1"), (PURPLE, "D", "Type 2")], .90, 14)
     titles = ["Fixed Type 1 map", "Joint map", "Joint map"]
-    subtitles = ["15 payment history features", "15 payment history features", "23 account attributes"]
+    core, full = {
+        "Credit": ("15 payment history features", "23 account attributes"),
+        "Adult": ("6 demographic and work features", "12 census attributes"),
+        "Shoppers": ("7 browsing features", "16 session attributes"),
+    }[name]
+    subtitles = [core, core, full]
     for i, d in enumerate(data):
         x = .065 + i * .312
         fig.text(x+.151, .837, titles[i], size=16, weight="bold", ha="center")
@@ -188,17 +194,55 @@ def compare(data):
             dots(ax, d[key], BLUE, "o", 2.2 if j == 0 else 2.9, .28 if j == 0 else .37)
             if j == 1:
                 dots(ax, d["type2"], PURPLE, "D", 2.7, .31)
-    fig.text(.52, .012, "24,066 real rows   ·   10,000 Type 1 rows   ·   10,000 Type 2 rows"
+    fig.text(.52, .012, f"{len(data[0]['real']):,} real rows   ·   10,000 Type 1 rows   ·   10,000 Type 2 rows"
              "       /       Coordinates are shared vertically within each column.",
              ha="center", size=11.5, color="#42556d")
     return fig
 
 
+def maps_for(name, fixed):
+    cache = Path(os.environ["CACHE"])
+    labels = ("history", "attributes") if name == "Credit" else (name, f"{name}_attributes")
+    data = [fixed]
+    for label in labels:
+        with np.load(cache / f"{label}.npz") as saved:
+            assert all(saved[k].shape == fixed[k].shape and np.isfinite(saved[k]).all()
+                       for k in ("real", "type1", "type2"))
+            data.append(dict(saved))
+    return data
+
+
+def export_comparison(name, data):
+    check_density(name, data)
+    fig = compare(name, data)
+    fig.savefig(FIG / f"{name}_comparison.png", dpi=220)
+    fig.savefig(HERE / f"{name}_comparison.pdf", dpi=300)
+    plt.close(fig)
+
+
+def collect_comparisons():
+    import fitz
+    with fitz.open() as combined:
+        for name in NAMES:
+            with fitz.open(HERE / f"{name}_comparison.pdf") as part:
+                assert len(part) == 1 and name in part[0].get_text()
+                combined.insert_pdf(part)
+        combined.save(HERE / "Same_rows_different_UMAPs.pdf", garbage=4, deflate=True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--main-only", action="store_true", help="Draw the frozen maps only")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--main-only", action="store_true", help="Draw the frozen maps only")
+    mode.add_argument("--compare-only", nargs="+", choices=NAMES,
+                      help="Update the selected comparisons and combine the three saved pages")
     args = parser.parse_args()
     FIG.mkdir(exist_ok=True)
+    if args.compare_only:
+        for name in args.compare_only:
+            export_comparison(name, maps_for(name, inputs(name)[0]))
+        collect_comparisons()
+        raise SystemExit(0)
     records, frozen = [], {}
     with PdfPages(HERE / "Shared_UMAP.pdf") as pdf:
         for name in NAMES:
@@ -212,31 +256,17 @@ if __name__ == "__main__":
     pd.DataFrame(records).to_csv(HERE / "coordinates.csv", index=False)
     if args.main_only:
         raise SystemExit(0)
-    CACHE = Path(os.environ["CACHE"])
-    diagnostic = [frozen["Credit"][0]]
     with PdfPages(HERE / "Joint_UMAP.pdf") as pdf:
         for name in NAMES:
             ref, scenarios = frozen[name]
-            source = "history" if name == "Credit" else name
-            with np.load(CACHE / f"{source}.npz") as f:
-                joint = dict(f)
-            assert all(joint[k].shape == ref[k].shape and np.isfinite(joint[k]).all()
-                       for k in ("real", "type1", "type2"))
-            fig = pair(name, joint, scenarios, mode="joint")
+            data = maps_for(name, ref)
+            fig = pair(name, data[1], scenarios, mode="joint")
             pdf.savefig(fig, dpi=300)
             fig.savefig(FIG / f"{name}_joint.png", dpi=240)
             plt.close(fig)
             if name == "Credit":
-                diagnostic.append(joint)
-    with np.load(CACHE / "attributes.npz") as f:
-        assert all(f[k].shape == diagnostic[0][k].shape and np.isfinite(f[k]).all()
-                   for k in ("real", "type1", "type2"))
-        diagnostic.append(dict(f))
-    fig = pair("Credit", diagnostic[-1], frozen["Credit"][1], mode="attributes")
-    fig.savefig(FIG / "Credit_attributes.png", dpi=240)
-    plt.close(fig)
-    check_density(diagnostic)
-    fig = compare(diagnostic)
-    fig.savefig(FIG / "Credit_comparison.png", dpi=220)
-    fig.savefig(HERE / "Credit_comparison.pdf", dpi=300)
-    plt.close(fig)
+                fig = pair(name, data[2], scenarios, mode="attributes")
+                fig.savefig(FIG / "Credit_attributes.png", dpi=240)
+                plt.close(fig)
+            export_comparison(name, data)
+    collect_comparisons()

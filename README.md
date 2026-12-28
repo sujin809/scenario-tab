@@ -48,7 +48,7 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ### 같은 표를 두 방식으로 그린 공유 UMAP
 
-[Type 1 좌표 고정 PDF](research/experiments/2026-12-27-umap-layout/Shared_UMAP.pdf) · [실측과 합성표 공동 학습 PDF](research/experiments/2026-12-27-umap-layout/Joint_UMAP.pdf) · [Credit에서 모양이 달라지는 이유](research/experiments/2026-12-27-umap-layout/)
+[Type 1 좌표 고정 PDF](research/experiments/2026-12-27-umap-layout/Shared_UMAP.pdf) · [실측과 합성표 공동 학습 PDF](research/experiments/2026-12-27-umap-layout/Joint_UMAP.pdf) · [세 데이터셋의 2행 3열 비교 PDF](research/experiments/2026-12-27-umap-layout/Same_rows_different_UMAPs.pdf) · [같은 행의 모양이 달라지는 이유](research/experiments/2026-12-27-umap-layout/)
 
 ![실측과 기본 합성의 위치를 고정한 Credit의 두 시나리오](research/experiments/2026-12-27-umap-layout/figures/Credit.png)
 

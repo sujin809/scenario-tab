@@ -4,6 +4,12 @@
 
 최신 결정부터 읽는다. 같은 날에는 가장 최근에 합의한 내용을 맨 위에 둔다. 각 실험의 결과가 어떤 주장까지 뒷받침하는지 기록한다.
 
+## 2026-12-28 · Adult와 Shoppers에도 같은 행을 세 가지 UMAP으로 비교
+
+- **변경 이유**　Credit에만 있던 [2행 3열 비교](experiments/2026-12-27-umap-layout/Same_rows_different_UMAPs.pdf)를 나머지 두 데이터셋에 추가했다. 행별 파일이 없어 기존 원본과 설정으로 합성표를 재현했다. 두 데이터셋의 표본 배정 집계와 기존 고정·공동 학습 그림 네 장의 픽셀이 일치했다.
+- **확인 결과**　[Adult](experiments/2026-12-27-umap-layout/adult_density.csv)에서 Type 2가 저밀도에 놓인 비율은 고정 지도 100%, 같은 특성 공동 학습 99.99%였다. [Shoppers](experiments/2026-12-27-umap-layout/shoppers_density.csv)에서는 32.32%와 100%였다.
+- **해석**　Shoppers에서는 같은 합성 행이 지도 학습에 따라 더 분리돼 보였다. 오른쪽 열은 특성과 전처리, 거리, 시드를 함께 바꿨다. [비교 조건](experiments/2026-12-27-umap-layout/)을 명시하고 실제 복원과 지도상 분리를 구분한다.
+
 ## 2026-12-27 · 같은 표에서 UMAP이 달라지는 원인을 비교
 
 - **변경 이유**　기존 Credit 그림과 최근 그림이 달라진 이유를 확인하고 [세 표의 2만 행](experiments/2026-12-27-umap-layout/Shared_UMAP.pdf)을 생성 시나리오별로 다시 그렸다. 과거 학습표를 재구성해 보니 현재 학습표와 [17,439명](experiments/2026-12-27-umap-layout/credit_split.csv)이 겹쳤다. 반면 최근 두 버전의 [좌표 대조](experiments/2026-12-27-umap-layout/coordinates.csv)에서 세 표의 실측과 공통 Type 1은 모두 같았다.

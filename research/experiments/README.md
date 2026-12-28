@@ -6,7 +6,7 @@
 
 ## 같은 표를 다른 UMAP으로 그린 경우
 
-[분할과 좌표 대조](2026-12-27-umap-layout/) · [Type 1 고정본](2026-12-27-umap-layout/Shared_UMAP.pdf) · [공동 학습본](2026-12-27-umap-layout/Joint_UMAP.pdf) · [Credit 세 지도 비교](2026-12-27-umap-layout/Credit_comparison.pdf)
+[분할과 좌표 대조](2026-12-27-umap-layout/) · [Type 1 고정본](2026-12-27-umap-layout/Shared_UMAP.pdf) · [공동 학습본](2026-12-27-umap-layout/Joint_UMAP.pdf) · [Credit·Adult·Shoppers의 2행 3열 비교](2026-12-27-umap-layout/Same_rows_different_UMAPs.pdf)
 
 세 사례에서 실측과 기존 Type 1 3천 행의 좌표를 6천 행 그림과 대조했다. 실제로 좌표가 같았다. Credit의 같은 2만 행을 기존 15개 특성으로 공동 투영하면 저밀도에 놓인 Type 2가 79.15%에서 99.56%로 달라졌다. 이 결과는 시각화 방식에 따른 차이를 보여준다.
 

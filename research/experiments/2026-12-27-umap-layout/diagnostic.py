@@ -8,7 +8,7 @@ import pandas as pd
 from sklearn.preprocessing import OneHotEncoder
 from umap import UMAP
 from sjds.common import column_types
-from tables import observed, Space
+from tables import observed, Space, TARGET
 
 
 def joint(name, real, base, scenario):
@@ -21,14 +21,18 @@ def joint(name, real, base, scenario):
     return model.fit_transform(unique)[inverse]
 
 
-def attributes(real, base, scenario):
+def attributes(name, real, base, scenario):
     # Reference: sjds_v4_1221/code/reference/v4/gpt1221/embed.py.
     # Historical-style display only. Exclude the outcome even in this comparison.
-    real, base, scenario = [df.drop(columns="default") for df in (real, base, scenario)]
-    assert len(real.columns) == 23 and set(real) == set(base) == set(scenario)
+    if name == "Shoppers":
+        # This variable was never generated. Do not impute a page value for the synthetic rows.
+        real = real.drop(columns="PageValues")
+    real, base, scenario = [df.drop(columns=TARGET[name]) for df in (real, base, scenario)]
+    assert len(real.columns) == {"Credit": 23, "Adult": 12, "Shoppers": 16}[name]
+    assert set(real) == set(base) == set(scenario)
     frame = pd.concat([real, base, scenario], ignore_index=True)
     types = column_types(real)
-    types["AGE"] = "num"
+    types[{"Credit": "AGE", "Adult": "age", "Shoppers": "Administrative"}[name]] = "num"
     cat = [c for c in real if types[c] == "cat"]
     num = [c for c in real if types[c] == "num"]
     q = real[num].quantile(.05)
@@ -39,16 +43,15 @@ def attributes(real, base, scenario):
     x = np.column_stack([enc.transform(frame[cat]) * .5,
                          ((frame[num] - q) / scale).to_numpy(dtype=np.float32)])
     order = np.random.default_rng(1215).permutation(len(x))
-    model = UMAP(n_neighbors=30, min_dist=.12, metric="manhattan", random_state=1215, n_jobs=1)
+    model = UMAP(n_neighbors=30, min_dist=.12, metric="manhattan", random_state=1215,
+                 n_jobs=1, compatibility_layout=True)
     xy = model.fit_transform(x[order])[np.argsort(order)]
     return xy[:, ::-1] if np.ptp(xy[:, 0]) < np.ptp(xy[:, 1]) else xy
 
 
 if __name__ == "__main__":
-    name = sys.argv[1]
-    historical = name == "Credit_attributes"
-    if historical:
-        name = "Credit"
+    name = sys.argv[1].removesuffix("_attributes")
+    historical = sys.argv[1].endswith("_attributes")
     panels = pd.read_csv(Path(__file__).resolve().parent.parent /
                          "2026-12-27-main-umap/results/panels.csv")
     case = panels[panels.main & panels.dataset.eq(name)].iloc[0]
@@ -61,8 +64,8 @@ if __name__ == "__main__":
     scenario = pd.read_pickle(d / "sparse.pkl")
     assert [len(df) for df in (real, base, scenario)] == [case.train, 10000, 10000]
     if historical:
-        xy = attributes(real, base, scenario)
-        label = "attributes"
+        xy = attributes(name, real, base, scenario)
+        label = "attributes" if name == "Credit" else f"{name}_attributes"
     else:
         xy = joint(name, real, base, scenario)
         label = "history" if name == "Credit" else name

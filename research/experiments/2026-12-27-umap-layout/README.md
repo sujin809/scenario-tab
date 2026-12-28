@@ -1,12 +1,39 @@
-# 같은 Credit 데이터에서 공유 UMAP이 달라지는 이유
+# 같은 행을 사용해도 UMAP 모양이 달라지는 이유
 
-[세 데이터셋의 논문용 그림 PDF](Shared_UMAP.pdf) · [Credit](figures/Credit.png) · [Adult](figures/Adult.png) · [Shoppers](figures/Shoppers.png) · [Credit에서 같은 행으로 지도를 바꾼 비교](figures/Credit_comparison.png)
+[세 데이터셋의 2행 3열 비교 PDF](Same_rows_different_UMAPs.pdf) · [Credit](Credit_comparison.pdf) · [Adult](Adult_comparison.pdf) · [Shoppers](Shoppers_comparison.pdf)
 
-**공유 UMAP은 한 그림의 왼쪽과 오른쪽에서 좌표를 공유한다는 뜻이다.** 다른 실험에서도 같은 고객이 같은 자리에 있으려면 지도를 만드는 데 쓴 특성, 전처리, 학습 표본과 UMAP 모델을 보존해야 한다. 이번 대표 그림에는 [2만 행 실험](../2026-12-27-low-density/)이 저장한 좌표를 그대로 사용했다. 새 행은 생성하지 않았다. UMAP을 다시 학습한 [공동 학습본](Joint_UMAP.pdf)은 아래에서 별도로 비교한다.
+비교 그림에서 **위는 실측 학습표 전체, 아래는 같은 Type 1과 Type 2 각 1만 행**이다. 열마다 위아래의 축 범위와 좌표계를 공유한다. 각 열에서 파란 원은 실측 또는 Type 1, 보라색 마름모는 Type 2다.
+
+| 비교 그림 | 왼쪽 · Type 1 고정 | 가운데 · 공동 학습 | 오른쪽 · 설명 변수를 늘려 공동 학습 |
+|---|---|---|---|
+| [Credit](figures/Credit_comparison.png) | 4~8월 상환 이력 15개 | 같은 15개 | 계좌와 고객 특성 23개 |
+| [Adult](figures/Adult_comparison.png) | 인구·고용 특성 6개 | 같은 6개 | 인구조사 특성 12개 |
+| [Shoppers](figures/Shoppers_comparison.png) | 방문 행동 7개 | 같은 7개 | 세션 특성 16개 |
+
+- **왼쪽과 가운데**는 같은 전처리, 특성, 시드를 사용한다. 왼쪽은 원래 Type 1 3천 행으로 학습한 좌표계에 나머지를 투영했다. 가운데는 실측 학습표와 합성표를 함께 사용해 좌표계를 학습했다.
+- **오른쪽**은 세 표 모두 실측과 합성표에 공통으로 있는 설명 변수를 사용했다. 예측 정답을 제외했고 Shoppers에서는 생성하지 않은 PageValues도 뺐다. 과거 그림과 유사하게 전처리, 거리 함수와 시드도 함께 바뀌었다. 변수 수만 바꾼 효과를 분리한 비교로 볼 수 없다.
+
+Adult의 핵심 6개는 나이, 주당 근로시간, 결혼 상태, 교육, 고용 형태, 직종이다. Shoppers의 7개는 계정·정보·상품 페이지 방문 수, 상품 페이지 체류 시간, 이탈률, 종료율, 방문자 유형이다. [변수 정의](../../../sjds_cluster/groups.py)와 [투영 코드](diagnostic.py)에서 확인할 수 있다.
+
+### Type 2 중 지도에서 Type 1이 드문 곳에 놓인 비율
+
+| 데이터셋 | 고정 지도 | 같은 특성으로 공동 학습 | 설명 변수를 늘려 공동 학습 |
+|---|---:|---:|---:|
+| [Credit](credit_density.csv) | 79.15% | 99.56% | 97.06% |
+| [Adult](adult_density.csv) | 100.00% | 99.99% | 97.55% |
+| [Shoppers](shoppers_density.csv) | 32.32% | 100.00% | 84.66% |
+
+각 지도에서 Type 1의 30번째 이웃까지 거리가 상위 10%인 지점을 기준으로 저밀도를 판정했다. Adult는 세 지도 모두에서 대부분의 Type 2가 저밀도에 놓였다. Shoppers는 같은 7개 특성을 유지해도 지도를 학습하는 표본을 바꾸면 저밀도 판정이 6,768행에서 바뀌었다. 이 값은 투영 방식에 따라 달라진다. 원래 특성에서 계산한 [가린 실측 복원율](../2026-12-27-low-density/results/coverage.csv)은 그림을 바꿔도 같다.
+
+## 시나리오별 그림
+
+[고정 지도 PDF](Shared_UMAP.pdf) · [공동 학습 PDF](Joint_UMAP.pdf) · [Credit](figures/Credit.png) · [Adult](figures/Adult.png) · [Shoppers](figures/Shoppers.png)
+
+아래 두 패널은 왼쪽과 오른쪽에서 좌표를 공유한다. 다른 실험에서도 같은 표본이 같은 자리에 있으려면 지도를 만드는 데 쓴 특성, 전처리, 학습 표본과 UMAP 모델을 보존해야 한다. [기존 2만 행 실험](../2026-12-27-low-density/)에서 선택한 행을 유지하고 시나리오에 따라 색을 정했다.
 
 ![동일한 Type 1 좌표에 두 가지 Credit 시나리오를 올린 그림](figures/Credit.png)
 
-## 그림 읽는 법
+### 그림 읽는 법
 
 왼쪽 파란 원은 실제 학습표 전체, 오른쪽 파란 원은 기본 합성인 Type 1 1만 행이다. 오른쪽에 더한 Type 2 1만 행은 **생성 시나리오**에 따라 색을 정했다. 보라색과 초록색 모두 Type 2다. [이전 그림](../2026-12-27-low-density/Main_20000.pdf)에서는 이 두 색으로 Type 1의 밀도를 구분했다.
 
@@ -18,7 +45,7 @@
 
 파란 외곽선은 가장 바깥 점들을 잇기 때문에 빈 곳도 포함한다. Type 2의 가는 점선은 시나리오마다 점이 모인 곳을 표시한다. 2차원 히스토그램을 긴 변 360칸으로 만들고 표준편차 3.6칸의 가우스 필터로 평활한 밀도에서 누적 질량 95%에 해당하는 등고선을 그렸다. 외곽선 밖의 점도 전부 표시했다. 양쪽은 축 범위와 가로세로 단위가 같고 점을 회전하거나 흔들지 않았다. 선 안의 면적은 복원율을 나타내지 않는다.
 
-## 어떤 행이 달라졌나
+## 예전 Credit 사례와 비교해 어떤 행이 달라졌나
 
 [기존 Credit 분할](../../../sjds_v3_1217/code/v2/setup_data.py)은 [80% 후보](../../../sjds_v4_1221/code/sjds/common.py)에서 연령 상위 구간을 제외했다. [당시의 일반 생성](../../../sjds_v4_1221/README.md)은 세 유형을 각 1만 행씩 만들었고, 범위 확장을 별도 유형으로 뒀다. [현재 분할](../2026-12-27-three-tables/tables.py)은 전액 납부와 이월이 섞인 고객 집단 5,934명을 통째로 가린다. 나이 기준은 쓰지 않는다.
 
@@ -77,6 +104,10 @@
 
 ## 재현과 확인
 
-공개 파일은 `python3 verify.py`로 표본 수, 그림 파일과 집계 간 일관성을 검사한다. 원자료가 있는 연구 환경에서는 [2만 행 실험](../2026-12-27-low-density/run.sh)의 LOW, [6천 행 그림](../2026-12-27-main-umap/run.sh)의 MAIN_OUT을 지정하면 `python3 render.py --main-only`로 고정본만 다시 그릴 수 있다. [그림 코드](render.py)가 원래 실측과 기존 Type 1의 좌표를 직접 대조한다.
+2026년 12월 28일 Adult와 Shoppers 비교를 추가할 때 이전 작업 공간의 행별 파일이 남아 있지 않았다. 저장소의 Adult 원본과 연구 백업의 Shoppers 원본, 기존 명세와 시드를 사용해 두 분할을 재현했다. [표본 선택 집계](../2026-12-27-low-density/results/selection.csv)와 [시나리오별 배정](../2026-12-27-low-density/results/allocation.csv)을 대조했다. 두 표에서 고정 지도와 핵심 특성 공동 지도까지 재현한 PNG 네 장의 픽셀은 저장소의 기존 그림과 모두 일치했다. 과거 개별 합성 행의 모든 열을 직접 대조한 것은 아니다. 새 비교 그림은 각 표에서 재현한 행을 세 열에 똑같이 사용한다.
+
+공개 파일은 PyMuPDF를 설치한 환경에서 `python3 verify.py`로 표본 수, 그림 파일과 집계 간 일관성을 검사한다. 원자료가 있는 연구 환경에서는 [2만 행 실험](../2026-12-27-low-density/run.sh)의 LOW, [6천 행 그림](../2026-12-27-main-umap/run.sh)의 MAIN_OUT을 지정하면 `python3 render.py --main-only`로 고정본만 다시 그릴 수 있다. [그림 코드](render.py)가 원래 실측과 기존 Type 1의 좌표를 직접 대조한다.
 
 전체 재현은 위 입력과 함께 SRC, OUT, LLMROOT를 기존 실험과 동일하게 두고 REF에 [군집 배정 결과](../2026-12-27-three-tables/tables.py) 폴더, CACHE에 저장소 밖의 작업 폴더를 지정한다. umap-learn 0.6.0을 사용한 환경에서 [실행 절차](run.sh)를 `bash run.sh`로 실행한다. Matplotlib이 별도 환경에 있으면 REPORT_PYTHON에 해당 인터프리터 경로를 지정한다. [공동 투영](diagnostic.py)에서 생성한 행별 좌표는 저장소에 포함하지 않는다.
+
+이미 좌표가 있는 경우 `python3 render.py --compare-only Adult Shoppers`로 두 비교 그림만 다시 그리고 기존 Credit 페이지와 함께 묶을 수 있다. 이때도 LOW, MAIN_OUT, CACHE는 같은 실험에서 생성한 경로를 사용한다.

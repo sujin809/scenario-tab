@@ -4,6 +4,8 @@ from pathlib import Path
 import re
 import struct
 
+import fitz
+
 ROOT = Path(__file__).resolve().parent
 
 
@@ -34,24 +36,40 @@ for r in records:
     assert r["type2_low"] == selected[name]["low_count"]
     assert r["scenarios"] == ("2" if name == "Credit" else "1")
 
-maps = read("credit_density.csv")
-assert [m["map"] for m in maps] == ["fixed", "joint_history", "joint_attributes"]
-assert maps[0]["type2_low"] == selected["Credit"]["low_count"]
-for row in maps:
-    common = int(row["low_on_both"])
-    first, new = int(maps[0]["type2_low"]), int(row["type2_low"])
-    assert 0 <= common <= min(first, new) <= max(first, new) <= int(row["type2"]) == 10000
-    assert 0 <= first + new - common <= 10000
-    assert first + new - 2 * common == int(row["changed"])
-for title, count in [("Shared_UMAP", 3), ("Joint_UMAP", 3), ("Credit_comparison", 1)]:
+for name in panels:
+    maps = read(f"{name.lower()}_density.csv")
+    core = "joint_history" if name == "Credit" else "joint_core"
+    assert [m["map"] for m in maps] == ["fixed", core, "joint_attributes"]
+    assert maps[0]["type2_low"] == selected[name]["low_count"]
+    assert abs(float(maps[0]["radius"]) - float(selected[name]["radius"])) < 1e-12
+    for row in maps:
+        common = int(row["low_on_both"])
+        first, new = int(maps[0]["type2_low"]), int(row["type2_low"])
+        assert 0 <= common <= min(first, new) <= max(first, new) <= int(row["type2"]) == 10000
+        assert 0 <= first + new - common <= 10000
+        assert first + new - 2 * common == int(row["changed"])
+
+pdfs = [("Shared_UMAP", 3), ("Joint_UMAP", 3)]
+for title, count in pdfs + [(f"{name}_comparison", 1) for name in panels]:
     data = (ROOT / (title + ".pdf")).read_bytes()
     assert data.startswith(b"%PDF") and data.rstrip().endswith(b"%%EOF")
     assert len(re.findall(rb"/Type /Page\b", data)) == count
-files = [name + suffix for name in panels for suffix in ["", "_joint"]]
-for stem in files + ["Credit_attributes", "Credit_comparison"]:
+
+with fitz.open(ROOT / "Same_rows_different_UMAPs.pdf") as bundle:
+    assert len(bundle) == 3
+    for page, name in zip(bundle, ("Credit", "Adult", "Shoppers"), strict=True):
+        text = page.get_text()
+        assert name in text and f"{int(panels[name]['train']):,} real rows" in text
+        assert text.count("Joint map") == 2 and text.count("Fixed Type 1 map") == 1
+        assert "10,000 Type 1 rows" in text and "10,000 Type 2 rows" in text
+        with fitz.open(ROOT / f"{name}_comparison.pdf") as part:
+            assert page.get_pixmap().samples == part[0].get_pixmap().samples
+
+files = [name + suffix for name in panels for suffix in ["", "_joint", "_comparison"]]
+for stem in files + ["Credit_attributes"]:
     with (ROOT / "figures" / (stem + ".png")).open("rb") as f:
         header = f.read(24)
     assert header.startswith(b"\x89PNG")
     width, height = struct.unpack(">II", header[16:24])
     assert width >= 3300 and height >= 1300
-print("Verified three frozen and three joint maps, the Credit diagnostic, split and density counts.")
+print("Verified three frozen maps, three joint maps, three comparison pages, split and density counts.")
