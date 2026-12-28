@@ -2,6 +2,8 @@
 
 **[현재 연구 구성과 실험 1·2·3](experiments/2026-12-28-expansion/)** · [판정표](experiments/2026-12-28-expansion/results/verification.csv) · [공유 UMAP](experiments/2026-12-28-expansion/Shared_UMAP.pdf) · [원본 전체를 포함한 네 칸 그림](experiments/2026-12-28-expansion/All_real_UMAP.pdf)
 
+**[가린 군집 전체에 대한 추가 분석](experiments/2026-12-28-masked-umap/)** · [학습 실측과 가린 실측을 구분한 네 칸 그림](experiments/2026-12-28-masked-umap/Masked_real_UMAP.pdf) · [다섯 군집 비교](experiments/2026-12-28-masked-umap/Five_masks_UMAP.pdf) · [15개 분할 확대본](experiments/2026-12-28-masked-umap/Per_fold_UMAP.pdf)
+
 [시나리오별 연결 변경 실험](experiments/2026-12-28-edges/) · [지정한 조합을 통째로 가린 예비 실험](experiments/2026-12-28-masked-type2a/)　이전의 관측 집단 확장 실험과 이번 2-A의 수치는 분리한다.
 
 [추가 검증 · Type 1 저밀도와 가린 실측의 추가 복원](experiments/2026-12-28-coverage-views/)　기준 실험의 생성 행을 유지한 채 투영 방식과 Type 1 표본 수에 따른 차이를 측정했다. [세 데이터셋 공유 UMAP과 비교 그림](experiments/2026-12-28-coverage-views/Shared_UMAP.pdf)

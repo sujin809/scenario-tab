@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 가린 군집 전체에서 Type 2가 도달한 실측
+
+[15개 군집의 도달 수와 기준](2026-12-28-masked-umap/) · [기존 좌표에서 가린 집단 구분](2026-12-28-masked-umap/Masked_real_UMAP.pdf) · [다섯 군집을 하나씩 가린 UMAP](2026-12-28-masked-umap/Five_masks_UMAP.pdf) · [군집별 확대본](2026-12-28-masked-umap/Per_fold_UMAP.pdf)
+
+통합 Type 2 실험에서 저장한 합성 행을 사용했다. 다섯 군집을 비교할 때는 원래 군집을 나눈 실측 좌표를 고정했다. 시나리오 조건과 무관하게 가린 군집 전체에서 Type 1과 Type 2가 도달한 실측을 구분했다.
+
 ## 하나의 Type 2로 분포를 확장하는 실험
 
 [현재 설정과 실험 1·2·3](2026-12-28-expansion/) · [엑셀](2026-12-28-expansion/Results.xlsx) · [공유 UMAP](2026-12-28-expansion/Shared_UMAP.pdf) · [투영 전 분리도](2026-12-28-expansion/results/density.csv)

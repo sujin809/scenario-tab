@@ -11,33 +11,33 @@
 <p align="center"><em>Credit의 학습표와 합성표를 같은 좌표에서 비교했습니다. 오른쪽의 파란 점은 기존 분포를 재현한 Type 1, 보라색 점은 시나리오에 따라 생성한 Type 2입니다.</em> · <a href="research/experiments/2026-12-28-expansion/Shared_UMAP.pdf">공유 UMAP PDF</a></p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Credit_all.png" alt="Credit의 전체 실측 분포와 합성 행을 겹친 결과. 왼쪽은 군집 구성 변수 20개, 오른쪽은 9월을 포함한 공통 변수 23개" width="95%" />
+  <img src="research/experiments/2026-12-28-masked-umap/figures/Credit_all.png" alt="Credit 학습 실측과 가린 군집을 색으로 구분하고 합성 행을 겹친 결과. 왼쪽은 군집 구성 변수 20개, 오른쪽은 9월을 포함한 공통 변수 23개" width="95%" />
 </p>
 
-<p align="center"><em>회색은 학습에서 가린 고객까지 포함한 전체 실측입니다. 아래쪽에는 같은 좌표에 합성 행을 겹쳤습니다. 오른쪽 열은 9월 상환 상태와 청구액, 납부액을 포함합니다.</em> · <a href="research/experiments/2026-12-28-expansion/All_real_UMAP.pdf">전체 실측 비교 PDF</a></p>
+<p align="center"><em>회색은 학습에 사용한 고객, 주황색은 학습에서 가린 고객입니다. 아래쪽에는 같은 좌표에 합성 행을 겹쳤습니다. 오른쪽 열은 9월 상환 상태와 청구액, 납부액을 포함합니다.</em> · <a href="research/experiments/2026-12-28-masked-umap/Masked_real_UMAP.pdf">가린 군집 비교 PDF</a> · <a href="research/experiments/2026-12-28-masked-umap/Five_masks_UMAP.pdf">다섯 군집을 하나씩 가린 결과</a> · <a href="research/experiments/2026-12-28-expansion/All_real_UMAP.pdf">기존 전체 실측 PDF</a></p>
 
 <details>
-<summary><strong>Adult</strong> · 공유 UMAP과 전체 실측 비교 보기</summary>
+<summary><strong>Adult</strong> · 공유 UMAP과 가린 군집 비교 보기</summary>
 
 <p align="center">
   <img src="research/experiments/2026-12-28-expansion/figures/Adult.png" alt="Adult 학습표와 Type 1 및 Type 2 합성표를 같은 좌표에서 비교한 UMAP" width="95%" />
 </p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Adult_all.png" alt="Adult 전체 실측 분포와 여기에 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
+  <img src="research/experiments/2026-12-28-masked-umap/figures/Adult_all.png" alt="Adult 학습 실측과 가린 군집을 구분하고 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
 </p>
 
 </details>
 
 <details>
-<summary><strong>Shoppers</strong> · 공유 UMAP과 전체 실측 비교 보기</summary>
+<summary><strong>Shoppers</strong> · 공유 UMAP과 가린 군집 비교 보기</summary>
 
 <p align="center">
   <img src="research/experiments/2026-12-28-expansion/figures/Shoppers.png" alt="Shoppers 학습표와 Type 1 및 Type 2 합성표를 같은 좌표에서 비교한 UMAP" width="95%" />
 </p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Shoppers_all.png" alt="Shoppers 전체 실측 분포와 여기에 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
+  <img src="research/experiments/2026-12-28-masked-umap/figures/Shoppers_all.png" alt="Shoppers 학습 실측과 가린 군집을 구분하고 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
 </p>
 
 </details>
@@ -125,6 +125,41 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 자체 제안에서 평가한 140건 중 133건은 Shoppers였습니다. 제안한 33개 조건 중 14개가 가린 실측에 있었으며, 이 14개는 별도로 생성한 Type 1 9만 행에도 있었습니다. **같은 생성량에서 드문 사례를 더 많이 포괄했습니다.** 새로운 행동 관계까지 생성했는지는 추가 검증이 필요합니다.
 
 [데이터셋별 결과](research/experiments/2026-12-28-expansion/results/summary.csv) · [저밀도 선택 전후 비교](research/experiments/2026-12-28-expansion/figures/coverage.png) · [거리와 평가 기준](research/experiments/2026-12-28-expansion/protocol.md)
+
+#### 가린 군집 전체에는 얼마나 도달했을까요?
+
+이번에는 시나리오 조건에 해당하는지와 관계없이 가린 실측 전체를 살펴봤습니다. 매번 네 군집으로 학습해 생성한 Type 1과 Type 2를 각각 9천 행씩 비교했습니다. **15개 군집 중 14개에서 Type 1이 놓친 실측 일부에 Type 2가 도달했습니다.** 군집 전체의 도달 수는 2개에서 Type 2가 더 많았고 12개에서 Type 1이 더 많았습니다. 나머지 한 군집은 두 방식 모두 0건이었습니다.
+
+[판정 기준과 집계표](research/experiments/2026-12-28-masked-umap/) · [데이터셋별 비교 3쪽](research/experiments/2026-12-28-masked-umap/Five_masks_UMAP.pdf) · [군집별 확대 그림과 시나리오 조건 15쪽](research/experiments/2026-12-28-masked-umap/Per_fold_UMAP.pdf)
+
+각 줄은 같은 실측 좌표에서 한 군집씩 가린 결과입니다. 마지막 열에서 초록색은 Type 2가 도달한 실측, 주황색은 놓친 실측입니다.
+
+<details>
+<summary><strong>Credit</strong> · 다섯 군집을 하나씩 가린 결과</summary>
+
+<p align="center">
+  <img src="research/experiments/2026-12-28-masked-umap/figures/Credit_folds.png" alt="Credit에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+</p>
+
+</details>
+
+<details>
+<summary><strong>Adult</strong> · 다섯 군집을 하나씩 가린 결과</summary>
+
+<p align="center">
+  <img src="research/experiments/2026-12-28-masked-umap/figures/Adult_folds.png" alt="Adult에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+</p>
+
+</details>
+
+<details>
+<summary><strong>Shoppers</strong> · 다섯 군집을 하나씩 가린 결과</summary>
+
+<p align="center">
+  <img src="research/experiments/2026-12-28-masked-umap/figures/Shoppers_folds.png" alt="Shoppers에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+</p>
+
+</details>
 
 ### 3. 집단별 예측 효용
 
