@@ -22,3 +22,7 @@ Python 3.12와 [실행 환경](versions.txt)의 numpy, pandas, openpyxl을 사�
 - [공통 대상 비교](results/on_same_targets.csv)는 최초 미도달 여부를 따지지 않는다. [고정 기준 비교](results/fixed_comparison.csv)는 이전 1만 행이 놓친 저밀도 실측만 사용한다. [조합별 빈도](results/margins.csv)는 각 조건이 몇 행에 함께 나타났는지 세므로 이웃 반경을 쓰는 도달 수와 다르다.
 - [평가 기준](../2026-12-28-expansion/protocol.md)과 [기존 열 정의](../2026-12-28-expansion/reproduce.md)를 따른다. ordinary와 tail은 새 관측 시나리오로 생성한 일반 및 저밀도 우선 Type 1이다. plain과 scenario는 기존 밀도 선택 전후의 같은 Type 2다. 생성 시 선택률은 [기존 기준](results/selection.csv), 평가 시 저밀도 비율은 [새 기준](results/density.csv)이다.
 - [전체 군집 비교](results/folds.csv)는 유형별 9천 행을 쓴다. matched는 제안한 조건을 만족한 실측, matched_reached는 해당 명세로 생성한 행이 도달한 수다. [대표 그림의 수치](results/examples.csv)는 각 1만 행으로 따로 계산했다.
+
+## 두 합성표의 일치 확인
+
+위에서 지정한 NEXT에 합성표가 남아 있으면 이 폴더에서 `python row_overlap.py`로 [분할별 결과](results/row_overlap.csv)를 다시 계산한다. 각 과제의 세 회차를 유형별로 합친 후 같은 학습표를 사용한 두 표본끼리 비교한다. 대표 그림은 [그림에 쓴 표본 구성](../2026-12-28-shared-masks/project.py)을 따른다. 행 번호를 제외하고 예측 대상까지 모든 열의 값을 반올림 없이 비교한다. common_distinct는 양쪽에 있는 서로 다른 행 수다. type1_matching_rows와 type2_matching_rows는 상대 표본에 같은 값이 하나라도 있는 행을 각 표의 반복 횟수대로 센다.
