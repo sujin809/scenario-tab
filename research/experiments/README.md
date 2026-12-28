@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 실제로 있던 조합을 통째로 가린 뒤 지정한 집단을 복원하는 2-A 변경안
+
+[질문과 결과](2026-12-28-masked-type2a/) · [검증 방식](2026-12-28-masked-type2a/protocol.md) · [분할별 39개 명세](2026-12-28-masked-type2a/results/conditions.csv) · [조건이 일치한 Type 1과의 비교](2026-12-28-masked-type2a/results/matched.csv)
+
+기존 2-A의 각 조건을 별도로 가린 뒤 나머지 열의 분포를 검증한다. 이전 실험에서 이미 선택한 조건을 지정한 과제다. LLM이 스스로 그 집단을 제안했는지는 기존 2-B에서 별도로 검증한다.
+
 ## Type 1이 놓친 실제 사례를 Type 2가 추가로 복원했는지 점검
 
 [결과와 해석](2026-12-28-coverage-views/) · [투영별 UMAP](2026-12-28-coverage-views/Shared_UMAP.pdf) · [가린 집단 15개 비교](2026-12-28-coverage-views/figures/groups.png) · [생성 조건 대조](2026-12-28-coverage-views/results/matching_conditions.csv)

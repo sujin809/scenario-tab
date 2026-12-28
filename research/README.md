@@ -2,6 +2,8 @@
 
 **[미팅 기준으로 확정한 연구 구성과 실험 1·2·3 결과](experiments/2026-12-28-edges/)** · [노드의 입력과 실제 변경 내역](experiments/2026-12-28-edges/results/graphs.json) · [전체 원본을 포함한 4칸 UMAP](experiments/2026-12-28-edges/Joint_UMAP_by_dataset.pdf)
 
+**[검토 중인 2-A 변경안](experiments/2026-12-28-masked-type2a/)**　실제로 있던 조합을 통째로 가리고 그 조건만 알려 준 뒤 나머지 변수를 생성한다. 미관측 상황을 스스로 제안하는 2-B와 구분해 평가한다. 기존 결과표의 2-A는 관측 집단 확장이라는 당시 정의를 유지한다.
+
 [추가 검증 · Type 1 저밀도와 가린 실측의 추가 복원](experiments/2026-12-28-coverage-views/)　기준 실험의 생성 행을 유지한 채 투영 방식과 Type 1 표본 수에 따른 차이를 측정했다. [세 데이터셋 공유 UMAP과 비교 그림](experiments/2026-12-28-coverage-views/Shared_UMAP.pdf)
 
 **[유형을 나눈 직전 실험](experiments/2026-12-28-types/)**　Type 2-A와 2-B에 별도 생성량을 배정한다. 관측 조건과 미관측 조건의 결과는 합산하지 않는다.

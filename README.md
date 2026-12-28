@@ -2,6 +2,8 @@
 
 **[현재 연구 설정과 미팅 자료 위치](research/experiments/2026-12-28-edges/)** · [시나리오별 DAG](research/experiments/2026-12-28-edges/results/graphs.json) · [전후 비교](research/experiments/2026-12-28-edges/results/comparison.csv) · [4칸 UMAP](research/experiments/2026-12-28-edges/Joint_UMAP_by_dataset.pdf) · [실험 결과 엑셀](research/experiments/2026-12-28-edges/Results.xlsx)
 
+[2-A 변경안 검증 · 실제로 있던 조합을 통째로 가리면 나머지 변수까지 복원할 수 있을까?](research/experiments/2026-12-28-masked-type2a/)　아래 기존 결과와 구분한 별도 실험입니다.
+
 [Type 1이 놓친 실제 사례를 Type 2가 얼마나 더 복원했나](research/experiments/2026-12-28-coverage-views/) · [세 데이터셋 공유 UMAP](research/experiments/2026-12-28-coverage-views/Shared_UMAP.pdf) · [15개 집단 비교](research/experiments/2026-12-28-coverage-views/figures/groups.png)
 
 **[유형 분리 직후의 설정과 결과](research/experiments/2026-12-28-types/)** · [실험 1](research/experiments/2026-12-28-types/results/benchmark.csv) · [실험 2](research/experiments/2026-12-28-types/results/summary.csv) · [실험 3](research/experiments/2026-12-28-types/results/tasks.csv) · [공동 UMAP](research/experiments/2026-12-28-types/Joint_UMAP_by_dataset.pdf)
