@@ -4,6 +4,25 @@
 
 [4칸 UMAP 세 장](Joint_UMAP_by_dataset.pdf) · [결과 엑셀](Results.xlsx) · [변경한 7개 사례](results/comparison.csv) · [전체 결정과 보류 이유](results/edge_decisions.csv) · [기존 부모와 변경 후 부모](results/graphs.json) · [방법과 수식](protocol.md) · [직전 실험](../2026-12-28-types/)
 
+## 미팅 기준으로 확정한 연구 구성
+
+**연구 질문**　기존 표에서 관측한 변수 간 관계를 바탕으로 새로운 상황을 제안하고, 그 상황에 속하는 사람이나 방문 기록을 생성할 수 있을까?
+
+1. **데이터 프로파일링과 기본 DAG**　학습표의 변수 의미와 범위, 조건부 관계를 확인한다. Type 1은 Adaptive DAG로 기존 분포를 재현한다.
+2. **시나리오 제안과 명세**　LLM이 현실에서 일어날 만한 상황과 예상 행동을 제안한다. 이를 표에서 검증할 공통 조건과 변수 간 관계로 옮긴다. 조건을 모두 만족한 학습 행이 있으면 Type 2-A, 0건이면 Type 2-B다.
+3. **시나리오별 생성**　학습표에서 두 조건씩 만족한 집단을 참고하고, 근거에 따라 연결을 유지하거나 조정 또는 추가한다. 세 조건을 만족하도록 생성한 뒤 학습표와 모든 열이 일치하는 행을 제외한다.
+4. **검증**　Credit, Adult, Shoppers에서 다섯 군집을 하나씩 가린다. 군집화는 평가용이다. 가린 집단의 정보는 생성에 제공하지 않는다. 실험 2는 해당 조건을 만족하는 가린 실측의 일부에 세 번 모두 가까운 합성 행이 생겼는지를 본다.
+
+| 찾을 내용 | 문서와 표 |
+|---|---|
+| 연구 설계와 정의 | [연구 개요](../../README.md) · [Type 1·2-A·2-B 수식](../../SCENARIO_TYPES.md) · [상세 방법](../../METHOD.md) |
+| 실험 1 · 기존 분포 재현 | [기존 방법과의 성능 비교](results/benchmark.csv) |
+| 실험 2 · 가린 집단의 일부 생성 | [유형별 집계](results/summary.csv) · [시나리오별 조건과 복원 결과](results/scenario_evaluation.csv) |
+| 실험 3 · 집단별 예측 효용 | [과제별 적중 수와 신뢰구간](results/tasks.csv) |
+| 전체 원본과 합성 행을 비교한 UMAP | [Credit](figures/Credit.png) · [Adult](figures/Adult.png) · [Shoppers](figures/Shoppers.png) · [통합 PDF](Joint_UMAP_by_dataset.pdf) |
+
+[실험 코드와 결과를 고정한 커밋](https://github.com/sujin809/scenario-tab/tree/287edd23e5e6fcc5d08b3e66530e57812df6f1f5/research/experiments/2026-12-28-edges) 기준이다. 아래에는 직전 방식에서 무엇이 달라졌는지와 근거의 한계를 기록했다.
+
 ## 연구 방법에서 바뀐 점
 
 LLM이 제안한 가설에서 어떤 행동이 다른 행동과 연결되는지를 먼저 정한다. 학습표 안에서 그 연결을 고려했을 때 다른 부모 변수만으로 설명하기 어려운 정보가 남는지 검사한다. 검사를 통과하면 **해당 변수를 생성할 때부터** 조건부 확률을 바꾼다. 그 결과가 다음 변수로 전달된다. 기존의 최종 표본 보정은 동일하게 둔다.

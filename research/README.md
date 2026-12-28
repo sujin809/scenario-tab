@@ -1,6 +1,6 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
-**[현재 기준과 결과](experiments/2026-12-28-edges/)** · [노드의 입력과 실제 변경 내역](experiments/2026-12-28-edges/results/graphs.json) · [전체 원본을 포함한 4칸 UMAP](experiments/2026-12-28-edges/Joint_UMAP_by_dataset.pdf)
+**[미팅 기준으로 확정한 연구 구성과 실험 1·2·3 결과](experiments/2026-12-28-edges/)** · [노드의 입력과 실제 변경 내역](experiments/2026-12-28-edges/results/graphs.json) · [전체 원본을 포함한 4칸 UMAP](experiments/2026-12-28-edges/Joint_UMAP_by_dataset.pdf)
 
 **[유형을 나눈 직전 실험](experiments/2026-12-28-types/)**　Type 2-A와 2-B에 별도 생성량을 배정한다. 관측 조건과 미관측 조건의 결과는 합산하지 않는다.
 
