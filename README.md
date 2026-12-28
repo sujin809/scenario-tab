@@ -42,19 +42,19 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 2. **미관측 집단 생성** — 평가자가 실제 표에서 한 집단을 통째로 가립니다. 남은 표만 보고 제안한 시나리오로 행을 생성합니다. 가린 고객 중 가까운 합성 이웃이 생긴 비율(커버리지)과 합성 행 중 가린 집단에 가까운 비율(정밀도)을 함께 봅니다. 기존 집단과 구별되는 공통점, 지정하지 않은 변수의 분포와 관계, 집단 내 다양성도 검증합니다.
 3. **집단별 예측 효용** — 각 집단에서 두드러진 행동을 예측 과제로 정합니다. 예를 들어 연체가 반복된 집단에서는 이번 달 잔액을 이월한 고객 중 다음 달에 연체한 고객을 예측합니다. 실측만 사용한 경우와 실측 재추출, Type 1, Type 2를 각각 같은 수만큼 추가한 경우를 비교합니다.
 
-**군집화는 평가 단계에서만 사용합니다.** 최근 Credit 실험에서는 30,000명의 4~8월 행동을 UMAP에 투영해 가까운 고객을 다섯 집단으로 묶고, 한 집단씩 번갈아 가렸습니다. LLM에는 남은 고객의 4~8월 집계만 제공했습니다. 군집 배정, 가린 집단의 설명과 통계, 9월 결과는 전달하지 않았습니다.
+**군집화는 평가 단계에서만 사용합니다.** [새 실험](research/experiments/2026-12-28-common/)에서는 세 데이터셋에 같은 특성 선정 기준을 적용해 실측을 다섯 집단으로 나눴습니다. 한 집단을 통째로 가리고 나머지 네 집단의 학습 집계와 변수 설명으로 시나리오를 제안했습니다. 가린 집단의 통계, 군집 배정과 정답은 제안에 제공하지 않았습니다.
 
 ## 세 데이터셋의 실험 결과
 
-### 실측 학습표와 Type 1·Type 2를 함께 투영한 UMAP
+### 공통 기준으로 다시 나눈 군집과 시나리오별 복원
 
-[메인 결과 한 장](research/experiments/2026-12-28-main-umap/Joint_UMAP.pdf) · [발표용 세 장](research/experiments/2026-12-28-main-umap/Joint_UMAP_by_dataset.pdf) · [집단별 표시 전환 HTML](research/experiments/2026-12-28-main-umap/Joint_UMAP.html) · [특성 선정 근거와 복원율 비교](research/experiments/2026-12-28-main-umap/)
+[연구 해석](research/experiments/2026-12-28-common/) · [실험 1·2·3 결과표](research/experiments/2026-12-28-common/REPORT.md) · [엑셀](research/experiments/2026-12-28-common/Results.xlsx) · [실측 군집](research/experiments/2026-12-28-common/clusters.pdf) · [메인 그림](research/experiments/2026-12-28-common/Joint_UMAP.pdf) · [전체 분할](research/experiments/2026-12-28-common/Joint_UMAP_all.pdf) · [표시 전환 HTML](research/experiments/2026-12-28-common/Joint_UMAP.html)
 
-![세 데이터셋의 실제 학습표를 회색 배경에 두고 Type 1과 Type 2를 함께 표시한 그림](research/experiments/2026-12-28-main-umap/figures/Joint_UMAP.png)
+![새 분할에서 실측 학습표 위에 Type 1과 Type 2를 겹친 공동 UMAP](research/experiments/2026-12-28-common/figures/Joint_UMAP.png)
 
-회색은 가린 집단을 제외한 실측 학습표입니다. 파란 원은 Type 1, 보라색 마름모는 Type 2이며 각각 1만 행입니다. 왼쪽은 연구자가 군집을 나누려고 고른 특성, 오른쪽은 두 표에 공통된 설명 변수를 사용했습니다. 각 줄의 두 그림은 같은 사람과 합성 행을 보여 줍니다. 좌표계는 패널마다 독립적입니다.
+회색은 실측 학습표, 파란 원은 Type 1, 보라색 마름모는 Type 2입니다. 두 합성표는 각각 1만 행입니다. 왼쪽은 군집화에 쓴 특성, 오른쪽은 실측표와 합성표에 공통인 설명 변수를 사용했습니다. 오른쪽 Credit에는 사후 시각화용 9월 자료가 들어갑니다. Adult와 Shoppers의 양쪽은 같은 열을 사용하며 전처리와 거리 함수 등이 다릅니다. 저밀도 후보를 먼저 선택한 별도 그림이므로 분리된 모양만으로 성능을 판단하지 않습니다.
 
-각 표에서 한 집단을 가린 대표 사례입니다. Adult는 같은 합성표도 평가 특성을 6개에서 12개로 바꾸면 Type 1만 쓴 경우와 비교한 복원율 차이가 −0.74%p에서 +1.17%p로 바뀌었습니다. 그림에서 떨어져 보이는 정도만으로 누락된 집단을 복원했다고 판단할 수 없습니다. [Type 1 고정 지도](research/experiments/2026-12-27-umap-layout/Shared_UMAP.pdf) · [기존 2행 3열 비교](research/experiments/2026-12-27-umap-layout/Same_rows_different_UMAPs.pdf) · [시나리오별 그림](research/experiments/2026-12-27-umap-layout/Joint_UMAP.pdf)
+기본 평가에서는 시드마다 3천 행을 생성했습니다. 15개 분할 평균 복원율은 Type 1이 10.95%, 같은 조건의 Type 1을 재추출하면 3.18%, Type 2가 6.25%였습니다. 집단별 예측에서 Type 2를 추가한 방법이 네 대조군 모두를 앞선 과제는 한 개였고, Type 1 대비 차이의 95% 구간은 0을 포함했습니다. 이번 실험에서는 대화 안의 LLM이 분할별 학습 요약을 바탕으로 제안과 검토를 수행했습니다. [이전 특성 구성과 민감도 점검](research/experiments/2026-12-28-main-umap/)도 보존했습니다.
 
 ### Type 1이 드문 영역에 합성 행을 추가한 경우
 
