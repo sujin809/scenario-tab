@@ -1,0 +1,106 @@
+dataset,fold,rank,source,anchor,options,position,reason,triple,condition,smallest_half,all_pairs,previous
+Adult,0,1,자영업자의 영업시간은 나이보다 운영 일정에 좌우될 수 있다.,자영업,21,1,,e_education_9th+machine+self,학력 9th · 기계 조작직 · 자영업,24.0,219.0,False
+Adult,0,1,자영업자의 영업시간은 나이보다 운영 일정에 좌우될 수 있다.,자영업,21,2,,e_marital-status_Married-spouse-absent+machine+self,혼인 Married-spouse-absent · 기계 조작직 · 자영업,16.0,155.0,False
+Adult,0,1,자영업자의 영업시간은 나이보다 운영 일정에 좌우될 수 있다.,자영업,21,3,,e_education_7th-8th+e_marital-status_Separated+self,학력 7th-8th · 혼인 Separated · 자영업,14.0,262.0,False
+Adult,0,2,배우자와 사는 사람이 자격을 활용해 전문 분야에 재취업하는 경우를 상정한다.,기혼·배우자 동거,3,1,,e_hours-per-week_8+low+married,주당 근로시간 8 · 연령 26 이하 · 기혼·배우자 동거,28.0,1162.0,False
+Adult,0,2,배우자와 사는 사람이 자격을 활용해 전문 분야에 재취업하는 경우를 상정한다.,기혼·배우자 동거,3,2,,e_hours-per-week_18+low+married,주당 근로시간 18 · 연령 26 이하 · 기혼·배우자 동거,10.0,1112.0,False
+Adult,0,2,배우자와 사는 사람이 자격을 활용해 전문 분야에 재취업하는 경우를 상정한다.,기혼·배우자 동거,3,3,,e_hours-per-week_14+low+married,주당 근로시간 14 · 연령 26 이하 · 기혼·배우자 동거,6.0,1060.0,False
+Adult,0,3,기능직에서 숙련자에게 추가 작업이 몰릴 수 있다.,기능직,11,1,,craft+e_marital-status_Widowed+e_workclass_State-gov,기능직 · 혼인 Widowed · 고용 형태 State-gov,22.0,214.0,False
+Adult,0,3,기능직에서 숙련자에게 추가 작업이 몰릴 수 있다.,기능직,11,2,,craft+e_education_Masters+e_workclass_Local-gov,기능직 · 학력 Masters · 고용 형태 Local-gov,17.0,770.0,False
+Adult,0,3,기능직에서 숙련자에게 추가 작업이 몰릴 수 있다.,기능직,11,3,,craft+e_education_Assoc-acdm+e_marital-status_Widowed,기능직 · 학력 Assoc-acdm · 혼인 Widowed,14.0,276.0,False
+Adult,1,1,미혼인 직업 진입자가 학위에 따라 다른 진입 경로를 택할 수 있다.,미혼,0,1,설명과 조건 불일치,,,,,
+Adult,1,2,공공기관의 표준 근무 편성이 연령별 근로시간 차이를 줄일 수 있다.,공공부문 종사,20,1,,e_education_10th+gov+sales,학력 10th · 공공부문 종사 · 판매직,22.0,209.0,False
+Adult,1,2,공공기관의 표준 근무 편성이 연령별 근로시간 차이를 줄일 수 있다.,공공부문 종사,20,2,,e_marital-status_Separated+gov+machine,혼인 Separated · 공공부문 종사 · 기계 조작직,17.0,239.0,False
+Adult,1,2,공공기관의 표준 근무 편성이 연령별 근로시간 차이를 줄일 수 있다.,공공부문 종사,20,3,,e_education_7th-8th+e_marital-status_Separated+gov,학력 7th-8th · 혼인 Separated · 공공부문 종사,10.0,212.0,False
+Adult,1,3,판매직의 교대 편성이 연령에 따른 근무시간 차이를 줄일 수 있다.,판매직,31,1,,e_education_10th+gov+sales,학력 10th · 공공부문 종사 · 판매직,22.0,209.0,False
+Adult,1,3,판매직의 교대 편성이 연령에 따른 근무시간 차이를 줄일 수 있다.,판매직,31,2,,e_education_7th-8th+never+sales,학력 7th-8th · 미혼 · 판매직,15.0,1164.0,False
+Adult,1,3,판매직의 교대 편성이 연령에 따른 근무시간 차이를 줄일 수 있다.,판매직,31,3,,divorce+e_workclass_Federal-gov+sales,이혼 · 고용 형태 Federal-gov · 판매직,7.0,562.0,False
+Adult,2,1,단시간 근무자가 학력에 관계없이 유연한 일자리를 먼저 택할 수 있다.,주 35시간 미만 근무,1,1,,e_marital-status_Separated+e_workclass_Federal-gov+short,혼인 Separated · 고용 형태 Federal-gov · 주 35시간 미만 근무,5.0,121.0,False
+Adult,2,2,민간 부문에서 장기 근속자에게 긴 근무가 집중될 수 있다.,민간 고용,0,1,후보 없음,,,,,
+Adult,2,3,대학을 일부 이수한 사람이 실무 경험을 쌓아 관리직으로 이동할 수 있다.,대학 일부 이수,0,1,설명과 조건 불일치,,,,,
+Adult,3,1,표준 근로시간 일자리에서도 자격 요건으로 직무가 분리될 수 있다.,주 40시간 근무,0,1,후보 없음,,,,,
+Adult,3,2,이혼 후 돌봄을 병행하면서 추가 근로를 조절하는 경우를 가정한다.,이혼,11,1,,divorce+e_workclass_Self-emp-inc+transport,이혼 · 고용 형태 Self-emp-inc · 운송직,17.0,438.0,False
+Adult,3,2,이혼 후 돌봄을 병행하면서 추가 근로를 조절하는 경우를 가정한다.,이혼,11,2,,divorce+e_education_5th-6th+self,이혼 · 학력 5th-6th · 자영업,13.0,648.0,False
+Adult,3,2,이혼 후 돌봄을 병행하면서 추가 근로를 조절하는 경우를 가정한다.,이혼,11,3,,divorce+e_education_Assoc-acdm+farm,이혼 · 학력 Assoc-acdm · 농림어업,11.0,388.0,False
+Adult,3,3,자영업자가 영업 일정 때문에 학력과 무관하게 장시간 일할 수 있다.,자영업,4,1,,e_marital-status_Married-spouse-absent+machine+self,혼인 Married-spouse-absent · 기계 조작직 · 자영업,18.0,169.0,False
+Adult,3,3,자영업자가 영업 일정 때문에 학력과 무관하게 장시간 일할 수 있다.,자영업,4,2,,e_marital-status_Widowed+low+self,혼인 Widowed · 연령 28 이하 · 자영업,7.0,693.0,False
+Adult,3,3,자영업자가 영업 일정 때문에 학력과 무관하게 장시간 일할 수 있다.,자영업,4,3,,e_marital-status_Widowed+e_occupation_Handlers-cleaners+self,혼인 Widowed · 직종 Handlers-cleaners · 자영업,12.0,221.0,False
+Adult,4,1,배우자와 함께 사는 가구에서 장시간 근무를 특정 직무에 집중할 수 있다.,기혼·배우자 동거,0,1,설명과 조건 불일치,,,,,
+Adult,4,2,공공부문에서 장기 경력이 직무 배치와 연결될 수 있다.,공공부문 종사,28,1,,e_education_Prof-school+e_hours-per-week_45+gov,학력 Prof-school · 주당 근로시간 45 · 공공부문 종사,23.0,252.0,False
+Adult,4,2,공공부문에서 장기 경력이 직무 배치와 연결될 수 있다.,공공부문 종사,28,2,,e_hours-per-week_43+gov+married,주당 근로시간 43 · 공공부문 종사 · 기혼·배우자 동거,11.0,640.0,False
+Adult,4,2,공공부문에서 장기 경력이 직무 배치와 연결될 수 있다.,공공부문 종사,28,3,,e_education_7th-8th+e_marital-status_Separated+gov,학력 7th-8th · 혼인 Separated · 공공부문 종사,10.0,271.0,False
+Adult,4,3,장시간 근무가 학위보다 현장 수요에 좌우되는 직무가 있을 수 있다.,주 40시간 초과 근무,0,1,후보 없음,,,,,
+Credit,0,1,간헐적으로만 결제하는 고객은 청구 후 납부 주기가 일정하지 않을 수 있다.,4~8월 중 미사용,34,1,,idle5+roll4+unpaid2,5월 미사용 · 6월 이월 · 8월 납부액 0,93.0,3045.0,False
+Credit,0,1,간헐적으로만 결제하는 고객은 청구 후 납부 주기가 일정하지 않을 수 있다.,4~8월 중 미사용,34,2,,e_LIMIT_BAL_230000+idle2+roll4,한도 230000 · 8월 미사용 · 6월 이월,50.0,519.0,False
+Credit,0,1,간헐적으로만 결제하는 고객은 청구 후 납부 주기가 일정하지 않을 수 있다.,4~8월 중 미사용,34,3,,e_LIMIT_BAL_130000+idle4+roll6,한도 130000 · 6월 미사용 · 4월 이월,40.0,521.0,False
+Credit,0,2,이월을 하면서 일정한 간격으로 일부씩 갚는 고객이 있을 수 있다.,4~8월 중 이월,31,1,,e_LIMIT_BAL_230000+idle2+roll4,한도 230000 · 8월 미사용 · 6월 이월,50.0,519.0,False
+Credit,0,2,이월을 하면서 일정한 간격으로 일부씩 갚는 고객이 있을 수 있다.,4~8월 중 이월,31,2,,e_LIMIT_BAL_130000+roll6+zero4,한도 130000 · 4월 이월 · 6월 청구액 0,36.0,514.0,False
+Credit,0,2,이월을 하면서 일정한 간격으로 일부씩 갚는 고객이 있을 수 있다.,4~8월 중 이월,31,3,,e_LIMIT_BAL_220000+idle6+roll5,한도 220000 · 4월 미사용 · 5월 이월,28.0,586.0,False
+Credit,0,3,연체가 있는 고객 중 납부 시점이 불규칙한 경우를 생각할 수 있다.,4~8월 중 연체,56,1,,e_LIMIT_BAL_140000+full4+late6,한도 140000 · 6월 전액 납부 · 4월 연체,33.0,315.0,False
+Credit,0,3,연체가 있는 고객 중 납부 시점이 불규칙한 경우를 생각할 수 있다.,4~8월 중 연체,56,2,,e_LIMIT_BAL_200000+idle3+late2,한도 200000 · 7월 미사용 · 8월 연체,25.0,475.0,False
+Credit,0,3,연체가 있는 고객 중 납부 시점이 불규칙한 경우를 생각할 수 있다.,4~8월 중 연체,56,3,,e_LIMIT_BAL_140000+late2+zero3,한도 140000 · 8월 연체 · 7월 청구액 0,24.0,255.0,False
+Credit,1,1,청구액이 없는 달이 낀 고객은 납부가 단속적일 수 있다.,4~7월 중 청구액 0,73,1,,e_LIMIT_BAL_230000+roll6+zero4,한도 230000 · 4월 이월 · 6월 청구액 0,31.0,394.0,False
+Credit,1,1,청구액이 없는 달이 낀 고객은 납부가 단속적일 수 있다.,4~7월 중 청구액 0,73,2,,e_LIMIT_BAL_100000+late4+zero5,한도 100000 · 6월 연체 · 5월 청구액 0,26.0,251.0,False
+Credit,1,1,청구액이 없는 달이 낀 고객은 납부가 단속적일 수 있다.,4~7월 중 청구액 0,73,3,,e_LIMIT_BAL_200000+late4+zero4,한도 200000 · 6월 연체 · 6월 청구액 0,23.0,291.0,False
+Credit,1,2,전액 납부 기록이 있는 고객 중 청구 단위로 결제하는 경우를 상정한다.,4~8월 중 전액 납부,73,1,,full2+roll3+unpaid2,8월 전액 납부 · 7월 이월 · 8월 납부액 0,113.0,1411.0,False
+Credit,1,2,전액 납부 기록이 있는 고객 중 청구 단위로 결제하는 경우를 상정한다.,4~8월 중 전액 납부,73,2,,e_LIMIT_BAL_140000+full4+late6,한도 140000 · 6월 전액 납부 · 4월 연체,31.0,268.0,False
+Credit,1,2,전액 납부 기록이 있는 고객 중 청구 단위로 결제하는 경우를 상정한다.,4~8월 중 전액 납부,73,3,,e_LIMIT_BAL_120000+full3+late4,한도 120000 · 7월 전액 납부 · 6월 연체,24.0,316.0,False
+Credit,1,3,한도가 낮은 고객은 소액을 자주 나눠 갚을 수 있다.,"한도 50,000 이하",0,1,후보 없음,,,,,
+Credit,2,1,납부 지연이 있는 고객은 청구와 실제 결제 사이 간격이 길어질 수 있다.,4~8월 중 연체,54,1,,late2+roll3+unpaid2,8월 연체 · 7월 이월 · 8월 납부액 0,104.0,2062.0,False
+Credit,2,1,납부 지연이 있는 고객은 청구와 실제 결제 사이 간격이 길어질 수 있다.,4~8월 중 연체,54,2,,e_LIMIT_BAL_100000+idle6+late4,한도 100000 · 4월 미사용 · 6월 연체,36.0,322.0,False
+Credit,2,1,납부 지연이 있는 고객은 청구와 실제 결제 사이 간격이 길어질 수 있다.,4~8월 중 연체,54,3,,e_LIMIT_BAL_120000+late4+zero6,한도 120000 · 6월 연체 · 4월 청구액 0,33.0,250.0,False
+Credit,2,2,한동안 쓰지 않은 보조 카드는 필요할 때만 정산할 수 있다.,4~8월 중 미사용,45,1,,idle5+roll4+unpaid2,5월 미사용 · 6월 이월 · 8월 납부액 0,75.0,2825.0,False
+Credit,2,2,한동안 쓰지 않은 보조 카드는 필요할 때만 정산할 수 있다.,4~8월 중 미사용,45,2,,e_LIMIT_BAL_260000+idle6+roll5,한도 260000 · 4월 미사용 · 5월 이월,45.0,555.0,False
+Credit,2,2,한동안 쓰지 않은 보조 카드는 필요할 때만 정산할 수 있다.,4~8월 중 미사용,45,3,,e_LIMIT_BAL_230000+idle2+roll4,한도 230000 · 8월 미사용 · 6월 이월,42.0,519.0,False
+Credit,2,3,한도가 큰 고객은 일시적으로 결제를 한 카드에 모을 수 있다.,"한도 240,000 초과",0,1,후보 없음,,,,,
+Credit,3,1,이월을 거치며 장기간 나눠 갚는 고객이 있을 수 있다.,4~8월 중 이월,43,1,,e_LIMIT_BAL_150000+idle2+roll4,한도 150000 · 8월 미사용 · 6월 이월,47.0,713.0,False
+Credit,3,1,이월을 거치며 장기간 나눠 갚는 고객이 있을 수 있다.,4~8월 중 이월,43,2,,e_LIMIT_BAL_210000+roll5+zero5,한도 210000 · 5월 이월 · 5월 청구액 0,44.0,644.0,False
+Credit,3,1,이월을 거치며 장기간 나눠 갚는 고객이 있을 수 있다.,4~8월 중 이월,43,3,,e_LIMIT_BAL_210000+roll6+zero4,한도 210000 · 4월 이월 · 6월 청구액 0,42.0,459.0,False
+Credit,3,2,전액을 납부하더라도 매달 결제 규모가 다른 고객이 있을 수 있다.,4~8월 중 전액 납부,48,1,,e_LIMIT_BAL_140000+full4+late6,한도 140000 · 6월 전액 납부 · 4월 연체,40.0,303.0,False
+Credit,3,2,전액을 납부하더라도 매달 결제 규모가 다른 고객이 있을 수 있다.,4~8월 중 전액 납부,48,2,,e_LIMIT_BAL_90000+full3+late5,한도 90000 · 7월 전액 납부 · 5월 연체,26.0,241.0,False
+Credit,3,2,전액을 납부하더라도 매달 결제 규모가 다른 고객이 있을 수 있다.,4~8월 중 전액 납부,48,3,,e_LIMIT_BAL_90000+full6+late5,한도 90000 · 4월 전액 납부 · 5월 연체,26.0,220.0,False
+Credit,3,3,사용 공백이 있는 고객은 소비와 정산을 특정 시기에만 몰아서 할 수 있다.,4~8월 중 미사용,26,1,,e_LIMIT_BAL_150000+idle2+roll4,한도 150000 · 8월 미사용 · 6월 이월,47.0,713.0,False
+Credit,3,3,사용 공백이 있는 고객은 소비와 정산을 특정 시기에만 몰아서 할 수 있다.,4~8월 중 미사용,26,2,,e_LIMIT_BAL_290000+idle5+roll4,한도 290000 · 5월 미사용 · 6월 이월,27.0,441.0,False
+Credit,3,3,사용 공백이 있는 고객은 소비와 정산을 특정 시기에만 몰아서 할 수 있다.,4~8월 중 미사용,26,3,,e_LIMIT_BAL_220000+idle3+late2,한도 220000 · 7월 미사용 · 8월 연체,27.0,173.0,False
+Credit,4,1,청구가 끊기는 고객은 간헐적인 소액 결제만 할 수 있다.,4~7월 중 청구액 0,81,1,,late6+high+zero6,"4월 연체 · 한도 230,000 초과 · 4월 청구액 0",5.0,961.0,True
+Credit,4,1,청구가 끊기는 고객은 간헐적인 소액 결제만 할 수 있다.,4~7월 중 청구액 0,81,2,,roll4+unpaid2+zero4,6월 이월 · 8월 납부액 0 · 6월 청구액 0,87.0,2847.0,False
+Credit,4,1,청구가 끊기는 고객은 간헐적인 소액 결제만 할 수 있다.,4~7월 중 청구액 0,81,3,,e_LIMIT_BAL_130000+roll6+zero4,한도 130000 · 4월 이월 · 6월 청구액 0,38.0,535.0,False
+Credit,4,2,일시적 자금 부족으로 납부가 늦어진 고객을 가정한다.,4~8월 중 연체,52,1,,late2+roll3+unpaid2,8월 연체 · 7월 이월 · 8월 납부액 0,126.0,2260.0,False
+Credit,4,2,일시적 자금 부족으로 납부가 늦어진 고객을 가정한다.,4~8월 중 연체,52,2,,e_LIMIT_BAL_140000+late2+zero3,한도 140000 · 8월 연체 · 7월 청구액 0,24.0,239.0,False
+Credit,4,2,일시적 자금 부족으로 납부가 늦어진 고객을 가정한다.,4~8월 중 연체,52,3,,e_LIMIT_BAL_140000+full4+late6,한도 140000 · 6월 전액 납부 · 4월 연체,23.0,316.0,False
+Credit,4,3,이월을 하면서 두 달 이상에 걸쳐 큰 금액을 상환하는 상황을 생각한다.,4~8월 중 이월,35,1,,e_LIMIT_BAL_360000+idle5+roll4,한도 360000 · 5월 미사용 · 6월 이월,94.0,638.0,False
+Credit,4,3,이월을 하면서 두 달 이상에 걸쳐 큰 금액을 상환하는 상황을 생각한다.,4~8월 중 이월,35,2,,e_LIMIT_BAL_230000+idle2+roll4,한도 230000 · 8월 미사용 · 6월 이월,51.0,532.0,False
+Credit,4,3,이월을 하면서 두 달 이상에 걸쳐 큰 금액을 상환하는 상황을 생각한다.,4~8월 중 이월,35,3,,e_LIMIT_BAL_500000+idle4+roll3,한도 500000 · 6월 미사용 · 7월 이월,49.0,548.0,False
+Shoppers,0,1,재방문자가 원하는 정보를 찾지 못해 탐색을 반복할 수 있다.,재방문,1,1,,e_ProductRelated_5+e_TrafficType_5+return,상품 페이지 수 5 · 유입 경로 5 · 재방문,5.0,311.0,False
+Shoppers,0,2,주말에 여러 제품을 여유 있게 비교할 수 있다.,주말 방문,2,1,,e_Browser_1+e_Informational_5+weekend,브라우저 1 · 정보 페이지 수 5 · 주말 방문,8.0,740.0,False
+Shoppers,0,2,주말에 여러 제품을 여유 있게 비교할 수 있다.,주말 방문,2,2,,May+e_Informational_5+weekend,5월 방문 · 정보 페이지 수 5 · 주말 방문,7.0,749.0,False
+Shoppers,0,3,첫 방문에 상품을 충분히 살펴보는 사람이 있을 수 있다.,신규 방문,33,1,,e_Informational_1+e_TrafficType_6+new,정보 페이지 수 1 · 유입 경로 6 · 신규 방문,15.0,190.0,False
+Shoppers,0,3,첫 방문에 상품을 충분히 살펴보는 사람이 있을 수 있다.,신규 방문,33,2,,e_ProductRelated_3+e_TrafficType_1+new,상품 페이지 수 3 · 유입 경로 1 · 신규 방문,15.0,164.0,False
+Shoppers,0,3,첫 방문에 상품을 충분히 살펴보는 사람이 있을 수 있다.,신규 방문,33,3,,Mar+e_Administrative_8+new,3월 방문 · 계정 페이지 수 8 · 신규 방문,8.0,285.0,False
+Shoppers,1,1,정보 페이지까지 찾는 과정에서 구매 전 불확실성이 남을 수 있다.,정보 페이지 방문,3,1,,Mar+e_TrafficType_11+info,3월 방문 · 유입 경로 11 · 정보 페이지 방문,8.0,338.0,False
+Shoppers,1,1,정보 페이지까지 찾는 과정에서 구매 전 불확실성이 남을 수 있다.,정보 페이지 방문,3,2,,e_Administrative_2+e_OperatingSystems_4+info,계정 페이지 수 2 · 운영체제 4 · 정보 페이지 방문,8.0,256.0,False
+Shoppers,1,1,정보 페이지까지 찾는 과정에서 구매 전 불확실성이 남을 수 있다.,정보 페이지 방문,3,3,,e_Administrative_3+e_OperatingSystems_4+info,계정 페이지 수 3 · 운영체제 4 · 정보 페이지 방문,6.0,241.0,False
+Shoppers,1,2,계정 관련 절차가 상품 탐색을 방해하는 상황을 가정한다.,계정 페이지 방문,6,1,,admin+e_ProductRelated_2+e_TrafficType_13,계정 페이지 방문 · 상품 페이지 수 2 · 유입 경로 13,18.0,394.0,False
+Shoppers,1,2,계정 관련 절차가 상품 탐색을 방해하는 상황을 가정한다.,계정 페이지 방문,6,2,,admin+e_Month_Feb+typical,계정 페이지 방문 · 방문 월 Feb · 상품 페이지 1개 열람,7.0,60.0,False
+Shoppers,1,2,계정 관련 절차가 상품 탐색을 방해하는 상황을 가정한다.,계정 페이지 방문,6,3,,admin+e_ProductRelated_3+e_TrafficType_13,계정 페이지 방문 · 상품 페이지 수 3 · 유입 경로 13,9.0,409.0,False
+Shoppers,1,3,평일에 계획한 상품을 비교하는 방문이 있을 수 있다.,평일 방문,0,1,후보 없음,,,,,
+Shoppers,2,1,주말에 다른 활동을 병행하며 상품을 고를 수 있다.,주말 방문,53,1,,weekend+info+typical,주말 방문 · 정보 페이지 방문 · 상품 페이지 1개 열람,6.0,278.0,True
+Shoppers,2,1,주말에 다른 활동을 병행하며 상품을 고를 수 있다.,주말 방문,53,2,,e_OperatingSystems_3+return+weekend,운영체제 3 · 재방문 · 주말 방문,46.0,2355.0,False
+Shoppers,2,1,주말에 다른 활동을 병행하며 상품을 고를 수 있다.,주말 방문,53,3,,e_Browser_4+return+weekend,브라우저 4 · 재방문 · 주말 방문,13.0,1173.0,False
+Shoppers,2,2,재방문자가 후보 상품을 순차적으로 대조할 수 있다.,재방문,2,1,,e_OperatingSystems_3+return+weekend,운영체제 3 · 재방문 · 주말 방문,46.0,2355.0,False
+Shoppers,2,2,재방문자가 후보 상품을 순차적으로 대조할 수 있다.,재방문,2,2,,e_Browser_4+return+weekend,브라우저 4 · 재방문 · 주말 방문,13.0,1173.0,False
+Shoppers,2,3,계정 페이지를 건너뛰고 상품 탐색에 집중할 수 있다.,계정 페이지 미방문,9,1,,e_Informational_4+e_TrafficType_3+noadmin,정보 페이지 수 4 · 유입 경로 3 · 계정 페이지 미방문,8.0,1112.0,False
+Shoppers,2,3,계정 페이지를 건너뛰고 상품 탐색에 집중할 수 있다.,계정 페이지 미방문,9,2,,e_Browser_4+e_Informational_2+noadmin,브라우저 4 · 정보 페이지 수 2 · 계정 페이지 미방문,7.0,464.0,False
+Shoppers,2,3,계정 페이지를 건너뛰고 상품 탐색에 집중할 수 있다.,계정 페이지 미방문,9,3,,e_Informational_3+e_Month_Jul+noadmin,정보 페이지 수 3 · 방문 월 Jul · 계정 페이지 미방문,7.0,207.0,False
+Shoppers,3,1,첫 방문자가 메뉴를 익히느라 여러 상품을 오갈 수 있다.,신규 방문,14,1,,e_Administrative_8+e_TrafficType_1+new,계정 페이지 수 8 · 유입 경로 1 · 신규 방문,16.0,110.0,False
+Shoppers,3,1,첫 방문자가 메뉴를 익히느라 여러 상품을 오갈 수 있다.,신규 방문,14,2,,Mar+e_Administrative_8+new,3월 방문 · 계정 페이지 수 8 · 신규 방문,14.0,298.0,False
+Shoppers,3,1,첫 방문자가 메뉴를 익히느라 여러 상품을 오갈 수 있다.,신규 방문,14,3,,e_Informational_4+e_TrafficType_1+new,정보 페이지 수 4 · 유입 경로 1 · 신규 방문,11.0,84.0,False
+Shoppers,3,2,재방문자가 특정 상품에 집중해 상세 내용을 읽을 수 있다.,재방문,1,1,,e_ProductRelated_5+e_TrafficType_5+return,상품 페이지 수 5 · 유입 경로 5 · 재방문,5.0,295.0,False
+Shoppers,3,3,계정 문제를 해결하는 과정에서 상품 비교가 중단될 수 있다.,계정 페이지 방문,0,1,후보 없음,,,,,
+Shoppers,4,1,신규 방문자가 상품 설명을 이해하는 데 시간이 들 수 있다.,신규 방문,58,1,,new+typical+Mar,신규 방문 · 상품 페이지 1개 열람 · 3월 방문,10.0,195.0,True
+Shoppers,4,1,신규 방문자가 상품 설명을 이해하는 데 시간이 들 수 있다.,신규 방문,58,2,,e_Administrative_2+e_ProductRelated_4+new,계정 페이지 수 2 · 상품 페이지 수 4 · 신규 방문,9.0,83.0,False
+Shoppers,4,1,신규 방문자가 상품 설명을 이해하는 데 시간이 들 수 있다.,신규 방문,58,3,,e_ProductRelated_13+e_TrafficType_4+new,상품 페이지 수 13 · 유입 경로 4 · 신규 방문,9.0,77.0,False
+Shoppers,4,2,평일의 짧은 휴식 중 여러 상품을 빠르게 훑을 수 있다.,평일 방문,0,1,후보 없음,,,,,
+Shoppers,4,3,정보를 찾아본 뒤 상품의 세부 조건을 집중적으로 비교할 수 있다.,정보 페이지 방문,44,1,,e_Browser_6+few+info,브라우저 6 · 상품 페이지 소수 열람 (≤7) · 정보 페이지 방문,14.0,190.0,False
+Shoppers,4,3,정보를 찾아본 뒤 상품의 세부 조건을 집중적으로 비교할 수 있다.,정보 페이지 방문,44,2,,e_ProductRelated_4+e_TrafficType_3+info,상품 페이지 수 4 · 유입 경로 3 · 정보 페이지 방문,9.0,371.0,False
+Shoppers,4,3,정보를 찾아본 뒤 상품의 세부 조건을 집중적으로 비교할 수 있다.,정보 페이지 방문,44,3,,Dec+e_TrafficType_20+info,12월 방문 · 유입 경로 20 · 정보 페이지 방문,8.0,355.0,False

@@ -4,6 +4,10 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 관측 집단 확장과 미관측 조건 생성의 분리
+
+[미팅 자료 위치](2026-12-28-types/) · [기본 생성](2026-12-28-types/results/benchmark.csv) · [부분집단 평가](2026-12-28-types/results/summary.csv) · [집단별 예측](2026-12-28-types/results/tasks.csv) · [UMAP](2026-12-28-types/Joint_UMAP_by_dataset.pdf)
+
 ## 행동 관계를 다시 명세한 실험
 
 [세 문장 비교](2026-12-28-specification/) · [세 실험과 결과](2026-12-28-aligned/) · [고유 입력 수를 맞춘 비교](2026-12-28-aligned/results/exact_budget.csv)
