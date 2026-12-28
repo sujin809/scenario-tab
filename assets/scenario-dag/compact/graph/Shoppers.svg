@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="412" viewBox="0 0 1800 412" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Shoppers · Type 2 · 3월에 처음 방문해 상품 페이지를 하나만 본 이용자</title>
+<desc id="desc">방문 시점은 3월   ·   방문자 유형은 신규   ·   상품 페이지 열람 수는 1개. 보라색은 시나리오 조건, 청록색은 별도로 지정하지 않은 변수다. 상품 페이지 수가 같아도 열람 시간과 종료율은 달라질 수 있다. 열람 시간은 기록된 값이 0인 경우와 0을 초과한 경우로 묶었다.</desc>
+<g font-family="Liberation Sans, Noto Sans KR, Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="1800" height="412" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g id="key">
+<text x="60" y="58" font-size="40" fill="#162E46" font-weight="700" text-anchor="start" letter-spacing="-0.7" xml:space="preserve">Shoppers</text>
+<path d="M273 28 v31" fill="none" stroke="#CCD8E2" stroke-width="2.5"/>
+<text x="298" y="55" font-size="30" fill="#536578" font-weight="700" text-anchor="start" letter-spacing="0" xml:space="preserve">Type 2</text>
+<rect x="1333" y="30" width="26" height="26" rx="6" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.2"/>
+<text x="1373" y="53" font-size="27" fill="#6A3895" font-weight="700" text-anchor="start" letter-spacing="-0.5" xml:space="preserve">시나리오 조건</text>
+<rect x="1586" y="30" width="26" height="26" rx="6" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.2"/>
+<text x="1626" y="53" font-size="27" fill="#06675F" font-weight="700" text-anchor="start" letter-spacing="-0.5" xml:space="preserve">생성값</text>
+</g>
+<g id="dependencies">
+<g id="Month-to-Weekend">
+<path d="M313 214 H351" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M313 214 H351" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(362,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="Month-to-VisitorType">
+<path d="M216 160 V142 Q216 120 238 120 H738 Q760 120 760 142 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M216 160 V142 Q216 120 238 120 H738 Q760 120 760 142 V143" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(760,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="Weekend-to-VisitorType">
+<path d="M593 214 H631" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M593 214 H631" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(642,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="VisitorType-to-ProductRelated">
+<path d="M873 214 H911" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M873 214 H911" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(922,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="Month-to-ProductRelated">
+<path d="M168 160 V112 Q168 90 190 90 H1018 Q1040 90 1040 112 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M168 160 V112 Q168 90 190 90 H1018 Q1040 90 1040 112 V143" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1040,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="ProductRelated-to-ProductRelated_Duration">
+<path d="M1153 214 H1191" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1153 214 H1191" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1202,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="VisitorType-to-ProductRelated_Duration">
+<path d="M760 268 V336 Q760 358 782 358 H1298 Q1320 358 1320 336 V285" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M760 268 V336 Q760 358 782 358 H1298 Q1320 358 1320 336 V285" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1320,273) rotate(-90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="ProductRelated-to-ExitRates">
+<path d="M1085 160 V128 Q1085 106 1107 106 H1578 Q1600 106 1600 128 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1085 160 V128 Q1085 106 1107 106 H1578 Q1600 106 1600 128 V143" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1600,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="ProductRelated_Duration-to-ExitRates">
+<path d="M1433 214 H1471" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1433 214 H1471" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1482,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g id="variables">
+<g id="node-Month">
+<rect x="88" y="160" width="224" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="200" y="201" font-size="25" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">방문 월</text>
+<text x="200" y="242" font-size="33" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">3월</text>
+</g>
+<g id="node-Weekend">
+<rect x="368" y="160" width="224" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="480" y="225" font-size="31" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">주말 여부</text>
+</g>
+<g id="node-VisitorType">
+<rect x="648" y="160" width="224" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="760" y="201" font-size="25" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">방문자 유형</text>
+<text x="760" y="242" font-size="33" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">신규</text>
+</g>
+<g id="node-ProductRelated">
+<rect x="928" y="160" width="224" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="1040" y="201" font-size="25" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">상품 페이지 수</text>
+<text x="1040" y="242" font-size="33" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">1개</text>
+</g>
+<g id="node-ProductRelated_Duration">
+<rect x="1208" y="160" width="224" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="1320" y="225" font-size="31" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">상품 열람 시간</text>
+</g>
+<g id="node-ExitRates">
+<rect x="1488" y="160" width="224" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="1600" y="225" font-size="31" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">종료율</text>
+</g>
+</g>
+</g>
+</svg>

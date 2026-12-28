@@ -1,5 +1,7 @@
 # 시나리오에서 합성 행까지
 
+[그래프만 보기](compact/graph/Scenario_DAG.pdf) · [합성 예시와 함께 보기](compact/Scenario_DAG.pdf) · [PNG와 편집용 SVG](compact/)
+
 [그림 네 장을 모은 PDF](Scenario_DAG.pdf) · [생성 방법](../../research/METHOD.md) · [실험 설정과 결과](../../research/experiments/2026-12-28-observed/)
 
 **보라색**은 시나리오에서 값이나 범위를 지정한 열이고 **청록색**은 모형이 다른 변수를 참조해 값을 뽑는 열이다. 화살표는 출발점의 값을 도착점에서 참조한다는 뜻이다. 시간 순서나 인과관계를 나타내지는 않는다.

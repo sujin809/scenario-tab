@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="412" viewBox="0 0 1800 412" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Adult · Type 2 · 별거 중이며 연방정부에서 주 35시간 미만 일하는 사람</title>
+<desc id="desc">혼인 상태는 별거   ·   근무처는 연방정부   ·   주당 근로시간은 35시간 미만. 보라색은 시나리오 조건, 청록색은 별도로 지정하지 않은 변수다. 직업은 근무처, 학력, 성별과 나이를 참조해 생성한다. 주당 근로시간은 35시간 미만인 범위에서 달라질 수 있다.</desc>
+<g font-family="Liberation Sans, Noto Sans KR, Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="1800" height="412" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g id="key">
+<text x="60" y="58" font-size="40" fill="#162E46" font-weight="700" text-anchor="start" letter-spacing="-0.7" xml:space="preserve">Adult</text>
+<path d="M186 28 v31" fill="none" stroke="#CCD8E2" stroke-width="2.5"/>
+<text x="211" y="55" font-size="30" fill="#536578" font-weight="700" text-anchor="start" letter-spacing="0" xml:space="preserve">Type 2</text>
+<rect x="1333" y="30" width="26" height="26" rx="6" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.2"/>
+<text x="1373" y="53" font-size="27" fill="#6A3895" font-weight="700" text-anchor="start" letter-spacing="-0.5" xml:space="preserve">시나리오 조건</text>
+<rect x="1586" y="30" width="26" height="26" rx="6" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.2"/>
+<text x="1626" y="53" font-size="27" fill="#06675F" font-weight="700" text-anchor="start" letter-spacing="-0.5" xml:space="preserve">생성값</text>
+</g>
+<g id="dependencies">
+<g id="age-to-education">
+<path d="M313 214 H351" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M313 214 H351" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(362,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="age-to-marital-status">
+<path d="M200 160 V142 Q200 120 222 120 H738 Q760 120 760 142 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M200 160 V142 Q200 120 222 120 H738 Q760 120 760 142 V143" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(760,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="education-to-marital-status">
+<path d="M593 214 H631" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M593 214 H631" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(642,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="education-to-workclass">
+<path d="M505 268 V286 Q505 306 525 306 H1020 Q1040 306 1040 286 V285" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M505 268 V286 Q505 306 525 306 H1020 Q1040 306 1040 286 V285" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1040,273) rotate(-90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="age-to-workclass">
+<path d="M147 160 V112 Q147 90 169 90 H993 Q1015 90 1015 112 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M147 160 V112 Q147 90 169 90 H993 Q1015 90 1015 112 V143" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1015,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="workclass-to-occupation">
+<path d="M1153 214 H1191" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1153 214 H1191" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1202,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="education-to-occupation">
+<path d="M455 268 V310 Q455 332 477 332 H1272 Q1294 332 1294 310 V285" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M455 268 V310 Q455 332 477 332 H1272 Q1294 332 1294 310 V285" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1294,273) rotate(-90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="age-to-occupation">
+<path d="M200 268 V337 Q200 359 222 359 H1324 Q1346 359 1346 337 V285" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M200 268 V337 Q200 359 222 359 H1324 Q1346 359 1346 337 V285" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1346,273) rotate(-90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="occupation-to-hours-per-week">
+<path d="M1433 214 H1471" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1433 214 H1471" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1482,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="workclass-to-hours-per-week">
+<path d="M1065 160 V112 Q1065 90 1087 90 H1578 Q1600 90 1600 112 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1065 160 V112 Q1065 90 1087 90 H1578 Q1600 90 1600 112 V143" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1600,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="age-to-hours-per-week">
+<path d="M147 268 V364 Q147 386 169 386 H1578 Q1600 386 1600 364 V285" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M147 268 V364 Q147 386 169 386 H1578 Q1600 386 1600 364 V285" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1600,273) rotate(-90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g id="variables">
+<g id="node-age">
+<rect x="88" y="160" width="224" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="200" y="225" font-size="31" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">나이</text>
+</g>
+<g id="node-education">
+<rect x="368" y="160" width="224" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="480" y="225" font-size="31" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">학력</text>
+</g>
+<g id="node-marital-status">
+<rect x="648" y="160" width="224" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="760" y="201" font-size="25" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">혼인 상태</text>
+<text x="760" y="242" font-size="33" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">별거</text>
+</g>
+<g id="node-workclass">
+<rect x="928" y="160" width="224" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="1040" y="201" font-size="25" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">근무처</text>
+<text x="1040" y="242" font-size="33" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">연방정부</text>
+</g>
+<g id="node-occupation">
+<rect x="1208" y="160" width="224" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="1320" y="225" font-size="31" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">직업</text>
+</g>
+<g id="node-hours-per-week">
+<rect x="1488" y="160" width="224" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="1600" y="201" font-size="25" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">주당 근로시간</text>
+<text x="1600" y="242" font-size="33" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">35시간 미만</text>
+</g>
+</g>
+</g>
+</svg>

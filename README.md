@@ -92,11 +92,11 @@ SJDS는 이런 집단이 어떤 상황에서 나타나고 어떤 행동을 공�
 
 ### 시나리오에서 합성 행까지
 
-![Shoppers에서 방문 월과 방문자 유형, 상품 페이지 수를 지정하고 주말 여부와 상품 열람 시간, 종료율을 생성한 사례](assets/scenario-dag/Shoppers.png)
+![Shoppers에서 방문 월과 방문자 유형, 상품 페이지 수를 지정하고 주말 여부와 상품 열람 시간, 종료율을 생성한 사례](assets/scenario-dag/compact/Shoppers.png)
 
 **3월에 처음 방문해 상품 페이지를 하나만 본 이용자**를 예로 들었습니다. 보라색으로 표시한 세 조건을 동시에 만족한 방문은 학습표에 없었습니다. 이 조건으로 합성한 4,500행에서는 주말 여부, 상품 열람 시간, 종료율이 달라졌습니다. 그림은 조건에 맞는 행을 생성하는 과정을 보여 줍니다. 이 사례의 행동 가설은 근거가 부족해 검증을 보류했습니다.
 
-[세 데이터셋의 DAG 예시와 생성 근거](assets/scenario-dag/) · [Type 1과 Type 2의 조건 비교](assets/scenario-dag/Comparison.png) · [그림 모음 PDF](assets/scenario-dag/Scenario_DAG.pdf)
+[그래프만 보기](assets/scenario-dag/compact/graph/Scenario_DAG.pdf) · [합성 예시와 함께 보기](assets/scenario-dag/compact/Scenario_DAG.pdf) · [세 데이터셋의 DAG 예시와 생성 근거](assets/scenario-dag/) · [Type 1과 Type 2의 조건 비교](assets/scenario-dag/Comparison.png) · [그림 모음 PDF](assets/scenario-dag/Scenario_DAG.pdf)
 
 ## 시나리오 유형
 

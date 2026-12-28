@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="412" viewBox="0 0 1800 412" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Credit · Type 2 · 5월 청구액이 없었지만 6월에 연체한 고객</title>
+<desc id="desc">신용한도 10만 대만달러   ·   5월 청구액 0   ·   6월 연체. 보라색은 시나리오 조건, 청록색은 별도로 지정하지 않은 변수다. 월별 모형은 6월 상환 상태도 참조해 5월 청구액을 생성한다. 이후 5월 청구액이 0인 행만 남겼다.</desc>
+<g font-family="Liberation Sans, Noto Sans KR, Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="1800" height="412" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g id="key">
+<text x="60" y="58" font-size="40" fill="#162E46" font-weight="700" text-anchor="start" letter-spacing="-0.7" xml:space="preserve">Credit</text>
+<path d="M200 28 v31" fill="none" stroke="#CCD8E2" stroke-width="2.5"/>
+<text x="225" y="55" font-size="30" fill="#536578" font-weight="700" text-anchor="start" letter-spacing="0" xml:space="preserve">Type 2</text>
+<rect x="1333" y="30" width="26" height="26" rx="6" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.2"/>
+<text x="1373" y="53" font-size="27" fill="#6A3895" font-weight="700" text-anchor="start" letter-spacing="-0.5" xml:space="preserve">시나리오 조건</text>
+<rect x="1586" y="30" width="26" height="26" rx="6" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.2"/>
+<text x="1626" y="53" font-size="27" fill="#06675F" font-weight="700" text-anchor="start" letter-spacing="-0.5" xml:space="preserve">생성값</text>
+<path d="M1063 43h45" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1063 43h45" fill="none" stroke="#12827F" stroke-width="3.8" stroke-dasharray="9 7"/>
+<g transform="translate(1122,43) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#12827F" stroke="#12827F" stroke-width="2"/>
+</g>
+<text x="1140" y="52" font-size="26" fill="#086C68" font-weight="700" text-anchor="start" letter-spacing="-0.35" xml:space="preserve">월별 모형</text>
+</g>
+<g id="dependencies">
+<g id="EDUCATION-to-MARRIAGE">
+<path d="M273 214 H311" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M273 214 H311" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(322,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="MARRIAGE-to-AGE">
+<path d="M513 214 H551" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M513 214 H551" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(562,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="EDUCATION-to-AGE">
+<path d="M180 160 V114 Q180 92 202 92 H638 Q660 92 660 114 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M180 160 V114 Q180 92 202 92 H638 Q660 92 660 114 V143" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(660,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="AGE-to-LIMIT_BAL">
+<path d="M753 214 H791" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M753 214 H791" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(802,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="LIMIT_BAL-to-PAY_4">
+<path d="M993 214 H1031" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M993 214 H1031" fill="none" stroke="#73869C" stroke-width="3.8"/>
+<g transform="translate(1042,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#73869C" stroke="#73869C" stroke-width="2"/>
+</g>
+</g>
+<g id="LIMIT_BAL-to-BILL_AMT5">
+<path d="M900 160 V114 Q900 92 922 92 H1358 Q1380 92 1380 114 V143" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M900 160 V114 Q900 92 922 92 H1358 Q1380 92 1380 114 V143" fill="none" stroke="#12827F" stroke-width="3.8" stroke-dasharray="9 7"/>
+<g transform="translate(1380,155) rotate(90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#12827F" stroke="#12827F" stroke-width="2"/>
+</g>
+</g>
+<g id="PAY_4-to-BILL_AMT5">
+<path d="M1233 214 H1271" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1233 214 H1271" fill="none" stroke="#12827F" stroke-width="3.8" stroke-dasharray="9 7"/>
+<g transform="translate(1282,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#12827F" stroke="#12827F" stroke-width="2"/>
+</g>
+</g>
+<g id="LIMIT_BAL-to-PAY_AMT4">
+<path d="M900 268 V365 Q900 387 922 387 H1613 Q1635 387 1635 365 V285" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M900 268 V365 Q900 387 922 387 H1613 Q1635 387 1635 365 V285" fill="none" stroke="#12827F" stroke-width="3.8" stroke-dasharray="9 7"/>
+<g transform="translate(1635,273) rotate(-90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#12827F" stroke="#12827F" stroke-width="2"/>
+</g>
+</g>
+<g id="PAY_4-to-PAY_AMT4">
+<path d="M1140 268 V324 Q1140 346 1162 346 H1567 Q1589 346 1589 324 V285" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1140 268 V324 Q1140 346 1162 346 H1567 Q1589 346 1589 324 V285" fill="none" stroke="#12827F" stroke-width="3.8" stroke-dasharray="9 7"/>
+<g transform="translate(1589,273) rotate(-90)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#12827F" stroke="#12827F" stroke-width="2"/>
+</g>
+</g>
+<g id="BILL_AMT5-to-PAY_AMT4">
+<path d="M1473 214 H1511" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M1473 214 H1511" fill="none" stroke="#12827F" stroke-width="3.8" stroke-dasharray="9 7"/>
+<g transform="translate(1522,214) rotate(0)">
+<path d="M-16 -8 L0 0 L-16 8 Z" fill="#12827F" stroke="#12827F" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g id="variables">
+<g id="node-EDUCATION">
+<rect x="88" y="160" width="184" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="180" y="225" font-size="30" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">학력</text>
+</g>
+<g id="node-MARRIAGE">
+<rect x="328" y="160" width="184" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="420" y="225" font-size="30" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">혼인 상태</text>
+</g>
+<g id="node-AGE">
+<rect x="568" y="160" width="184" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="660" y="225" font-size="30" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">나이</text>
+</g>
+<g id="node-LIMIT_BAL">
+<rect x="808" y="160" width="184" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="900" y="201" font-size="24" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">신용한도</text>
+<text x="900" y="242" font-size="29" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">NT$ 100,000</text>
+</g>
+<g id="node-PAY_4">
+<rect x="1048" y="160" width="184" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="1140" y="201" font-size="24" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">6월 상환 상태</text>
+<text x="1140" y="242" font-size="29" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">연체</text>
+</g>
+<g id="node-BILL_AMT5">
+<rect x="1288" y="160" width="184" height="108" rx="18" fill="#F2EBFB" stroke="#A47ACC" stroke-width="2.5"/>
+<text x="1380" y="201" font-size="24" fill="#6A3895" font-weight="400" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">5월 청구액</text>
+<text x="1380" y="242" font-size="29" fill="#6A3895" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">NT$ 0</text>
+</g>
+<g id="node-PAY_AMT4">
+<rect x="1528" y="160" width="184" height="108" rx="18" fill="#E3F5F2" stroke="#60B5A6" stroke-width="2.5"/>
+<text x="1620" y="225" font-size="30" fill="#06675F" font-weight="700" text-anchor="middle" letter-spacing="-0.35" xml:space="preserve">6월 납부액</text>
+</g>
+</g>
+</g>
+</svg>
