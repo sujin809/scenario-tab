@@ -1,6 +1,6 @@
 # SJDS
 
-**[현재 설정과 실험 1·2·3](research/experiments/2026-12-28-verified-scenarios/)** · [결과 엑셀](research/experiments/2026-12-28-verified-scenarios/Results.xlsx) · [세 데이터셋 공유 UMAP](research/experiments/2026-12-28-verified-scenarios/Shared_UMAP.pdf) · [전체 원본을 회색으로 표시한 네 칸 그림](research/experiments/2026-12-28-verified-scenarios/All_real_UMAP.pdf) · [생성 후 검증](research/experiments/2026-12-28-verified-scenarios/results/verification.csv)
+**[현재 설정과 실험 1·2·3](research/experiments/2026-12-28-expansion/)** · [결과 엑셀](research/experiments/2026-12-28-expansion/Results.xlsx) · [세 데이터셋 공유 UMAP](research/experiments/2026-12-28-expansion/Shared_UMAP.pdf) · [전체 원본을 회색으로 표시한 네 칸 그림](research/experiments/2026-12-28-expansion/All_real_UMAP.pdf) · [생성 후 검증](research/experiments/2026-12-28-expansion/results/verification.csv)
 
 [이전 실험의 시나리오별 DAG](research/experiments/2026-12-28-edges/) · [지정한 조합을 가리는 예비 실험](research/experiments/2026-12-28-masked-type2a/)
 
@@ -45,18 +45,17 @@ SJDS의 생성 과정은 다섯 단계로 설계했습니다.
 | 유형 | 생성하려는 집단 | 생성 방법 | 검증 기준 |
 |---|---|---|---|
 | **Type 1 · 기존 집단 재현** | 학습표에 관측된 집단 | Adaptive DAG로 학습한 분포에서 추출 | 변수 간 관계와 예측 성능을 얼마나 보존하는가? |
-| **Type 2-A · 지정한 조합 복원** | 실제로 있던 조건을 알려 주고 해당 집단 전체를 가린 경우 | 나머지 학습표로 Type 1과 조건부 Adaptive DAG를 다시 학습 | Type 1이 놓친 저밀도 실측과 미지정 변수의 분포를 복원하는가? |
-| **Type 2-B · 미관측 집단 제안** | 가린 집단에 대한 정보 없이 상황과 행동을 제안한 경우 | LLM의 가설과 학습 통계로 정한 조건을 Adaptive DAG에 반영 | 가린 실측에 같은 조건과 행동이 있으며 Type 1이 놓친 실측에 반복해서 도달하는가? |
+| **Type 2 · 시나리오 기반 분포 확장** | 관측한 관계에 근거해 제안한 미관측 집단 | 조건부 Adaptive DAG로 생성하고 주요 관계의 빈도를 보존하면서 Type 1에서 드문 후보를 우선 선택 | 저밀도 실측에 추가로 도달하고, 가설이 예측한 행동도 나타나는가? |
 
-두 유형 모두 생성기에 주어진 표에 세 조건을 함께 만족한 행이 0건입니다. **생성할 조건을 제공받았는지, 남은 자료에서 제안했는지**로 구분합니다. 저밀도와 새 영역에 도달하는 정도는 실제 결과로 판단합니다. UMAP에서 점이 멀리 떨어져 있어도 실제로 새로운 집단을 발견했다고 단정할 수 없습니다.
+이번 실험에서는 기존 2-A와 2-B를 **같은 Type 2를 검증하는 두 실험**으로 다룹니다. 실제 조합을 알려 주고 모두 가리는 경우에는 생성 능력을, 네 군집만 보고 상황과 조건을 제안하게 하는 경우에는 발견 가능성까지 평가합니다. 두 경우 모두 생성기가 받은 표에서 세 조건의 동시 관측은 0건입니다. 저밀도 도달과 새로운 행동의 근거는 따로 측정합니다.
 
 기존 표에서 드문 조건을 만족하는 행을 더 많이 뽑기만 해도 변수 간 관계가 달라 보일 수 있습니다. [Credit·Adult·Shoppers 사례](research/experiments/2026-12-27-reweighting/)와 [이 효과를 구분하기 위해 검토 중인 기준](research/SCENARIO_EVIDENCE.md)을 함께 기록했습니다.
 
 ### 실험 설계
 
 1. **기존 분포 재현** — Adult, Credit, Shoppers에서 기존 합성 방법과 비교합니다. 변수 쌍의 분포 차이(Pairwise TVD), 실측과 합성 행의 판별 성능(C2ST), 합성표로 학습해 실측표에서 평가한 AUC와 F1을 측정하고 UMAP으로 분포를 확인합니다.
-2. **지정한 조합 복원과 미관측 집단 제안** — 평가자가 실제 표에서 한 군집을 통째로 가립니다. 2-B는 남은 네 군집만 보고 제안합니다. 2-A는 이 네 군집에서 지정한 조합을 추가로 가리고 복원합니다. 시나리오의 조건을 충족하는 가린 실측이 있는지, 그중 같은 조건을 만족하는 가까운 합성 이웃이 생긴 사례가 있는지 먼저 확인합니다. 전체 군집 복원율은 보조 지표로 기록합니다. 기존 집단과 구별되는 공통점, 지정하지 않은 변수의 분포와 관계, 집단 내 다양성도 검증합니다.
-3. **집단별 예측 효용** — 각 집단에서 두드러진 행동을 예측 과제로 정합니다. 예를 들어 연체가 반복된 집단에서는 이번 달 잔액을 이월한 고객 중 다음 달에 연체한 고객을 예측합니다. 실측만 사용한 경우와 실측 재추출, Type 1, 해당 Type 2 하위 유형을 각각 같은 수만큼 추가한 경우를 비교합니다.
+2. **지정한 조합 복원과 미관측 집단 제안** — 평가자가 실제 표에서 한 군집을 통째로 가립니다. 자체 제안 실험에서는 남은 네 군집만 보고 제안합니다. 지정 복원 실험에서는 이 네 군집에서 지정한 조합을 추가로 가리고 복원합니다. 시나리오의 조건을 충족하는 가린 실측이 있는지, 그중 같은 조건을 만족하는 가까운 합성 이웃이 생긴 사례가 있는지 먼저 확인합니다. 초기 Type 1이 놓친 실측을 얼마나 더 복원하는지 봅니다. 기존 집단과 구별되는 공통점, 지정하지 않은 변수의 분포와 관계, 집단 내 다양성도 검증합니다.
+3. **집단별 예측 효용** — 각 집단에서 두드러진 행동을 예측 과제로 정합니다. 예를 들어 연체가 반복된 집단에서는 이번 달 잔액을 이월한 고객 중 다음 달에 연체한 고객을 예측합니다. 실측만 사용한 경우와 실측 재추출, 일반 및 저밀도 우선 Type 1, 밀도 선택 전 시나리오와 최종 Type 2를 각각 같은 수만큼 추가한 경우를 비교합니다.
 
 **군집화는 평가 단계에서만 사용합니다.** [공통 분할 실험](research/experiments/2026-12-28-common/)에서는 세 데이터셋에 같은 특성 선정 기준을 적용해 실측을 다섯 집단으로 나눴습니다. 한 집단을 통째로 가리고 나머지 네 집단의 학습 집계와 변수 설명으로 시나리오를 제안했습니다. 가린 집단의 통계, 군집 배정과 정답은 제안에 제공하지 않았습니다.
 
@@ -64,7 +63,15 @@ SJDS의 생성 과정은 다섯 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
-### 지정한 조합 복원과 미관측 집단 제안
+### 시나리오가 Type 1이 놓친 실제 사례를 채웠는가?
+
+[통합 Type 2 실험](research/experiments/2026-12-28-expansion/)에서 초기 Type 1 1만 행이 놓친 저밀도 실측에 같은 수의 합성 행을 추가했습니다. 지정 복원에서는 602건 중 Type 2가 576건, 저밀도를 우선한 Type 1이 241건에 도달했습니다. 자체 제안에서는 각각 140건 중 139건과 65건이었습니다. 자체 제안의 139건 중 132건은 Shoppers입니다.
+
+자체 제안 33개 중 14개 조건이 실제로 있었고 14개 모두 별도 Type 1 9만 행에도 있었습니다. 저밀도 우선 선택으로 저밀도 실측 도달은 136건에서 139건으로 늘고 전체 추가 도달은 310건에서 280건으로 줄었습니다. 새로운 행동 관계와 일관된 예측 개선은 확인하지 못했습니다.
+
+[Credit](research/experiments/2026-12-28-expansion/figures/Credit.png) · [Adult](research/experiments/2026-12-28-expansion/figures/Adult.png) · [Shoppers](research/experiments/2026-12-28-expansion/figures/Shoppers.png) · [투영 전 평가](research/experiments/2026-12-28-expansion/results/summary.csv)
+
+### 이전 설정에서 지정한 조합 복원과 미관측 집단 제안
 
 [세 데이터셋 15개 분할](research/experiments/2026-12-28-verified-scenarios/)에서 2-A는 Type 1이 놓친 저밀도 실측 602건 중 564건, 같은 양을 더 뽑은 Type 1은 209건에 도달했습니다. 이 수는 과제별 실측 건수의 합입니다. 2-B는 33개 명세 중 14개가 가린 실측에 있었고 9개에서 세 번 모두 도달했습니다. 이 14개 조건은 Type 1의 별도 9만 행에도 있었습니다. [생성 후 검증](research/experiments/2026-12-28-verified-scenarios/verification.py)을 통과한 명세는 2-A 9개와 2-B 4개입니다. Type 1이 만들 수 없는 새 집단의 생성과 집단별 예측 개선은 입증하지 못했습니다.
 
@@ -202,9 +209,9 @@ python -m pip install -r research/experiments/2026-12-27-credit/replay/requireme
 
 ### 세 데이터셋 결과 확인
 
-[현재 결과의 공개 수치와 그림 검사](research/experiments/2026-12-28-verified-scenarios/reproduce.md)
+[현재 결과의 공개 수치와 그림 검사](research/experiments/2026-12-28-expansion/reproduce.md)
 
-    python3 research/experiments/2026-12-28-verified-scenarios/verify.py
+    python3 research/experiments/2026-12-28-expansion/verify.py
 
 [이전 시나리오별 연결 변경 실험](research/experiments/2026-12-28-edges/)의 공개 수치와 그림을 검사합니다.
 

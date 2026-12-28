@@ -4,9 +4,15 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 하나의 Type 2로 분포를 확장하는 실험
+
+[현재 설정과 실험 1·2·3](2026-12-28-expansion/) · [엑셀](2026-12-28-expansion/Results.xlsx) · [공유 UMAP](2026-12-28-expansion/Shared_UMAP.pdf) · [투영 전 분리도](2026-12-28-expansion/results/density.csv)
+
+기존 두 하위 유형을 지정 복원과 자체 제안이라는 평가 과제로 나눴다. 저밀도 우선 Type 1 및 밀도 선택 전 시나리오와 비교한다. 실제 사례 도달과 생성 후 행동 검증, 예측 이득을 구분한다.
+
 ## 지정한 조합의 저밀도 복원과 미관측 집단 제안, 생성 후 검증
 
-[현재 설정과 실험 1·2·3](2026-12-28-verified-scenarios/) · [엑셀](2026-12-28-verified-scenarios/Results.xlsx) · [공유 UMAP](2026-12-28-verified-scenarios/Shared_UMAP.pdf) · [전체 원본을 함께 본 그림](2026-12-28-verified-scenarios/All_real_UMAP.pdf)
+[직전 설정과 실험 1·2·3](2026-12-28-verified-scenarios/) · [엑셀](2026-12-28-verified-scenarios/Results.xlsx) · [공유 UMAP](2026-12-28-verified-scenarios/Shared_UMAP.pdf) · [전체 원본을 함께 본 그림](2026-12-28-verified-scenarios/All_real_UMAP.pdf)
 
 2-A 39개 과제의 저밀도 실측 추가 도달, 2-B 33개 명세의 실제 존재와 반복 도달, 가설별 생성 후 판정과 집단별 예측을 분리했다.
 
