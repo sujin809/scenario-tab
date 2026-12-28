@@ -46,13 +46,15 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 
 ## 세 데이터셋의 실험 결과
 
-### 같은 표를 두 방식으로 그린 공유 UMAP
+### 실측 학습표와 Type 1·Type 2를 함께 투영한 UMAP
 
-[Type 1 좌표 고정 PDF](research/experiments/2026-12-27-umap-layout/Shared_UMAP.pdf) · [실측과 합성표 공동 학습 PDF](research/experiments/2026-12-27-umap-layout/Joint_UMAP.pdf) · [세 데이터셋의 2행 3열 비교 PDF](research/experiments/2026-12-27-umap-layout/Same_rows_different_UMAPs.pdf) · [같은 행의 모양이 달라지는 이유](research/experiments/2026-12-27-umap-layout/)
+[메인 결과 한 장](research/experiments/2026-12-28-main-umap/Joint_UMAP.pdf) · [발표용 세 장](research/experiments/2026-12-28-main-umap/Joint_UMAP_by_dataset.pdf) · [집단별 표시 전환 HTML](research/experiments/2026-12-28-main-umap/Joint_UMAP.html) · [특성 선정 근거와 복원율 비교](research/experiments/2026-12-28-main-umap/)
 
-![실측과 기본 합성의 위치를 고정한 Credit의 두 시나리오](research/experiments/2026-12-27-umap-layout/figures/Credit.png)
+![세 데이터셋의 실제 학습표를 회색 배경에 두고 Type 1과 Type 2를 함께 표시한 그림](research/experiments/2026-12-28-main-umap/figures/Joint_UMAP.png)
 
-왼쪽은 Credit 실제 학습표 24,066명입니다. 오른쪽은 Type 1 1만 행과 두 가지 Type 2 시나리오 각 5천 행입니다. 보라색은 5월 미사용 후 6월에 청구액이 생기고 8월에 연체한 경우입니다. 초록색은 5월 청구액이 0이고 7월에 이월했으며 한도가 23만을 넘는 경우입니다. [같은 행을 함께 투영한 그림](research/experiments/2026-12-27-umap-layout/figures/Credit_joint.png)에서는 두 시나리오가 더 분리되어 보입니다. 이 차이는 지도를 만드는 방식에서 생겼습니다.
+회색은 가린 집단을 제외한 실측 학습표입니다. 파란 원은 Type 1, 보라색 마름모는 Type 2이며 각각 1만 행입니다. 왼쪽은 연구자가 군집을 나누려고 고른 특성, 오른쪽은 두 표에 공통된 설명 변수를 사용했습니다. 각 줄의 두 그림은 같은 사람과 합성 행을 보여 줍니다. 좌표계는 패널마다 독립적입니다.
+
+각 표에서 한 집단을 가린 대표 사례입니다. Adult는 같은 합성표도 평가 특성을 6개에서 12개로 바꾸면 Type 1만 쓴 경우와 비교한 복원율 차이가 −0.74%p에서 +1.17%p로 바뀌었습니다. 그림에서 떨어져 보이는 정도만으로 누락된 집단을 복원했다고 판단할 수 없습니다. [Type 1 고정 지도](research/experiments/2026-12-27-umap-layout/Shared_UMAP.pdf) · [기존 2행 3열 비교](research/experiments/2026-12-27-umap-layout/Same_rows_different_UMAPs.pdf) · [시나리오별 그림](research/experiments/2026-12-27-umap-layout/Joint_UMAP.pdf)
 
 ### Type 1이 드문 영역에 합성 행을 추가한 경우
 

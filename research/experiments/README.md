@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 실측 분포 위에 Type 1과 Type 2를 함께 표시한 메인 결과
+
+[특성 선정과 평가 방법](2026-12-28-main-umap/) · [메인 그림](2026-12-28-main-umap/Joint_UMAP.pdf) · [발표용 세 장](2026-12-28-main-umap/Joint_UMAP_by_dataset.pdf) · [집단별 표시 전환](2026-12-28-main-umap/Joint_UMAP.html) · [특성 수에 따른 복원율](2026-12-28-main-umap/coverage.csv)
+
+기존 2만 행을 유지해 군집에 쓴 특성과 모든 공통 설명 변수를 나란히 표시했다. 동일한 합성표를 두고 이웃을 찾는 특성을 바꿨을 때 Adult 대표 사례에서 복원율 순위가 바뀌었다.
+
 ## 같은 표를 다른 UMAP으로 그린 경우
 
 [분할과 좌표 대조](2026-12-27-umap-layout/) · [Type 1 고정본](2026-12-27-umap-layout/Shared_UMAP.pdf) · [공동 학습본](2026-12-27-umap-layout/Joint_UMAP.pdf) · [Credit·Adult·Shoppers의 2행 3열 비교](2026-12-27-umap-layout/Same_rows_different_UMAPs.pdf)
