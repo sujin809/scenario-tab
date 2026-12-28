@@ -1,6 +1,8 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
-**[현재 실험 1·2·3](experiments/2026-12-28-observed/)** · [결과표](experiments/2026-12-28-observed/Results.xlsx) · [공유 UMAP](experiments/2026-12-28-observed/Shared_UMAP.pdf) · [가린 군집을 표시한 네 칸 그림](experiments/2026-12-28-observed/Masked_real_UMAP.pdf) · [다섯 군집 비교](experiments/2026-12-28-observed/Five_masks_UMAP.pdf)
+**[대표 Shared UMAP에서 군집 복원 확인](experiments/2026-12-28-shared-masks/)** · [기존 점 위에 가린 실측 추가](experiments/2026-12-28-shared-masks/Overlay_Shared_UMAP.pdf) · [군집별 색상과 도달률](experiments/2026-12-28-shared-masks/Clusters_Shared_UMAP.pdf) · [한 군집씩 가린 결과](experiments/2026-12-28-shared-masks/Five_masks_Shared_UMAP.pdf)
+
+**[현재 실험 1·2·3](experiments/2026-12-28-observed/)** · [결과표](experiments/2026-12-28-observed/Results.xlsx) · [공유 UMAP](experiments/2026-12-28-observed/Shared_UMAP.pdf) · [가린 군집을 표시한 네 칸 그림](experiments/2026-12-28-observed/Masked_real_UMAP.pdf) · [군집을 나눴던 실측 전용 좌표의 비교](experiments/2026-12-28-observed/Five_masks_UMAP.pdf)
 
 [Type 1 입력 점검](experiments/2026-12-28-type1-audit/) 후 57개 학습표에서 관측 가능한 시나리오를 제안하고 선택했다. Type 1은 해당 집단과 전체 표의 분포로 Adaptive DAG를 적합했다. Type 2의 생성 입력, 후보 선택 기준과 생성 행은 유지했다. [시나리오별 생성량](experiments/2026-12-28-observed/results/scenario_groups.csv)
 
