@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 지정한 조합의 저밀도 복원과 미관측 집단 제안, 생성 후 검증
+
+[현재 설정과 실험 1·2·3](2026-12-28-verified-scenarios/) · [엑셀](2026-12-28-verified-scenarios/Results.xlsx) · [공유 UMAP](2026-12-28-verified-scenarios/Shared_UMAP.pdf) · [전체 원본을 함께 본 그림](2026-12-28-verified-scenarios/All_real_UMAP.pdf)
+
+2-A 39개 과제의 저밀도 실측 추가 도달, 2-B 33개 명세의 실제 존재와 반복 도달, 가설별 생성 후 판정과 집단별 예측을 분리했다.
+
 ## 실제로 있던 조합을 통째로 가린 뒤 지정한 집단을 복원하는 2-A 변경안
 
 [질문과 결과](2026-12-28-masked-type2a/) · [검증 방식](2026-12-28-masked-type2a/protocol.md) · [분할별 39개 명세](2026-12-28-masked-type2a/results/conditions.csv) · [조건이 일치한 Type 1과의 비교](2026-12-28-masked-type2a/results/matched.csv)

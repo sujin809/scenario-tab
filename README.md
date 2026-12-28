@@ -1,8 +1,8 @@
 # SJDS
 
-**[현재 연구 설정과 미팅 자료 위치](research/experiments/2026-12-28-edges/)** · [시나리오별 DAG](research/experiments/2026-12-28-edges/results/graphs.json) · [전후 비교](research/experiments/2026-12-28-edges/results/comparison.csv) · [4칸 UMAP](research/experiments/2026-12-28-edges/Joint_UMAP_by_dataset.pdf) · [실험 결과 엑셀](research/experiments/2026-12-28-edges/Results.xlsx)
+**[현재 설정과 실험 1·2·3](research/experiments/2026-12-28-verified-scenarios/)** · [결과 엑셀](research/experiments/2026-12-28-verified-scenarios/Results.xlsx) · [세 데이터셋 공유 UMAP](research/experiments/2026-12-28-verified-scenarios/Shared_UMAP.pdf) · [전체 원본을 회색으로 표시한 네 칸 그림](research/experiments/2026-12-28-verified-scenarios/All_real_UMAP.pdf) · [생성 후 검증](research/experiments/2026-12-28-verified-scenarios/results/verification.csv)
 
-[2-A 변경안 검증 · 실제로 있던 조합을 통째로 가리면 나머지 변수까지 복원할 수 있을까?](research/experiments/2026-12-28-masked-type2a/)　아래 기존 결과와 구분한 별도 실험입니다.
+[이전 실험의 시나리오별 DAG](research/experiments/2026-12-28-edges/) · [지정한 조합을 가리는 예비 실험](research/experiments/2026-12-28-masked-type2a/)
 
 [Type 1이 놓친 실제 사례를 Type 2가 얼마나 더 복원했나](research/experiments/2026-12-28-coverage-views/) · [세 데이터셋 공유 UMAP](research/experiments/2026-12-28-coverage-views/Shared_UMAP.pdf) · [15개 집단 비교](research/experiments/2026-12-28-coverage-views/figures/groups.png)
 
@@ -28,12 +28,13 @@
 
 우리는 이런 집단의 존재 가능성과 구성원이 공유하는 변수 간 관계에 대한 가설을 **시나리오**라고 정의합니다. 하나의 시나리오가 하나의 부분 분포를 설명합니다. 위 가설을 따르는 고객들은 높은 한도 사용률이 지속된다는 공통점이 있으면서도 한도, 청구액, 납부 비율, 지속 기간은 서로 다를 수 있습니다.
 
-SJDS의 생성 과정은 네 단계로 설계했습니다.
+SJDS의 생성 과정은 다섯 단계로 설계했습니다.
 
 1. **데이터 프로파일링** — 변수의 의미와 단위, 분포, 의존 관계, 논리적 제약을 파악합니다. 예를 들어 사용률이 높은 달에 일부를 납부한 고객 중 다음 달에도 사용률이 높았던 비율을 계산합니다.
 2. **시나리오 제안** — LLM이 관측된 통계와 변수의 의미를 바탕으로 사회적·현실적 의미가 있는 상황을 직접 제안합니다. 어떤 집단을 놓치고 있을 수 있는지, 그 집단이 빠지면 어떤 판단이 어려워지는지, 가설이 맞으면 어떤 행동이 함께 나타날지를 설명합니다. 직접 관측한 관계와 새로 추론한 부분을 구분해 기록합니다.
 3. **시나리오 명세** — 가설을 생성기가 조정할 확률과 보존할 관계로 옮깁니다. 위 사례에서는 사용률이 높은 상태가 이어질 확률을 높이고 한도·청구액·납부액의 일관성을 유지합니다. 예측 대상인 미래 연체 여부는 고정하지 않습니다.
 4. **Adaptive DAG를 이용한 생성** — 변수 간 의존 관계를 방향성 비순환 그래프(DAG)로 표현합니다. 각 변수의 값을 앞서 생성한 변수에 따라 순서대로 뽑고, 명세가 지정한 조건부 분포를 조정해 다양한 행을 만듭니다.
+5. **생성 후 검증** — 학습 행 복제, 조건과 규칙 위반을 검사합니다. 학습표에 근거가 있고 생성한 세 표에서 제안한 관계와 추가 행동이 모두 예상 방향으로 관찰되는지 확인해 통과·보류·제외를 기록합니다.
 
 **시나리오에 맞춘 연결**　[새 생성 방식](research/experiments/2026-12-28-edges/protocol.md)은 시나리오가 제안한 관계를 학습표에서 점검합니다. 근거가 있을 때만 해당 노드에서 기존 부모의 영향을 조정하거나 먼저 생성한 변수를 직접 연결합니다. 나머지 관계는 유지합니다.
 
@@ -44,17 +45,17 @@ SJDS의 생성 과정은 네 단계로 설계했습니다.
 | 유형 | 생성하려는 집단 | 생성 방법 | 검증 기준 |
 |---|---|---|---|
 | **Type 1 · 기존 집단 재현** | 학습표에 관측된 집단 | Adaptive DAG로 학습한 분포에서 추출 | 변수 간 관계와 예측 성능을 얼마나 보존하는가? |
-| **Type 2-A · 관측 집단 확장** | 명세를 만족한 학습 행이 1건 이상인 집단 | 시나리오 조건을 반영한 Adaptive DAG | 같은 조건의 실측 또는 합성 재추출보다 다양하고 가린 실측에도 가까운가? |
-| **Type 2-B · 미관측 집단 생성** | 명세를 만족한 학습 행이 0건인 집단 | 두 조건씩 관측한 근거를 조합하는 Adaptive DAG | 가린 실측에 같은 조건과 행동이 있고 그 일부를 실제로 생성했는가? |
+| **Type 2-A · 지정한 조합 복원** | 실제로 있던 조건을 알려 주고 해당 집단 전체를 가린 경우 | 나머지 학습표로 Type 1과 조건부 Adaptive DAG를 다시 학습 | Type 1이 놓친 저밀도 실측과 미지정 변수의 분포를 복원하는가? |
+| **Type 2-B · 미관측 집단 제안** | 가린 집단에 대한 정보 없이 상황과 행동을 제안한 경우 | LLM의 가설과 학습 통계로 정한 조건을 Adaptive DAG에 반영 | 가린 실측에 같은 조건과 행동이 있으며 Type 1이 놓친 실측에 반복해서 도달하는가? |
 
-Type 1은 기존 분포 재현, Type 2는 시나리오 기반 생성입니다. Type 2를 나누는 기준은 해당 학습표에서 공통 조건이 함께 관측됐는지입니다. 새로운 집단이 기존 집단과 일부 겹칠 수도 있습니다. 처음 보는 값의 조합이 나왔거나 UMAP에서 점들이 멀리 떨어졌다는 사실만으로 새 집단을 생성했다고 판단하지 않습니다.
+두 유형 모두 생성기에 주어진 표에 세 조건을 함께 만족한 행이 0건입니다. **생성할 조건을 제공받았는지, 남은 자료에서 제안했는지**로 구분합니다. 저밀도와 새 영역에 도달하는 정도는 실제 결과로 판단합니다. UMAP에서 점이 멀리 떨어져 있어도 실제로 새로운 집단을 발견했다고 단정할 수 없습니다.
 
 기존 표에서 드문 조건을 만족하는 행을 더 많이 뽑기만 해도 변수 간 관계가 달라 보일 수 있습니다. [Credit·Adult·Shoppers 사례](research/experiments/2026-12-27-reweighting/)와 [이 효과를 구분하기 위해 검토 중인 기준](research/SCENARIO_EVIDENCE.md)을 함께 기록했습니다.
 
 ### 실험 설계
 
 1. **기존 분포 재현** — Adult, Credit, Shoppers에서 기존 합성 방법과 비교합니다. 변수 쌍의 분포 차이(Pairwise TVD), 실측과 합성 행의 판별 성능(C2ST), 합성표로 학습해 실측표에서 평가한 AUC와 F1을 측정하고 UMAP으로 분포를 확인합니다.
-2. **관측 집단 확장과 미관측 집단 생성** — 평가자가 실제 표에서 한 집단을 통째로 가립니다. 남은 표만 보고 제안한 시나리오로 행을 생성합니다. 시나리오의 조건을 충족하는 가린 실측이 있는지, 그중 같은 조건을 만족하는 가까운 합성 이웃이 생긴 사례가 있는지 먼저 확인합니다. 전체 군집 복원율은 보조 지표로 기록합니다. 기존 집단과 구별되는 공통점, 지정하지 않은 변수의 분포와 관계, 집단 내 다양성도 검증합니다.
+2. **지정한 조합 복원과 미관측 집단 제안** — 평가자가 실제 표에서 한 군집을 통째로 가립니다. 2-B는 남은 네 군집만 보고 제안합니다. 2-A는 이 네 군집에서 지정한 조합을 추가로 가리고 복원합니다. 시나리오의 조건을 충족하는 가린 실측이 있는지, 그중 같은 조건을 만족하는 가까운 합성 이웃이 생긴 사례가 있는지 먼저 확인합니다. 전체 군집 복원율은 보조 지표로 기록합니다. 기존 집단과 구별되는 공통점, 지정하지 않은 변수의 분포와 관계, 집단 내 다양성도 검증합니다.
 3. **집단별 예측 효용** — 각 집단에서 두드러진 행동을 예측 과제로 정합니다. 예를 들어 연체가 반복된 집단에서는 이번 달 잔액을 이월한 고객 중 다음 달에 연체한 고객을 예측합니다. 실측만 사용한 경우와 실측 재추출, Type 1, 해당 Type 2 하위 유형을 각각 같은 수만큼 추가한 경우를 비교합니다.
 
 **군집화는 평가 단계에서만 사용합니다.** [공통 분할 실험](research/experiments/2026-12-28-common/)에서는 세 데이터셋에 같은 특성 선정 기준을 적용해 실측을 다섯 집단으로 나눴습니다. 한 집단을 통째로 가리고 나머지 네 집단의 학습 집계와 변수 설명으로 시나리오를 제안했습니다. 가린 집단의 통계, 군집 배정과 정답은 제안에 제공하지 않았습니다.
@@ -63,7 +64,13 @@ Type 1은 기존 분포 재현, Type 2는 시나리오 기반 생성입니다. T
 
 ## 세 데이터셋의 실험 결과
 
-### 시나리오별로 연결을 조정한 15개 분할 실험
+### 지정한 조합 복원과 미관측 집단 제안
+
+[세 데이터셋 15개 분할](research/experiments/2026-12-28-verified-scenarios/)에서 2-A는 Type 1이 놓친 저밀도 실측 602건 중 564건, 같은 양을 더 뽑은 Type 1은 209건에 도달했습니다. 이 수는 과제별 실측 건수의 합입니다. 2-B는 33개 명세 중 14개가 가린 실측에 있었고 9개에서 세 번 모두 도달했습니다. 이 14개 조건은 Type 1의 별도 9만 행에도 있었습니다. [생성 후 검증](research/experiments/2026-12-28-verified-scenarios/verification.py)을 통과한 명세는 2-A 9개와 2-B 4개입니다. Type 1이 만들 수 없는 새 집단의 생성과 집단별 예측 개선은 입증하지 못했습니다.
+
+[Credit](research/experiments/2026-12-28-verified-scenarios/figures/Credit.png) · [Adult](research/experiments/2026-12-28-verified-scenarios/figures/Adult.png) · [Shoppers](research/experiments/2026-12-28-verified-scenarios/figures/Shoppers.png) · [각 과제의 Type 1에 고정한 지도](research/experiments/2026-12-28-verified-scenarios/Shared_UMAP.pdf)
+
+### 이전 설정에서 시나리오별로 연결을 조정한 15개 분할 실험
 
 [기존 명세 72개 중 7개](research/experiments/2026-12-28-edges/results/comparison.csv)의 생성 방식을 바꿨습니다. 5개는 기존 관계를 조정했고 2개는 두 달 전 정보를 연결했습니다. 목표 관계의 최종 오차는 3.12%p에서 0.22%p로 줄었습니다. [미관측 집단 평가](research/experiments/2026-12-28-edges/results/summary.csv)의 반복 도달은 33개 중 9개로 같았습니다. [집단별 예측](research/experiments/2026-12-28-edges/results/tasks.csv)에서 뚜렷한 개선은 확인하지 못했습니다.
 
@@ -195,7 +202,11 @@ python -m pip install -r research/experiments/2026-12-27-credit/replay/requireme
 
 ### 세 데이터셋 결과 확인
 
-[시나리오별 연결 변경 실험](research/experiments/2026-12-28-edges/)의 공개 수치와 그림을 검사합니다.
+[현재 결과의 공개 수치와 그림 검사](research/experiments/2026-12-28-verified-scenarios/reproduce.md)
+
+    python3 research/experiments/2026-12-28-verified-scenarios/verify.py
+
+[이전 시나리오별 연결 변경 실험](research/experiments/2026-12-28-edges/)의 공개 수치와 그림을 검사합니다.
 
     python3 research/experiments/2026-12-28-edges/verify.py
 
