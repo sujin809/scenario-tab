@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008084,
+  "input_tokens": 1025,
+  "output_tokens": 249,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "No bachelor or higher degree and not married spouse present",
+      "second_only": "Married spouse present but no bachelor or higher degree",
+      "first_only": "Bachelor or higher degree but not married spouse present",
+      "both": "Bachelor or higher degree and married spouse present",
+      "rationale": "Pair 14 shows a strong joint occurrence of bachelor or higher degree with married spouse present (14478), indicating a meaningful connection between higher education and marital status in this population."
+    },
+    "alternative": {
+      "pair": "01",
+      "neither": "No bachelor or higher degree and not private employment",
+      "second_only": "Private employment but no bachelor or higher degree",
+      "first_only": "Bachelor or higher degree but not private employment",
+      "both": "Bachelor or higher degree and private employment",
+      "rationale": "Pair 01 shows a substantial joint count of bachelor or higher degree with private employment (5588), reflecting the relationship between education level and employment sector."
+    },
+    "selected": "first",
+    "why": "The first pair (14) better preserves meaningful behavioral diversity by distinguishing educational attainment in relation to marital status, which is a fundamental demographic characteristic affecting many aspects of life, whereas the employment and education pair (01) may overlap more in economic activity and thus less diversity in social roles."
+  }
+}

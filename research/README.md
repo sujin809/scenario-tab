@@ -1,6 +1,8 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
-**[Type 1의 시나리오 입력 점검](experiments/2026-12-28-type1-audit/)**　두 유형 모두 LLM이 후보 시나리오를 제안하고 선택한다. 아래 군집 실험에서 Type 1로 표기한 표본은 기본 Adaptive DAG 대조군이다. 새 설계를 적용한 비교는 아직 실행하지 않았다.
+**[현재 실험 1·2·3](experiments/2026-12-28-observed/)** · [결과표](experiments/2026-12-28-observed/Results.xlsx) · [공유 UMAP](experiments/2026-12-28-observed/Shared_UMAP.pdf) · [가린 군집을 표시한 네 칸 그림](experiments/2026-12-28-observed/Masked_real_UMAP.pdf) · [다섯 군집 비교](experiments/2026-12-28-observed/Five_masks_UMAP.pdf)
+
+[Type 1 입력 점검](experiments/2026-12-28-type1-audit/) 후 57개 학습표에서 관측 가능한 시나리오를 제안하고 선택했다. Type 1은 해당 집단과 전체 표의 분포로 Adaptive DAG를 적합했다. Type 2의 생성 입력, 후보 선택 기준과 생성 행은 유지했다. [시나리오별 생성량](experiments/2026-12-28-observed/results/scenario_groups.csv)
 
 **[기존 설정과 실험 1·2·3](experiments/2026-12-28-expansion/)** · [판정표](experiments/2026-12-28-expansion/results/verification.csv) · [공유 UMAP](experiments/2026-12-28-expansion/Shared_UMAP.pdf) · [원본 전체를 포함한 네 칸 그림](experiments/2026-12-28-expansion/All_real_UMAP.pdf)
 
@@ -35,7 +37,7 @@
 | Type 1 · 기존 집단 재현 | 학습표에서 관측됐거나 학습 분포 안에서 근거가 있는 상황 재현 | LLM이 후보 시나리오 제안·선택 → 통계 명세 → Adaptive DAG | 선택한 집단의 관계와 다양성, 전체 분포의 충실도와 예측 효용 |
 | Type 2 · 시나리오 기반 분포 확장 | 학습표에 없는 상황에서의 분포 제안과 생성 | 조건부 Adaptive DAG에서 주요 행동 빈도를 유지하며 저밀도 후보 우선 선택 | 실제 사례 추가 도달, 예측한 행동과 미지정 관계의 재현 |
 
-[이번 실험](experiments/2026-12-28-expansion/)은 두 생성 목표를 사용한다. Type 2를 검증할 때 실측 조합을 지정해 가리는 실험과, 가린 군집에 대한 정보 없이 시나리오를 자체 제안하는 실험을 구분한다. [직전 실험의 2-A와 2-B](experiments/2026-12-28-verified-scenarios/)에 해당한다. 둘 다 최종 학습표에 세 조건이 함께 나타난 건수는 0이다. 두 검증의 대상과 분모를 합치지 않는다.
+[현재 실험](experiments/2026-12-28-observed/)은 두 생성 목표를 사용한다. Type 2를 검증할 때 실측 조합을 지정해 가리는 실험과, 가린 군집에 대한 정보 없이 시나리오를 자체 제안하는 실험을 구분한다. [직전 실험의 2-A와 2-B](experiments/2026-12-28-verified-scenarios/)에 해당한다. 둘 다 최종 학습표에 세 조건이 함께 나타난 건수는 0이다. 두 검증의 대상과 분모를 합치지 않는다.
 
 과거의 Type 2와 Type 3은 통합했다. 미관측 조합, 범위 밖 값, 지도상의 거리만으로 신규성을 판정하지 않는다. 다른 집단과 일부 겹쳐도 된다. **Type 2라는 이름은 생성 목표를 뜻한다. 성공 여부는 실험으로 판단한다.**
 
@@ -47,7 +49,7 @@
 
 ## 방법의 중심
 
-**관측 표 → 데이터 프로파일링과 기본 DAG 확인 → LLM의 집단 가설 제안 → 시나리오 명세 → 시나리오별 Adaptive DAG → 생성 후 검증 → 통과한 합성 표**
+**관측 표 → 데이터 프로파일링과 기본 DAG 확인 → LLM의 집단 가설 제안 → 시나리오 명세 → 시나리오별 Adaptive DAG → 생성 후 검증 → 판정을 기록한 합성 표**
 
 1. 프로파일링에서 변수 의미, 값의 범위, 조건부 관계, 논리적 제약을 추출한다.
 2. 두 유형 모두 LLM은 관측된 관계와 변수의 의미에서 출발해 후보 시나리오를 제안하고 선택한다. 각 상황의 공통 행동, 비교 대상과 반증 가능한 예측을 기록한다.
@@ -69,11 +71,13 @@
 
 ## 현재 어디까지 왔나
 
-다음 수치에서 일반 Type 1은 시나리오를 입력하지 않은 기본 Adaptive DAG다. Type 2의 저밀도 기준 표본도 기존 표본으로 고정한다.
+[이번 실행](experiments/2026-12-28-observed/)에서 Type 1은 관측 시나리오에 따라 생성한 표본이다. Type 2를 생성할 때 쓴 내부 기준은 이전 결과와 같고, 평가용 기준은 새 Type 1이다.
 
-- **Type 1이 놓친 저밀도 실측**　자체 제안에서는 Type 2가 139/140건, 저밀도 우선 Type 1이 65/140건에 도달했다. 지정 복원에서는 각각 576/602건, 241/602건이다. [표별 도달](experiments/2026-12-28-expansion/results/summary.csv)
-- **미관측 집단의 의미**　자체 제안 33개 중 14개 조건이 가린 군집에 있었다. 이 14개는 모두 별도 Type 1 9만 행에도 있었다. 초기 11만 행이 놓친 사례에 세 번 모두 도달한 15건 중 설명과 행동 검증을 통과한 경우는 없었다. [검증 근거](experiments/2026-12-28-expansion/results/verification.csv)
-- **군집별 예측**　자체 제안은 비교 가능한 13개 중 일반 Type 1보다 4개 개선, 7개 동률, 2개 하락이다. [집단별 성적](experiments/2026-12-28-expansion/results/outer.csv)
+- **관측 시나리오 재현**　세 벤치마크에서 네 지표씩 비교해 12개 중 11개가 기존 세 방법을 앞섰다. Credit F1은 TVAE가 더 높다. Adult의 학습 행 일치율은 18.43%다. 57개 중 38개 시나리오에서 모델의 문장과 번호가 달라 사람이 작성한 대응 규칙을 적용했다. [선택과 교정](experiments/2026-12-28-observed/results/scenario_profiles.csv)
+- **같은 대상 비교**　자체 제안 조건에 해당한 실측 674건에서 이전 Type 1은 309건, 새 Type 1은 33건, Type 2는 595건에 도달했다. 격차의 변화는 Shoppers의 주말 재방문 집단에 집중됐다. [비교표](experiments/2026-12-28-observed/results/on_same_targets.csv)
+- **저밀도 실측의 추가 도달**　자체 제안에서 Type 2는 367/382건, 저밀도 우선 Type 1은 26/382건에 도달했다. 지정 복원에서는 각각 565/593건과 212/593건이다. 자체 제안에서 밀도 선택 전 도달은 371건이었다. [표별 도달](experiments/2026-12-28-observed/results/summary.csv)
+- **미관측 집단의 의미**　자체 제안 33개 중 가린 군집에 있던 14개는 모두 별도 Type 1 9만 행에도 있었다. 11만 행이 놓친 실측에 세 번 모두 도달한 262건 중 설명과 행동 검증을 통과한 건은 없었다. [판정 근거](experiments/2026-12-28-observed/results/verification.csv)
+- **군집별 예측**　자체 제안은 비교 가능한 13개 중 일반 Type 1보다 5개 개선, 7개 동률, 1개 하락이다. 모든 과제에서 차이의 95% 구간에 0이 포함됐다. [군집별 성적](experiments/2026-12-28-observed/results/outer.csv)
 
 - **확정**　두 가지 생성 목표, LLM과 Adaptive DAG의 역할 분담, 생성과 검증의 분리. World Model을 통한 현실성 검증은 후속 연구로 보류했다.
 - **부분집단 평가**　가린 군집에서 가설에 부합하는 사례를 일부 생성해도 의미가 있다. [기존 15개 분할 사후 점검](experiments/2026-12-28-partial/)에서는 거리 기준, 세부 조건 일치와 제안한 시나리오의 적중을 분리했다. 이번 실험은 세 조건의 각 쌍이 학습표에 남는 경우를 다룬다.

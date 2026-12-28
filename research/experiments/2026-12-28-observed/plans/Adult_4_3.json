@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008152,
+  "input_tokens": 1026,
+  "output_tokens": 253,
+  "proposal": {
+    "first": {
+      "pair": "13",
+      "neither": "Neither bachelor or higher nor managerial or professional",
+      "second_only": "Managerial or professional only",
+      "first_only": "Bachelor or higher only",
+      "both": "Both bachelor or higher and managerial or professional",
+      "rationale": "Pair 13 shows a large number of people with bachelor or higher education only (19961) and a substantial group with both bachelor or higher and managerial or professional roles (7285), indicating a meaningful distinction between educational attainment and occupational status."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither married spouse present nor age > 35",
+      "second_only": "Age > 35 only",
+      "first_only": "Married spouse present only",
+      "both": "Both married spouse present and age > 35",
+      "rationale": "Pair 47 reveals a notable number of people who are married with spouse present but not over 35 (3350), and a larger group both married and over 35 (8036), highlighting age and marital status as important demographic factors."
+    },
+    "selected": "first",
+    "why": "The first pair (13) better preserves meaningful behavioral diversity by distinguishing educational attainment from occupational status, which are key factors in adult socioeconomic profiles, whereas the second pair (47) mainly captures demographic overlap without as clear behavioral implications."
+  }
+}

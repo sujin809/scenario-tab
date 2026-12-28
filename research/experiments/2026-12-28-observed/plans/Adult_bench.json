@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0009244,
+  "input_tokens": 1023,
+  "output_tokens": 322,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "Neither married spouse present nor works over 40 hours weekly",
+      "second_only": "Works over 40 hours weekly but not married spouse present",
+      "first_only": "Married spouse present but does not work over 40 hours weekly",
+      "both": "Married spouse present and works over 40 hours weekly",
+      "rationale": "Pair 14 shows 5013 neither, 5081 second only, 14660 first only, and 10636 both. This indicates a substantial group of people who are married with a spouse present and either work over 40 hours or not, highlighting a meaningful distinction in work hours among married individuals."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither managerial/professional nor married spouse present",
+      "second_only": "Married spouse present but not managerial/professional",
+      "first_only": "Managerial/professional but not married spouse present",
+      "both": "Managerial/professional and married spouse present",
+      "rationale": "Pair 47 counts are 12614 neither, 7059 second only, 5283 first only, and 10434 both. This shows a significant population split between managerial/professional status and marital status, capturing diversity in career and family life arrangements."
+    },
+    "selected": "first",
+    "why": "The first scenario (pair 14) better preserves meaningful behavioral diversity because it distinguishes work intensity within the married population, reflecting varied labor participation patterns among married individuals, which is a key demographic and economic characteristic. The alternative (pair 47) mixes occupational and marital status but with less balanced counts and less clear behavioral interpretation."
+  }
+}

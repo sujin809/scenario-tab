@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008512,
+  "input_tokens": 1020,
+  "output_tokens": 277,
+  "proposal": {
+    "first": {
+      "pair": "47",
+      "neither": "Neither married spouse present nor age > 35",
+      "second_only": "Age > 35 only, not married spouse present",
+      "first_only": "Married spouse present only, not age > 35",
+      "both": "Both married spouse present and age > 35",
+      "rationale": "The pair 47 shows a substantial joint count of 9329 for both conditions, indicating a significant subgroup of married individuals who are older than 35, while also showing distinct groups for each condition alone, preserving meaningful diversity in marital status and age."
+    },
+    "alternative": {
+      "pair": "13",
+      "neither": "Neither private employment nor managerial/professional",
+      "second_only": "Managerial/professional only, not private employment",
+      "first_only": "Private employment only, not managerial/professional",
+      "both": "Both private employment and managerial/professional",
+      "rationale": "The pair 13 has a large count of 4097 for both private employment and managerial/professional roles, with large counts for each condition alone, reflecting a meaningful distinction in employment type and job role, preserving behavioral diversity."
+    },
+    "selected": "first",
+    "why": "The first pair (47) better preserves meaningful behavioral diversity because marital status combined with age captures distinct life stages and social conditions, which are more varied and interpretable than employment and job role overlap, which may be more correlated and less diverse."
+  }
+}

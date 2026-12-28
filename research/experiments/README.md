@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 관측 시나리오를 제안한 Type 1과 기존 Type 2 비교
+
+[방법과 실험 1·2·3](2026-12-28-observed/) · [학습표별 선택](2026-12-28-observed/results/scenario_profiles.csv) · [공통 대상 비교](2026-12-28-observed/results/on_same_targets.csv) · [결과표](2026-12-28-observed/Results.xlsx) · [다섯 군집 UMAP](2026-12-28-observed/Five_masks_UMAP.pdf)
+
+57개 학습표에서 관측 시나리오를 새로 제안하고 Adaptive DAG로 Type 1을 생성했다. Type 2의 생성 행과 검증은 동결했다. 자체 제안 조건에 해당한 가린 실측 674건에서 이전 Type 1은 309건, 새 Type 1은 33건, Type 2는 595건에 도달했다. Shoppers의 주말 재방문 사례가 대부분을 차지한다.
+
 ## Type 1 시나리오 입력 점검
 
 [실험별 입력, Credit 예시와 검산 코드](2026-12-28-type1-audit/)　기존 벤치마크의 관측 시나리오 재사용과 군집 실험의 기본 Adaptive DAG 대조군을 구분했다. 새 생성 실험은 수행하지 않았다.

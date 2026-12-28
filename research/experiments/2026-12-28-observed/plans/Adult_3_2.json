@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008112,
+  "input_tokens": 1028,
+  "output_tokens": 250,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "Neither married spouse present nor private employment",
+      "second_only": "Private employment without married spouse present",
+      "first_only": "Married spouse present without private employment",
+      "both": "Both married spouse present and private employment",
+      "rationale": "Pair 14 shows a substantial number of people both married spouse present and privately employed (14497), indicating a meaningful intersection between family status and employment type."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither managerial/professional nor works over 40 hours weekly",
+      "second_only": "Works over 40 hours weekly without managerial/professional role",
+      "first_only": "Managerial/professional role without working over 40 hours weekly",
+      "both": "Both managerial/professional and works over 40 hours weekly",
+      "rationale": "Pair 47 reveals a large group both managerial/professional and working over 40 hours weekly (13637), highlighting a connection between job role and work hours."
+    },
+    "selected": "first",
+    "why": "The first pair (14) better preserves meaningful behavioral diversity by contrasting family status with employment type, capturing distinct social roles and economic participation patterns, whereas the second pair (47) focuses on work intensity within a professional subset, which may be less diverse overall."
+  }
+}

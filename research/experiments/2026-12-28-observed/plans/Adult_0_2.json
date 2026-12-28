@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000858,
+  "input_tokens": 1021,
+  "output_tokens": 281,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "Neither married spouse present nor works over 40 hours weekly",
+      "second_only": "Works over 40 hours weekly but no married spouse present",
+      "first_only": "Married spouse present but does not work over 40 hours weekly",
+      "both": "Married spouse present and works over 40 hours weekly",
+      "rationale": "Pair 14 shows a substantial number of people both married with spouse present and working over 40 hours weekly (8193), indicating a notable overlap between family status and work hours."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither managerial/professional nor works over 40 hours weekly",
+      "second_only": "Works over 40 hours weekly but not managerial/professional",
+      "first_only": "Managerial/professional but does not work over 40 hours weekly",
+      "both": "Managerial/professional and works over 40 hours weekly",
+      "rationale": "Pair 47 shows a large group both managerial/professional and working over 40 hours weekly (8941), highlighting the connection between job type and long work hours."
+    },
+    "selected": "first",
+    "why": "The first pair (14) better preserves meaningful behavioral diversity by contrasting family status with work hours, which are distinct life domains, while the alternative pair (47) focuses on job type and work hours, which are more closely related and may overlap more, reducing diversity in behavioral interpretation."
+  }
+}

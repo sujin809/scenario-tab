@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008368,
+  "input_tokens": 1028,
+  "output_tokens": 266,
+  "proposal": {
+    "first": {
+      "pair": "01",
+      "neither": "Neither bachelor or higher nor private employment",
+      "second_only": "Private employment only, without bachelor or higher",
+      "first_only": "Bachelor or higher only, without private employment",
+      "both": "Both bachelor or higher and private employment",
+      "rationale": "Pair 01 shows a substantial joint count of 7007 for both bachelor or higher and private employment, indicating a meaningful overlap between higher education and private sector jobs."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither works over 40 hours weekly nor age > 36",
+      "second_only": "Age > 36 only, without working over 40 hours weekly",
+      "first_only": "Works over 40 hours weekly only, without age > 36",
+      "both": "Both works over 40 hours weekly and age > 36",
+      "rationale": "Pair 47 has a notable joint count of 8103 for both working over 40 hours weekly and being older than 36, highlighting a connection between longer work hours and older age."
+    },
+    "selected": "first",
+    "why": "The first scenario using pair 01 better preserves meaningful behavioral diversity by distinguishing educational attainment and employment sector, which are fundamental and distinct aspects of the population's socioeconomic status, whereas the alternative pair 47 focuses on age and work hours that may overlap more in lifestyle rather than structural categories."
+  }
+}

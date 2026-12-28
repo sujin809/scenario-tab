@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008964,
+  "input_tokens": 1009,
+  "output_tokens": 308,
+  "proposal": {
+    "first": {
+      "pair": "27",
+      "neither": "No June inactive and no August delinquency",
+      "second_only": "August delinquency only, no June inactive",
+      "first_only": "June inactive only, no August delinquency",
+      "both": "Both June inactive and August delinquency",
+      "rationale": "Pair 27 (June inactive and August delinquency) shows substantial joint counts: 4850 neither, 6555 August delinquency only, 7993 June inactive only, and 5815 both. This indicates a meaningful overlap and distinct groups with either condition alone or both."
+    },
+    "alternative": {
+      "pair": "78",
+      "neither": "No credit limit > 140000 and no age > 33",
+      "second_only": "Age > 33 only, credit limit ≤ 140000",
+      "first_only": "Credit limit > 140000 only, age ≤ 33",
+      "both": "Both credit limit > 140000 and age > 33",
+      "rationale": "Pair 78 (credit limit > 140000 and age > 33) shows a large and balanced distribution: 7406 neither, 5437 age > 33 only, 5522 credit limit > 140000 only, and 6848 both. This captures demographic and credit limit diversity well."
+    },
+    "selected": "alternative",
+    "why": "The alternative pair 78 better preserves meaningful behavioral diversity by capturing both demographic (age) and financial (credit limit) dimensions with balanced group sizes, while pair 27 focuses on delinquency and inactivity which are more behaviorally similar and less diverse."
+  }
+}

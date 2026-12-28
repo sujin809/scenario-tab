@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008096,
+  "input_tokens": 1028,
+  "output_tokens": 249,
+  "proposal": {
+    "first": {
+      "pair": "17",
+      "neither": "Neither married spouse present nor works over 40 hours weekly",
+      "second_only": "Works over 40 hours weekly but not married spouse present",
+      "first_only": "Married spouse present but does not work over 40 hours weekly",
+      "both": "Married spouse present and works over 40 hours weekly",
+      "rationale": "Pair 17 shows a substantial number of people both married with spouse present and working over 40 hours weekly (11589), indicating a meaningful overlap between family status and work intensity."
+    },
+    "alternative": {
+      "pair": "01",
+      "neither": "Neither bachelor or higher nor private employment",
+      "second_only": "Private employment but not bachelor or higher",
+      "first_only": "Bachelor or higher but not private employment",
+      "both": "Bachelor or higher and private employment",
+      "rationale": "Pair 01 reveals a large joint count of bachelor or higher and private employment (7007), reflecting a significant subgroup with higher education working in private sector."
+    },
+    "selected": "first",
+    "why": "The first scenario using pair 17 better preserves meaningful behavioral diversity by contrasting family status with work hours, capturing distinct lifestyle groups related to marital and work commitments, whereas pair 01 mainly contrasts education and employment sector, which may overlap more and reduce diversity."
+  }
+}

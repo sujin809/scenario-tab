@@ -4,29 +4,29 @@
 
 기존 표에서 관측한 변수 간 관계를 바탕으로, 아직 관측되지 않은 상황을 제안하고 그에 해당하는 데이터를 만들 수 있을까요?
 
-> **그림을 읽을 때**　아래 군집 실험에서 ‘Type 1’로 표시한 파란 합성 행은 시나리오를 입력하지 않은 기본 Adaptive DAG 대조군입니다. 두 유형 모두 LLM이 시나리오를 제안하는 현재 설계와 [실험별 실제 생성 방식](research/experiments/2026-12-28-type1-audit/)을 구분해 주세요.
+> **현재 실험**　LLM이 각 학습표에서 관측 가능한 시나리오를 제안하고 Adaptive DAG가 Type 1을 생성합니다. Type 2는 기존 시나리오와 생성 행을 유지했습니다. [학습표별 시나리오](research/experiments/2026-12-28-observed/results/scenario_profiles.csv) · [실험 1·2·3 결과](research/experiments/2026-12-28-observed/) · [결과표 다운로드](research/experiments/2026-12-28-observed/Results.xlsx)
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Credit.png" alt="Credit 공유 UMAP. 왼쪽은 실제 학습표, 오른쪽은 Type 1과 Type 2를 각각 1만 행씩 생성한 결과" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Credit.png" alt="Credit 공유 UMAP. 왼쪽은 실제 학습표, 오른쪽은 Type 1과 Type 2를 각각 1만 행씩 생성한 결과" width="95%" />
 </p>
 
-<p align="center"><em>Credit의 학습표와 합성표를 같은 좌표에서 비교했습니다. 오른쪽의 파란 점은 기본 Adaptive DAG 대조군, 보라색 점은 시나리오에 따라 생성한 Type 2입니다.</em> · <a href="research/experiments/2026-12-28-expansion/Shared_UMAP.pdf">공유 UMAP PDF</a></p>
+<p align="center"><em>Credit의 학습표와 합성표를 같은 좌표에서 비교했습니다. 오른쪽의 파란 점은 관측 시나리오를 재현한 Type 1, 보라색 점은 학습표에 없던 상황을 제안한 Type 2입니다.</em> · <a href="research/experiments/2026-12-28-observed/Shared_UMAP.pdf">공유 UMAP PDF</a></p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-masked-umap/figures/Credit_all.png" alt="Credit 학습 실측과 가린 군집을 색으로 구분하고 합성 행을 겹친 결과. 왼쪽은 군집 구성 변수 20개, 오른쪽은 9월을 포함한 공통 변수 23개" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Credit_all.png" alt="Credit 학습 실측과 가린 군집을 색으로 구분하고 합성 행을 겹친 결과. 왼쪽은 군집 구성 변수 20개, 오른쪽은 9월을 포함한 공통 변수 23개" width="95%" />
 </p>
 
-<p align="center"><em>회색은 학습에 사용한 고객, 주황색은 학습에서 가린 고객입니다. 아래쪽에는 같은 좌표에 합성 행을 겹쳤습니다. 오른쪽 열은 9월 상환 상태와 청구액, 납부액을 포함합니다.</em> · <a href="research/experiments/2026-12-28-masked-umap/Masked_real_UMAP.pdf">가린 군집 비교 PDF</a> · <a href="research/experiments/2026-12-28-masked-umap/Five_masks_UMAP.pdf">다섯 군집을 하나씩 가린 결과</a> · <a href="research/experiments/2026-12-28-expansion/All_real_UMAP.pdf">기존 전체 실측 PDF</a></p>
+<p align="center"><em>회색은 학습에 사용한 고객, 주황색은 학습에서 가린 고객입니다. 아래쪽에는 같은 좌표에 합성 행을 겹쳤습니다. 오른쪽 열은 9월 상환 상태와 청구액, 납부액을 포함합니다.</em> · <a href="research/experiments/2026-12-28-observed/Masked_real_UMAP.pdf">가린 군집 비교 PDF</a> · <a href="research/experiments/2026-12-28-observed/Five_masks_UMAP.pdf">다섯 군집을 하나씩 가린 결과</a> · <a href="research/experiments/2026-12-28-observed/All_real_UMAP.pdf">전체 실측을 회색으로 표시한 PDF</a></p>
 
 <details>
 <summary><strong>Adult</strong> · 공유 UMAP과 가린 군집 비교 보기</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Adult.png" alt="Adult 학습표와 Type 1 및 Type 2 합성표를 같은 좌표에서 비교한 UMAP" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Adult.png" alt="Adult 학습표와 Type 1 및 Type 2 합성표를 같은 좌표에서 비교한 UMAP" width="95%" />
 </p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-masked-umap/figures/Adult_all.png" alt="Adult 학습 실측과 가린 군집을 구분하고 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Adult_all.png" alt="Adult 학습 실측과 가린 군집을 구분하고 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
 </p>
 
 </details>
@@ -35,11 +35,11 @@
 <summary><strong>Shoppers</strong> · 공유 UMAP과 가린 군집 비교 보기</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Shoppers.png" alt="Shoppers 학습표와 Type 1 및 Type 2 합성표를 같은 좌표에서 비교한 UMAP" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Shoppers.png" alt="Shoppers 학습표와 Type 1 및 Type 2 합성표를 같은 좌표에서 비교한 UMAP" width="95%" />
 </p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-masked-umap/figures/Shoppers_all.png" alt="Shoppers 학습 실측과 가린 군집을 구분하고 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Shoppers_all.png" alt="Shoppers 학습 실측과 가린 군집을 구분하고 Type 1과 Type 2를 겹친 네 칸 UMAP" width="95%" />
 </p>
 
 </details>
@@ -50,15 +50,15 @@
 각 데이터셋의 Type 1 합성 행에만 UMAP을 적합했습니다. 왼쪽은 가린 실측, 오른쪽은 Type 2를 그 좌표에 투영한 결과입니다.
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Credit_fixed.png" alt="Credit Type 1 좌표에 투영한 가린 실측과 Type 2의 위치 비교" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Credit_fixed.png" alt="Credit Type 1 좌표에 투영한 가린 실측과 Type 2의 위치 비교" width="95%" />
 </p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Adult_fixed.png" alt="Adult Type 1 좌표에 투영한 가린 실측과 Type 2의 위치 비교" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Adult_fixed.png" alt="Adult Type 1 좌표에 투영한 가린 실측과 Type 2의 위치 비교" width="95%" />
 </p>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Shoppers_fixed.png" alt="Shoppers Type 1 좌표에 투영한 가린 실측과 Type 2의 위치 비교" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Shoppers_fixed.png" alt="Shoppers Type 1 좌표에 투영한 가린 실측과 Type 2의 위치 비교" width="95%" />
 </p>
 
 </details>
@@ -67,7 +67,7 @@
 
 **SJDS**는 대규모 언어 모델(LLM)이 학습표에서 관측되지 않은 상황을 제안하고, Adaptive DAG가 그 상황에 맞는 행을 생성하는 연구입니다.
 
-[연구 설계](research/METHOD.md) · [실험 보고서](research/experiments/2026-12-28-expansion/) · [결과표 다운로드](research/experiments/2026-12-28-expansion/Results.xlsx) · [실험 기록](research/experiments/README.md)
+[연구 설계](research/METHOD.md) · [실험 보고서](research/experiments/2026-12-28-observed/) · [결과표 다운로드](research/experiments/2026-12-28-observed/Results.xlsx) · [실험 기록](research/experiments/README.md)
 
 ## 개요
 
@@ -76,8 +76,8 @@
 SJDS는 이런 집단이 어떤 상황에서 나타나고 어떤 행동을 공유할지에 관한 가설을 **시나리오**로 정의합니다.
 
 1. **데이터 프로파일링** — 변수의 의미와 분포, 함께 나타나는 값, 지켜야 할 제약을 파악합니다.
-2. **시나리오 제안** — 두 유형 모두 LLM이 변수 설명과 학습 집계를 바탕으로 후보 시나리오를 제안하고 선택합니다. 각 후보에 상황과 관측 근거, 예상 행동을 적습니다.
-3. **통계적 명세화** — 문장을 집단을 식별할 조건, 생성에 반영할 변수 간 관계, 검증에 쓸 추가 행동으로 나눕니다.
+2. **시나리오 제안** — 두 유형 모두 LLM이 변수 설명과 학습 집계를 바탕으로 후보 시나리오를 제안하고 선택합니다. Type 1은 관측한 두 사건의 조합을, Type 2는 학습표에서 빠진 상황과 예상 행동을 제안합니다.
+3. **통계적 명세화** — Type 1은 조건별 관측 수와 생성 비율을 정합니다. Type 2는 집단을 식별할 조건, 생성에 반영할 관계, 검증할 추가 행동을 정합니다.
 4. **Adaptive DAG 생성** — Type 1은 선택한 시나리오에서 관측된 관계와 개인차를 보존합니다. Type 2는 일부 조건을 공유하는 집단에서 분포를 추정하고 주요 행동 조합별 빈도를 유지하며 기존 기준 표본에서 드문 행을 우선 선택합니다.
 5. **생성 후 검증** — 각 시나리오의 조건과 집단 내 관계를 확인합니다. Type 2에서는 학습 행 복제 여부와 예측한 추가 행동의 일관성도 검사합니다.
 
@@ -88,7 +88,7 @@ SJDS는 이런 집단이 어떤 상황에서 나타나고 어떤 행동을 공�
 | **Type 1** | LLM이 학습표에서 관측되거나 학습 분포 안에서 근거가 있는 상황을 선택하고 Adaptive DAG가 그 집단을 재현합니다. | 시나리오별 행동 관계와 전체 표의 분포가 유지되는가? |
 | **Type 2** | 시나리오에 따라 학습표에서 관측하지 못한 집단을 생성합니다. | Type 1이 놓친 실제 사례를 포괄하고 예상한 행동까지 재현하는가? |
 
-[수식적 정의](research/SCENARIO_TYPES.md) · [시나리오 명세 양식](research/SCENARIO_TEMPLATE.md) · [명세별 검증 근거](research/experiments/2026-12-28-expansion/results/verification.csv)
+[수식적 정의](research/SCENARIO_TYPES.md) · [시나리오 명세 양식](research/SCENARIO_TEMPLATE.md) · [명세별 검증 근거](research/experiments/2026-12-28-observed/results/verification.csv)
 
 ## 실험과 주요 결과
 
@@ -96,45 +96,49 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 
 ### 1. 기존 분포 재현
 
-아래는 과거에 확정한 관측 시나리오와 배정량을 재사용해 **Ours(Adaptive DAG)**를 다시 실행한 결과입니다. 같은 평가 분할에서 저장한 CTGAN, TVAE, TabDDPM과 비교했을 때 세 데이터셋 모두 네 지표에서 Ours의 성능이 가장 좋았습니다.
+**Ours**는 LLM이 선택한 관측 시나리오에 따라 Adaptive DAG로 1만 행을 생성했습니다. 같은 평가 분할에서 기록한 CTGAN, TVAE, TabDDPM과 비교했을 때 12개 항목 중 11개에서 가장 좋은 점수를 얻었습니다. Credit의 F1은 TVAE가 0.4597로 더 높았습니다.
 
-| 데이터 | Pairwise TVD ↓ | C2ST (0.5에 가까울수록 좋음) | AUC ↑ | F1 ↑ |
-|---|---:|---:|---:|---:|
-| Credit | 0.0463 | 0.6386 | 0.7692 | 0.4628 |
-| Adult | 0.0245 | 0.5394 | 0.8936 | 0.6386 |
-| Shoppers | 0.0428 | 0.5335 | 0.8818 | 0.6314 |
+| 데이터 | Pairwise TVD ↓ | C2ST (0.5에 가까울수록 좋음) | AUC ↑ | F1 ↑ | 학습 행과 전 열 일치 |
+|---|---:|---:|---:|---:|---:|
+| Credit | 0.0514 | 0.6650 | 0.7683 | 0.4451 | 0.09% |
+| Adult | 0.0260 | 0.5495 | 0.8938 | 0.6298 | 18.43% |
+| Shoppers | 0.0455 | 0.5999 | 0.8751 | 0.6305 | 1.01% |
+
+전체 실험의 57개 학습표마다 LLM이 관측한 두 사건으로 집단을 설명하는 방법을 두 가지 제안하고 하나를 골랐습니다. 선택한 두 사건의 해당 여부로 표를 네 집단으로 나누고 학습 비중을 따랐습니다. 38개 응답에서 문장과 사건 번호가 달라 [사람이 작성한 규칙](research/experiments/2026-12-28-observed/specification_id.py)으로 문장을 학습표의 사건에 연결했습니다. [네 집단별 학습 행과 합성 행](research/experiments/2026-12-28-observed/results/scenario_groups.csv)
 
 <details>
 <summary>세 데이터셋의 실제 평가 행과 Type 1 합성 행 비교 보기</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-expansion/figures/Type1.png" alt="기존 벤치마크에서 Credit, Adult, Shoppers의 실제 평가 행과 Adaptive DAG 합성 행을 비교한 UMAP" width="95%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Type1.png" alt="기존 벤치마크에서 Credit, Adult, Shoppers의 실제 평가 행과 Adaptive DAG 합성 행을 비교한 UMAP" width="95%" />
 </p>
 
 </details>
 
-[방법별 전체 성능표](research/experiments/2026-12-28-expansion/results/benchmark.csv) · [군집을 가린 별도 평가](research/experiments/2026-12-28-expansion/results/benchmark_folds.csv)
+[방법별 전체 성능표](research/experiments/2026-12-28-observed/results/benchmark.csv) · [군집을 가린 별도 평가](research/experiments/2026-12-28-observed/results/benchmark_folds.csv)
 
 ### 2. 학습표에 없던 집단 생성
 
-여기부터 실험 3까지 ‘일반 Type 1’은 당시의 기본 Adaptive DAG 대조군입니다. 두 유형 모두 LLM으로 시나리오를 선택한 비교는 아직 수행하지 않았습니다.
+가린 군집을 모른 채 제안한 33개 조건 중 14개가 실제로 존재했습니다. 해당 실측 674건 중 **새 Type 1은 33건, Type 2는 595건**에 도달했습니다. 유형별 생성량은 9천 행입니다. 같은 실측에서 이전 Type 1은 309건에 도달했습니다. Type 2는 그대로이고, Shoppers에서 새 Type 1이 학습표에서 빠진 주말 재방문 조합을 생성하는 빈도가 크게 낮아졌습니다.
 
-같은 Type 2 생성기에 두 가지 과제를 주었습니다. 먼저 Type 1을 1만 행 생성한 뒤, 각 방법이 9천 행을 추가했을 때 처음에 놓친 저밀도 실측 중 몇 건에 도달했는지 비교했습니다.
+[같은 실측에서 비교](research/experiments/2026-12-28-observed/results/on_same_targets.csv) · [조건 조합별 빈도](research/experiments/2026-12-28-observed/results/margins.csv)
 
-| 평가 과제 | 일반 Type 1 | 저밀도 우선 Type 1 | Type 2 |
-|---|---:|---:|---:|
-| 실제 조합을 알려 주고 해당 행을 모두 제거한 경우 | 201 / 602 | 241 / 602 | **576 / 602** |
-| 가린 군집의 정보 없이 시나리오를 제안한 경우 | 53 / 140 | 65 / 140 | **139 / 140** |
+다음은 새 Type 1을 먼저 1만 행 생성한 뒤, 각 방식으로 9천 행을 더했을 때 처음 놓친 **저밀도 실측** 중 몇 건에 도달했는지 비교한 결과입니다.
 
-자체 제안에서 평가한 140건 중 133건은 Shoppers였습니다. 제안한 33개 조건 중 14개가 가린 실측에 있었으며, 이 14개는 별도로 생성한 Type 1 9만 행에도 있었습니다. **같은 생성량에서 드문 사례를 더 많이 포괄했습니다.** 새로운 행동 관계까지 생성했는지는 추가 검증이 필요합니다.
+| 평가 과제 | 일반 Type 1 | 저밀도 우선 Type 1 | 밀도 선택 전 시나리오 | Type 2 |
+|---|---:|---:|---:|---:|
+| 가린 군집의 정보 없이 시나리오를 제안한 경우 | 13 / 382 | 26 / 382 | 371 / 382 | 367 / 382 |
+| 실제 조합을 알려 주고 해당 행을 모두 제거한 경우 | 185 / 593 | 212 / 593 | 557 / 593 | 565 / 593 |
 
-[데이터셋별 결과](research/experiments/2026-12-28-expansion/results/summary.csv) · [저밀도 선택 전후 비교](research/experiments/2026-12-28-expansion/figures/coverage.png) · [거리와 평가 기준](research/experiments/2026-12-28-expansion/protocol.md)
+자체 제안의 382건 중 375건은 Shoppers였습니다. 가린 실측에서 확인한 14개 조건 모두 별도 Type 1 9만 행에서도 나타났습니다. Type 2는 특정 상황에 더 집중할 수 있었지만, **새로운 행동 관계를 만들었다는 근거는 부족합니다.**
+
+[데이터셋별 결과](research/experiments/2026-12-28-observed/results/summary.csv) · [저밀도 선택 전후 비교](research/experiments/2026-12-28-observed/figures/coverage.png) · [거리와 평가 기준](research/experiments/2026-12-28-expansion/protocol.md)
 
 #### 가린 군집 전체에는 얼마나 도달했을까요?
 
-이번에는 시나리오 조건에 해당하는지와 관계없이 가린 실측 전체를 살펴봤습니다. 매번 네 군집으로 학습해 생성한 Type 1과 Type 2를 각각 9천 행씩 비교했습니다. **15개 군집 중 14개에서 Type 1이 놓친 실측 일부에 Type 2가 도달했습니다.** 군집 전체의 도달 수는 2개에서 Type 2가 더 많았고 12개에서 Type 1이 더 많았습니다. 나머지 한 군집은 두 방식 모두 0건이었습니다.
+제안 조건에 관계없이 가린 실측 전체를 살펴봤습니다. 각각 9천 행을 생성했을 때 **15개 군집 중 14개에서 Type 1이 놓친 실측 일부에 Type 2가 도달했습니다.** 군집 전체의 도달 수는 2개에서 Type 2가 더 많았고 12개에서 Type 1이 더 많았습니다. 나머지 한 군집은 두 방식 모두 0건이었습니다.
 
-[판정 기준과 집계표](research/experiments/2026-12-28-masked-umap/) · [데이터셋별 비교 3쪽](research/experiments/2026-12-28-masked-umap/Five_masks_UMAP.pdf) · [군집별 확대 그림과 시나리오 조건 15쪽](research/experiments/2026-12-28-masked-umap/Per_fold_UMAP.pdf)
+[가린 군집별 집계](research/experiments/2026-12-28-observed/results/folds.csv) · [데이터셋별 비교 3쪽](research/experiments/2026-12-28-observed/Five_masks_UMAP.pdf) · [군집별 확대 그림과 시나리오 조건 15쪽](research/experiments/2026-12-28-observed/Per_fold_UMAP.pdf)
 
 각 줄은 같은 실측 좌표에서 한 군집씩 가린 결과입니다. 마지막 열에서 초록색은 Type 2가 도달한 실측, 주황색은 놓친 실측입니다.
 
@@ -142,7 +146,7 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 <summary><strong>Credit</strong> · 다섯 군집을 하나씩 가린 결과</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-masked-umap/figures/Credit_folds.png" alt="Credit에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Credit_folds.png" alt="Credit에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
 </p>
 
 </details>
@@ -151,7 +155,7 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 <summary><strong>Adult</strong> · 다섯 군집을 하나씩 가린 결과</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-masked-umap/figures/Adult_folds.png" alt="Adult에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Adult_folds.png" alt="Adult에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
 </p>
 
 </details>
@@ -160,7 +164,7 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 <summary><strong>Shoppers</strong> · 다섯 군집을 하나씩 가린 결과</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-masked-umap/figures/Shoppers_folds.png" alt="Shoppers에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+  <img src="research/experiments/2026-12-28-observed/figures/Shoppers_folds.png" alt="Shoppers에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
 </p>
 
 </details>
@@ -169,9 +173,9 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 
 가린 군집마다 필요한 예측 과제를 정하고 예측 점수 상위 100건에 실제 대상이 몇 건 포함됐는지 비교했습니다. 예를 들어 Credit에서는 8월 청구액이 한도보다 적었던 고객 중 9월에 한도에 도달할 고객을 예측했습니다.
 
-자체 제안으로 비교할 수 있었던 13개 과제에서 일반 Type 1과 Type 2를 각각 같은 수만큼 추가했습니다. Type 2의 적중 수가 **4개 과제에서 늘고, 7개에서 같았으며, 2개에서 줄었습니다.** 모든 과제에서 차이의 95% 구간이 0을 포함했습니다.
+자체 제안으로 비교할 수 있었던 13개 과제에서 일반 Type 1과 Type 2를 각각 같은 수만큼 추가했습니다. 평균 적중 수는 실측만 60.38건, Type 1 추가 60.15건, Type 2 추가 61.00건이었습니다. Type 2의 적중 수는 Type 1보다 **5개 과제에서 늘고, 7개에서 같았으며, 1개에서 줄었습니다.** 모든 과제에서 차이의 95% 구간이 0을 포함했습니다.
 
-[집단별 예측 결과](research/experiments/2026-12-28-expansion/results/outer.csv) · [학습 구성별 비교](research/experiments/2026-12-28-expansion/results/outer_summary.csv)
+[집단별 예측 결과](research/experiments/2026-12-28-observed/results/outer.csv) · [학습 구성별 비교](research/experiments/2026-12-28-observed/results/outer_summary.csv)
 
 ## 저장소 구조
 
@@ -186,7 +190,7 @@ scenario-tab/
     ├── SCENARIO_TYPES.md         # Type 1과 Type 2의 정의
     ├── UPDATES.md                # 연구 결정과 변경 이유
     └── experiments/
-        └── 2026-12-28-expansion/ # 현재 기준 실험
+        └── 2026-12-28-observed/ # 현재 기준 실험
             ├── figures/          # UMAP과 비교 그림
             ├── results/          # 과제별 집계표
             ├── verify.py         # 공개 결과 검산
@@ -203,12 +207,12 @@ cd scenario-tab
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install numpy==2.3.5 pandas==2.2.3 openpyxl==3.1.5
-python research/experiments/2026-12-28-expansion/verify.py
+python research/experiments/2026-12-28-observed/verify.py
 ```
 
-기존 실험을 재현하려면 원본 데이터와 이전 분할별 캐시가 필요합니다. 기존 실행 스크립트는 당시의 대조군을 재현합니다. 개별 실측 행, 합성 행과 예측 점수는 저장소에 포함하지 않습니다.
+생성부터 재실행할 때는 원본 데이터와 이전 분할별 캐시가 필요합니다. 저장한 LLM 응답을 재사용하므로 추가 호출은 없습니다. 개별 실측 행, 합성 행과 예측 점수는 저장소에 포함하지 않습니다.
 
-[전체 실험 재현 방법](research/experiments/2026-12-28-expansion/reproduce.md) · [실행 환경](research/experiments/2026-12-28-expansion/versions.txt) · [연구 변경 이력](research/UPDATES.md) · [이전 실험 안내](https://github.com/sujin809/scenario-tab/blob/1f6f440717ff2c61d46f6ae3d2cbc109ab19010d/README.md)
+[전체 실험 재현 방법](research/experiments/2026-12-28-observed/reproduce.md) · [실행 환경](research/experiments/2026-12-28-observed/versions.txt) · [연구 변경 이력](research/UPDATES.md) · [이전 실험 안내](https://github.com/sujin809/scenario-tab/blob/1f6f440717ff2c61d46f6ae3d2cbc109ab19010d/README.md)
 
 ## 관련 연구
 

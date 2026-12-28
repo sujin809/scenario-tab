@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.000842,
+  "input_tokens": 1021,
+  "output_tokens": 271,
+  "proposal": {
+    "first": {
+      "pair": "17",
+      "neither": "Neither married spouse present nor age > 35",
+      "second_only": "Age > 35 but not married spouse present",
+      "first_only": "Married spouse present but not age > 35",
+      "both": "Married spouse present and age > 35",
+      "rationale": "Pair 17 shows a strong joint count of 12329 for both married spouse present and age > 35, indicating many people are both married and older than 35. This pair highlights a demographic intersection of marital status and age."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither managerial/professional nor married spouse present",
+      "second_only": "Married spouse present but not managerial/professional",
+      "first_only": "Managerial/professional but not married spouse present",
+      "both": "Managerial/professional and married spouse present",
+      "rationale": "Pair 47 shows a high joint count of 9338 for both managerial/professional occupation and married spouse present, indicating a significant overlap of professional status and marital status."
+    },
+    "selected": "first",
+    "why": "The first pair (17) better preserves meaningful behavioral diversity by focusing on demographic characteristics (age and marital status) that are fundamental and less overlapping in work-related roles, thus capturing a broader and more diverse population structure compared to the occupational and marital status overlap in pair 47."
+  }
+}

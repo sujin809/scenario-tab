@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008848,
+  "input_tokens": 1028,
+  "output_tokens": 296,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "Neither married spouse present nor private employment",
+      "second_only": "Private employment only, not married spouse present",
+      "first_only": "Married spouse present only, not private employment",
+      "both": "Both married spouse present and private employment",
+      "rationale": "Pair 14 shows a substantial count of 14497 for both married spouse present and private employment, indicating a meaningful overlap between these statuses. The counts also show distinct groups with only one or neither condition, preserving behavioral diversity."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither works over 40 hours weekly nor managerial or professional",
+      "second_only": "Managerial or professional only, not working over 40 hours weekly",
+      "first_only": "Works over 40 hours weekly only, not managerial or professional",
+      "both": "Both works over 40 hours weekly and managerial or professional",
+      "rationale": "Pair 47 has a large both count of 13637, showing many people who are both managerial/professional and work over 40 hours weekly. The other categories have substantial counts as well, preserving distinct behavioral groups."
+    },
+    "selected": "first",
+    "why": "The first pair (14) better preserves meaningful behavioral diversity because the counts for neither, first only, second only, and both are more balanced, allowing clearer distinctions between marital and employment status groups. The alternative pair (47) has a very large 'both' group but smaller 'first only' and 'second only' groups, reducing diversity."
+  }
+}

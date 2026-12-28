@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008948,
+  "input_tokens": 1021,
+  "output_tokens": 304,
+  "proposal": {
+    "first": {
+      "pair": "47",
+      "neither": "Not married spouse present and not age > 35",
+      "second_only": "Age > 35 but not married spouse present",
+      "first_only": "Married spouse present but not age > 35",
+      "both": "Married spouse present and age > 35",
+      "rationale": "Pair 47 shows counts [15753, 10669, 4329, 9353], indicating a substantial group of people who are married and over 35, as well as meaningful groups who are only married or only over 35. This suggests a diverse adult population with different marital and age statuses."
+    },
+    "alternative": {
+      "pair": "13",
+      "neither": "Not bachelor or higher and not managerial or professional",
+      "second_only": "Managerial or professional but not bachelor or higher",
+      "first_only": "Bachelor or higher but not managerial or professional",
+      "both": "Bachelor or higher and managerial or professional",
+      "rationale": "Pair 13 counts [8995, 3417, 23595, 4097] show a large number of people with bachelor or higher education but not in managerial/professional roles, and a smaller but significant group with both. This highlights educational attainment and occupational status distinctions."
+    },
+    "selected": "first",
+    "why": "The first scenario focusing on marital status and age (pair 47) better preserves meaningful behavioral diversity because it captures life stage differences that affect many aspects of adult life, whereas the education and occupation pair (13) is more skewed towards one category and less balanced."
+  }
+}

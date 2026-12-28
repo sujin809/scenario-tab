@@ -6,7 +6,11 @@
 
 Type 1의 목표는 LLM이 고른 관측 가능 상황에서 학습표의 조건부 분포를 재현하는 것이다. [후보 기록 양식](SCENARIO_TEMPLATE.md)에 선택한 설명과 근거를 남기고, 학습표에서 해당 조건에 맞는 집단, 행동 관계, 개인차와 전체 내 비중을 확인한다. 이를 DAG의 참조 집단과 생성량에 반영한다. 전체 표 재현 시 여러 조건을 만족하는 행의 중복 배정과 어떤 조건에도 속하지 않는 부분을 따로 점검한다.
 
-[구현 점검](experiments/2026-12-28-type1-audit/)에서 기존 벤치마크는 저장한 시나리오를 재사용했고, 군집 평가의 일반 Type 1에는 LLM의 선택과 명세가 들어가지 않았다. 아래 통합 실험의 Type 1은 당시의 명칭이다. Type 2가 내부에서 쓰는 기존 저밀도 기준 집합과 앞으로 비교할 시나리오 기반 Type 1을 분리해 관리한다.
+[입력 점검](experiments/2026-12-28-type1-audit/) 이후 [세 데이터셋에서 Type 1을 다시 생성했다](experiments/2026-12-28-observed/). 학습표마다 별도의 GPT-4.1-mini 요청에서 두 사건의 유무로 나눈 네 집단을 두 가지 방식으로 설명하고 하나를 선택하게 했다. [사건 사전](experiments/2026-12-28-observed/candidates.py)과 각 집단의 최소 관측 수 20건은 연구자가 정했다. 57개 중 38개 응답의 사건 번호가 문장과 달랐다. 이번 응답의 표현을 읽고 만든 [대응 규칙](experiments/2026-12-28-observed/specification_id.py)으로 두 사건을 확인한 후 각 집단의 수와 비중을 학습표에서 계산했다. 선택한 문장과 검증한 수치의 출처를 분리해 기록한다.
+
+[학습표별 생성](experiments/2026-12-28-observed/generate_id.py)에서는 각 조건 집단과 전체 학습표의 조건부 분포를 노드별로 혼합한다. 시나리오를 정하는 열은 해당 집단만 사용한다. 다른 열에서 전체 학습표의 가중치는 내부 검증으로 정한다. 생성량은 학습 비율을 따르고 배정된 조건을 벗어난 행은 다시 뽑는다. 실험 1의 벤치마크는 이전 표본 보정을 유지한다. [결과표](experiments/2026-12-28-observed/results/scenario_groups.csv)는 네 집단의 비중과 조건에 사용하지 않은 사건의 비율 오차를 보여 준다.
+
+Type 2의 저밀도 후보 선택에는 이전 내부 기준을 유지했다. [이번 평가](experiments/2026-12-28-observed/evaluate_id.py)는 독립적으로 생성한 새 Type 1 1만 행을 사용한다. [같은 실측 대상 비교](experiments/2026-12-28-observed/results/on_same_targets.csv)에서 생성기 변화와 평가 대상 변화의 영향을 구분한다.
 
 [행동 가설을 비교 가능한 질문으로 고친 사례](experiments/2026-12-28-specification/)와 [새 적용 기록](experiments/2026-12-28-aligned/results/contract.csv)에서 가설, 비교 상대, 통계로 좁힌 맥락을 구분한다. 두 학습 절반과 전체에 같은 방향의 근거가 있어야 관계 목표를 적용한다. 방향이 충돌하면 생성 조건만 유지하고 조정을 보류한다.
 
@@ -16,7 +20,7 @@ Type 1의 목표는 LLM이 고른 관측 가능 상황에서 학습표의 조건
 
 ## 통합 Type 2 실험의 생성과 검증
 
-[수식과 정의](SCENARIO_TYPES.md) · [실제 입력과 거리 계산](experiments/2026-12-28-expansion/protocol.md) · [판정 사유](experiments/2026-12-28-expansion/results/verification.csv)
+[수식과 정의](SCENARIO_TYPES.md) · [실제 입력과 거리 계산](experiments/2026-12-28-expansion/protocol.md) · [판정 사유](experiments/2026-12-28-observed/results/verification.csv)
 
 Type 1은 관측 분포를 보존한다. Type 2는 시나리오 조건을 만족하는 후보에서 주요 행동 조합별 표본 수를 유지하며 Type 1에서 저밀도인 행을 우선 배정한다. 두 검증 모두 세 조건이 함께 맞는 행이 최종 학습표에 없다. 각 쌍은 10건 이상 남아 있다.
 
@@ -25,7 +29,7 @@ Type 1은 관측 분포를 보존한다. Type 2는 시나리오 조건을 만족
 
 [최종 명세의 설명](experiments/2026-12-28-expansion/reconsider.py)을 조건별로 다시 검토했다. 이전 결과를 아는 상태의 검토이며 독립적인 평가가 아니다. [생성 후 검증](experiments/2026-12-28-expansion/validate_draws.py)은 조건·규칙 위반과 전 열 복제를 검사한다. 상황의 단서와 학습 근거를 확인하고, 세 번의 생성에서 주요 관계와 직접 조정하지 않은 추가 행동이 모두 예상 방향인지 검사한다. 근거 부족은 보류한다. 외부 실측 검증은 별도다. 생성한 모든 시도를 평가하고 통과한 묶음만 따로 저장한다.
 
-[공동 지도와 Type 1 고정 지도](experiments/2026-12-28-expansion/Shared_UMAP.pdf)는 같은 합성 행을 서로 다른 방식으로 표시한다. [네 칸 그림](experiments/2026-12-28-expansion/All_real_UMAP.pdf)은 가린 실측을 포함한 원본 전체를 회색으로 표시한다. 실제 저밀도 도달은 투영 전 공간에서 평가한다.
+[공동 지도와 Type 1 고정 지도](experiments/2026-12-28-observed/Shared_UMAP.pdf)는 같은 합성 행을 서로 다른 방식으로 표시한다. [네 칸 그림](experiments/2026-12-28-observed/Masked_real_UMAP.pdf)은 학습 실측을 회색, 가린 실측을 주황색으로 표시한다. 실제 저밀도 도달은 투영 전 공간에서 평가한다.
 
 [연구 기준으로 돌아가기](README.md) · [연구 설계 원문](sources/2026-12-27-framework.md)
 

@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008416,
+  "input_tokens": 1028,
+  "output_tokens": 269,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "Neither married spouse present nor private employment",
+      "second_only": "Private employment but not married spouse present",
+      "first_only": "Married spouse present but not private employment",
+      "both": "Both married spouse present and private employment",
+      "rationale": "Pair 14 shows a substantial number of people both married spouse present and in private employment (14497), with many also in only one of these states, indicating meaningful overlap and distinction between family status and employment type."
+    },
+    "alternative": {
+      "pair": "35",
+      "neither": "Neither works over 40 hours weekly nor self-employed",
+      "second_only": "Self-employed but does not work over 40 hours weekly",
+      "first_only": "Works over 40 hours weekly but not self-employed",
+      "both": "Both self-employed and works over 40 hours weekly",
+      "rationale": "Pair 35 highlights the relationship between working long hours and self-employment, with 5322 people both self-employed and working over 40 hours weekly, showing a distinct work pattern group."
+    },
+    "selected": "first",
+    "why": "The first scenario (pair 14) better preserves meaningful behavioral diversity by capturing the interaction between marital status and employment type, which are broad social categories affecting many aspects of life, whereas the alternative focuses narrowly on work hours and self-employment, which may overlap more and represent a narrower behavioral dimension."
+  }
+}

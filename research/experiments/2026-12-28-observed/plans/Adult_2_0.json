@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0007988,
+  "input_tokens": 1025,
+  "output_tokens": 243,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "Neither married spouse present nor private employment",
+      "second_only": "Private employment without married spouse present",
+      "first_only": "Married spouse present without private employment",
+      "both": "Both married spouse present and private employment",
+      "rationale": "Pair 14 shows a substantial count of 12888 for both married spouse present and private employment, indicating a notable overlap between these two statuses in the population."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither works over 40 hours weekly nor managerial or professional",
+      "second_only": "Managerial or professional without working over 40 hours weekly",
+      "first_only": "Works over 40 hours weekly without managerial or professional",
+      "both": "Both works over 40 hours weekly and managerial or professional",
+      "rationale": "Pair 47 shows a high count of 12468 for both working over 40 hours weekly and managerial or professional, highlighting a strong connection between these work characteristics."
+    },
+    "selected": "first",
+    "why": "The first scenario (pair 14) better preserves meaningful behavioral diversity by distinguishing marital status and employment type, which are broad and socially significant categories, whereas the alternative focuses narrowly on work hours and job type, which may overlap more and reduce diversity."
+  }
+}

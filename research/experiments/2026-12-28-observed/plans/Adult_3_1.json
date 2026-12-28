@@ -1,0 +1,26 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "cost": 0.0008304,
+  "input_tokens": 1028,
+  "output_tokens": 262,
+  "proposal": {
+    "first": {
+      "pair": "14",
+      "neither": "Neither married spouse present nor private employment",
+      "second_only": "Private employment without married spouse present",
+      "first_only": "Married spouse present without private employment",
+      "both": "Both married spouse present and private employment",
+      "rationale": "Pair 14 shows a substantial joint count of 14,497 for both married spouse present and private employment, indicating a notable overlap between these two statuses in the population."
+    },
+    "alternative": {
+      "pair": "47",
+      "neither": "Neither works over 40 hours weekly nor works under 35 hours weekly",
+      "second_only": "Works under 35 hours weekly but not over 40 hours weekly",
+      "first_only": "Works over 40 hours weekly but not under 35 hours weekly",
+      "both": "Works both over 40 hours weekly and under 35 hours weekly",
+      "rationale": "Pair 47 captures the relationship between working over 40 hours weekly and working under 35 hours weekly, with a significant count of 12,230 for both, suggesting some individuals have variable or split working hours."
+    },
+    "selected": "first",
+    "why": "The first scenario based on pair 14 better preserves meaningful behavioral diversity by distinguishing marital and employment status, which are distinct social conditions, whereas the second scenario involves overlapping work hours categories that may be less distinct or more ambiguous in interpretation."
+  }
+}
