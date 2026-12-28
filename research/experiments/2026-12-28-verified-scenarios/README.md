@@ -78,6 +78,8 @@ Ours는 Adaptive DAG다. 동일한 기존 벤치마크에서 표마다 1만 행�
 
 ### 생성 후 검증 · 제안한 상황과 실제 행동이 맞는가?
 
+[추가 반복 도달 15건을 설명하는 세 사례와 검증 판정의 한계](verification_review.md)
+
 [검증 코드](verification.py) · [명세 72개의 판정과 이유](results/verification.csv) · [세 번의 측정값](results/verification_seeds.csv) · [검증 후 남은 행 수](results/release.csv) · [가린 실측에서 사후 확인](results/held_checks.csv)
 
 세 조건의 동시 충족, 학습 행 복제, 스키마와 규칙을 먼저 검사한다. 상황의 핵심 단서와 학습표의 증거가 유지되고, 제안한 관계와 별도로 예측한 추가 행동이 **세 번 모두 예상 방향**이어야 통과한다. 조건과 규칙을 위반하면 제외하고, 근거가 부족하거나 방향이 어긋나면 보류한다. 가린 실측이나 UMAP을 판정에 쓰지 않는다.
