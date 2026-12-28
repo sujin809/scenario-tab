@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="884" viewBox="0 0 1800 884" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Shoppers · 시나리오에 따라 달라지는 조건</title>
+<desc id="desc">두 유형의 부분 그래프는 같다. Type 1의 관측 집단 한 가지는 주말에 계정 페이지를 방문한 경우다. Type 2는 주말에 다시 방문하고 운영체제 코드가 3인 경우다.</desc>
+<g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<rect x="0" y="0" width="1800" height="884" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="60" y="64" font-size="41" font-weight="700" fill="#112D48" text-anchor="start" letter-spacing="-0.4">Shoppers</text>
+<path d="M285 32 v35" stroke="#CBD7E0" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<text x="313" y="63" font-size="37" font-weight="700" fill="#112D48" text-anchor="start" letter-spacing="-0.4">같은 DAG에서 시나리오에 따라 달라지는 조건</text>
+<text x="1740" y="60" font-size="30" font-weight="700" fill="#112D48" text-anchor="end" letter-spacing="-0.4">Type 1  /  Type 2</text>
+<text x="60" y="121" font-size="27" font-weight="400" fill="#112D48" text-anchor="start" letter-spacing="-0.4">주말 재방문이 많은 군집을 가리고 남은 10,570행으로 두 유형을 생성했다.</text>
+<rect x="1222" y="99" width="24" height="24" rx="5" fill="#F4EDFB" stroke="#753CA6" stroke-width="2"/>
+<text x="1262" y="121" font-size="24" font-weight="700" fill="#753CA6" text-anchor="start" letter-spacing="-0.4">시나리오 조건</text>
+<rect x="1485" y="99" width="24" height="24" rx="5" fill="#E5F6F6" stroke="#02677C" stroke-width="2"/>
+<text x="1525" y="121" font-size="24" font-weight="700" fill="#02677C" text-anchor="start" letter-spacing="-0.4">DAG가 뽑는 값</text>
+<text x="60" y="286" font-size="26" font-weight="700" fill="#52687B" text-anchor="start" letter-spacing="-0.4">변수 간 연결</text>
+<path d="M558 275 h68" stroke="#52687B" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M638 275 l-16 -9 v18 Z" fill="#52687B"/>
+<path d="M938 275 h68" stroke="#52687B" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1018 275 l-16 -9 v18 Z" fill="#52687B"/>
+<path d="M790 220 V196 Q790 176 810 176 H1530 Q1550 176 1550 196 V204" stroke="#52687B" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1550 217 l-9 -16 h18 Z" fill="#52687B"/>
+<rect x="264" y="221" width="292" height="108" rx="15" fill="#F5F8FB" stroke="#A3B7C8" stroke-width="2"/>
+<text x="410" y="267" font-size="29" font-weight="700" fill="#112D48" text-anchor="middle" letter-spacing="-0.4">주말 여부</text>
+<text x="410" y="303" font-size="21" font-weight="400" fill="#52687B" text-anchor="middle" letter-spacing="-0.4">Weekend</text>
+<rect x="644" y="221" width="292" height="108" rx="15" fill="#F5F8FB" stroke="#A3B7C8" stroke-width="2"/>
+<text x="790" y="267" font-size="29" font-weight="700" fill="#112D48" text-anchor="middle" letter-spacing="-0.4">방문자 유형</text>
+<text x="790" y="303" font-size="21" font-weight="400" fill="#52687B" text-anchor="middle" letter-spacing="-0.4">VisitorType</text>
+<rect x="1024" y="221" width="292" height="108" rx="15" fill="#F5F8FB" stroke="#A3B7C8" stroke-width="2"/>
+<text x="1170" y="267" font-size="29" font-weight="700" fill="#112D48" text-anchor="middle" letter-spacing="-0.4">운영체제</text>
+<text x="1170" y="303" font-size="21" font-weight="400" fill="#52687B" text-anchor="middle" letter-spacing="-0.4">OperatingSystems</text>
+<rect x="1404" y="221" width="292" height="108" rx="15" fill="#F5F8FB" stroke="#A3B7C8" stroke-width="2"/>
+<text x="1550" y="267" font-size="29" font-weight="700" fill="#112D48" text-anchor="middle" letter-spacing="-0.4">계정 페이지 수</text>
+<text x="1550" y="303" font-size="21" font-weight="400" fill="#52687B" text-anchor="middle" letter-spacing="-0.4">Administrative</text>
+<text x="61" y="446" font-size="33" font-weight="700" fill="#112D48" text-anchor="start" letter-spacing="-0.4">Type 1</text>
+<text x="61" y="486" font-size="21.5" font-weight="400" fill="#52687B" text-anchor="start" letter-spacing="-0.4">관측 집단 예시</text>
+<rect x="222" y="397" width="376" height="115" rx="0" fill="#F4EDFB" stroke="none" stroke-width="2"/>
+<text x="410" y="440" font-size="21.5" font-weight="400" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">조건 지정</text>
+<text x="410" y="484" font-size="30" font-weight="700" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">주말</text>
+<rect x="602" y="397" width="376" height="115" rx="0" fill="#E5F6F6" stroke="none" stroke-width="2"/>
+<text x="790" y="440" font-size="21.5" font-weight="400" fill="#02677C" text-anchor="middle" letter-spacing="-0.4">분포에서 추출</text>
+<text x="790" y="484" font-size="30" font-weight="700" fill="#02677C" text-anchor="middle" letter-spacing="-0.4">방문자 유형</text>
+<rect x="982" y="397" width="376" height="115" rx="0" fill="#E5F6F6" stroke="none" stroke-width="2"/>
+<text x="1170" y="440" font-size="21.5" font-weight="400" fill="#02677C" text-anchor="middle" letter-spacing="-0.4">분포에서 추출</text>
+<text x="1170" y="484" font-size="30" font-weight="700" fill="#02677C" text-anchor="middle" letter-spacing="-0.4">운영체제 코드</text>
+<rect x="1362" y="397" width="376" height="115" rx="0" fill="#F4EDFB" stroke="none" stroke-width="2"/>
+<text x="1550" y="440" font-size="21.5" font-weight="400" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">조건 지정</text>
+<text x="1550" y="484" font-size="30" font-weight="700" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">1개 이상</text>
+<text x="61" y="592" font-size="33" font-weight="700" fill="#112D48" text-anchor="start" letter-spacing="-0.4">Type 2</text>
+<text x="61" y="632" font-size="21.5" font-weight="400" fill="#52687B" text-anchor="start" letter-spacing="-0.4">미관측 집단 예시</text>
+<rect x="222" y="543" width="376" height="115" rx="0" fill="#F4EDFB" stroke="none" stroke-width="2"/>
+<text x="410" y="586" font-size="21.5" font-weight="400" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">조건 지정</text>
+<text x="410" y="630" font-size="30" font-weight="700" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">주말</text>
+<rect x="602" y="543" width="376" height="115" rx="0" fill="#F4EDFB" stroke="none" stroke-width="2"/>
+<text x="790" y="586" font-size="21.5" font-weight="400" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">조건 지정</text>
+<text x="790" y="630" font-size="30" font-weight="700" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">재방문</text>
+<rect x="982" y="543" width="376" height="115" rx="0" fill="#F4EDFB" stroke="none" stroke-width="2"/>
+<text x="1170" y="586" font-size="21.5" font-weight="400" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">조건 지정</text>
+<text x="1170" y="630" font-size="30" font-weight="700" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">코드 3</text>
+<rect x="1362" y="543" width="376" height="115" rx="0" fill="#E5F6F6" stroke="none" stroke-width="2"/>
+<text x="1550" y="586" font-size="21.5" font-weight="400" fill="#02677C" text-anchor="middle" letter-spacing="-0.4">분포에서 추출</text>
+<text x="1550" y="630" font-size="30" font-weight="700" fill="#02677C" text-anchor="middle" letter-spacing="-0.4">페이지 수</text>
+<text x="410" y="373" font-size="22" font-weight="700" fill="#753CA6" text-anchor="middle" letter-spacing="-0.4">두 유형 모두 지정</text>
+<path d="M60 695 H1740" stroke="#CBD7E0" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="60" y="747" font-size="26" font-weight="700" fill="#112D48" text-anchor="start" letter-spacing="-0.4">학습표</text>
+<text x="257" y="747" font-size="25" font-weight="400" fill="#112D48" text-anchor="start" letter-spacing="-0.4">주말에 계정 페이지를 본 기록은 646건이었다. 주말·재방문·운영체제 코드 3을 모두 만족한 기록은 0건이었다.</text>
+<text x="60" y="800" font-size="26" font-weight="700" fill="#112D48" text-anchor="start" letter-spacing="-0.4">합성표</text>
+<text x="257" y="800" font-size="25" font-weight="400" fill="#112D48" text-anchor="start" letter-spacing="-0.4">Type 1 전체 9,000행 중 5행이 Type 2의 세 조건을 만족했다. Type 2는 이 조건으로 3,000행을 생성했다.</text>
+<text x="60" y="857" font-size="22" font-weight="400" fill="#52687B" text-anchor="start" letter-spacing="-0.4">Type 1은 주말 여부와 계정 페이지 방문 여부에 따라 네 집단으로 나뉜다. 여기서는 그중 하나만 보여 준다. 그래프에는 선택한 네 열 사이의 연결만 표시했다.</text>
+</g></svg>

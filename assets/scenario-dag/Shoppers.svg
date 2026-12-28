@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="884" viewBox="0 0 1800 884" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">Shoppers · Type 2 — 운영체제 코드가 3인 주말 재방문자</title>
+<desc id="desc">방문자 유형과 운영체제를 함께 참조해 브라우저 코드를 뽑는다. 보라색은 시나리오로 정한 조건이고 청록색은 조건부 분포에서 뽑은 값이다. 표에는 자주 나타난 두 가지 패턴을 표시했다.</desc>
+<g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<rect x="0" y="0" width="1800" height="884" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<g id="scenario">
+<text x="60" y="64" font-size="41" font-weight="700" letter-spacing="0" fill="#112D48" text-anchor="start">Shoppers</text>
+<path d="M285 32 v35" fill="none" stroke="#CBD7E0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="313" y="63" font-size="37" font-weight="700" letter-spacing="-0.8" fill="#112D48" text-anchor="start">운영체제 코드가 3인 주말 재방문자</text>
+<text x="1740" y="60" font-size="30" font-weight="700" letter-spacing="0" fill="#753CA6" text-anchor="end">Type 2</text>
+<path d="M62 112 h39" fill="none" stroke="white" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 112 h39" fill="none" stroke="#007E90" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114,112 l-15,-8.5 l-0,17 Z" fill="#007E90"/>
+<text x="133" y="121" font-size="27" font-weight="400" letter-spacing="-0.3" fill="#112D48" text-anchor="start">방문자 유형과 운영체제를 함께 참조해 브라우저 코드를 뽑는다.</text>
+</g><g id="dependencies">
+<g id="Weekend-to-VisitorType">
+<path d="M368 314 H409" fill="none" stroke="white" stroke-width="12.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M368 314 H409" fill="none" stroke="#8CA0B1" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M422,314 l-15,-7 l0,14 Z" fill="#8CA0B1"/>
+</g>
+<g id="VisitorType-to-OperatingSystems">
+<path d="M704 314 H745" fill="none" stroke="white" stroke-width="12.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M704 314 H745" fill="none" stroke="#8CA0B1" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M758,314 l-15,-7 l0,14 Z" fill="#8CA0B1"/>
+</g>
+<g id="Browser-to-Region">
+<path d="M1376 314 H1417" fill="none" stroke="white" stroke-width="12.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1376 314 H1417" fill="none" stroke="#8CA0B1" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1430,314 l-15,-7 l0,14 Z" fill="#8CA0B1"/>
+</g>
+<g id="OperatingSystems-to-Region">
+<path d="M900 364 V432 Q900 453 921 453 H1551 Q1572 453 1572 432 V379" fill="none" stroke="white" stroke-width="12.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M900 364 V432 Q900 453 921 453 H1551 Q1572 453 1572 432 V379" fill="none" stroke="#8CA0B1" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1572,367 l-7,15 l14,0 Z" fill="#8CA0B1"/>
+</g>
+<g id="OperatingSystems-to-Browser">
+<path d="M1040 314 H1081" fill="none" stroke="white" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1040 314 H1081" fill="none" stroke="#007E90" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1094,314 l-15,-8.5 l-0,17 Z" fill="#007E90"/>
+</g>
+<g id="VisitorType-to-Browser">
+<path d="M564 264 V196 Q564 175 585 175 H1215 Q1236 175 1236 196 V249" fill="none" stroke="white" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M564 264 V196 Q564 175 585 175 H1215 Q1236 175 1236 196 V249" fill="none" stroke="#007E90" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1236,261 l8.5,-15 l-17,0 Z" fill="#007E90"/>
+</g>
+</g><g id="variables">
+<rect x="90" y="264" width="276" height="100" rx="14" fill="#F4EDFB" stroke="#B28ACF" stroke-width="2"/>
+<text x="228" y="309" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#753CA6" text-anchor="middle">주말 여부</text>
+<text x="228" y="342" font-size="19.5" font-weight="400" letter-spacing="0" fill="#5D5474" text-anchor="middle">Weekend</text>
+<rect x="426" y="264" width="276" height="100" rx="14" fill="#F4EDFB" stroke="#B28ACF" stroke-width="2"/>
+<text x="564" y="309" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#753CA6" text-anchor="middle">방문자 유형</text>
+<text x="564" y="342" font-size="19.5" font-weight="400" letter-spacing="0" fill="#5D5474" text-anchor="middle">VisitorType</text>
+<rect x="762" y="264" width="276" height="100" rx="14" fill="#F4EDFB" stroke="#B28ACF" stroke-width="2"/>
+<text x="900" y="309" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#753CA6" text-anchor="middle">운영체제</text>
+<text x="900" y="342" font-size="19.5" font-weight="400" letter-spacing="0" fill="#5D5474" text-anchor="middle">OperatingSystems</text>
+<rect x="1098" y="264" width="276" height="100" rx="14" fill="#02677C" stroke="#02677C" stroke-width="2"/>
+<text x="1236" y="309" font-size="28" font-weight="700" letter-spacing="-0.5" fill="white" text-anchor="middle">브라우저</text>
+<text x="1236" y="342" font-size="19.5" font-weight="400" letter-spacing="0" fill="#C2F5F5" text-anchor="middle">Browser</text>
+<rect x="1434" y="264" width="276" height="100" rx="14" fill="#E5F6F6" stroke="#68ACB4" stroke-width="2"/>
+<text x="1572" y="309" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#02677C" text-anchor="middle">지역</text>
+<text x="1572" y="342" font-size="19.5" font-weight="400" letter-spacing="0" fill="#336373" text-anchor="middle">Region</text>
+</g><g id="patterns">
+<text x="559.5" y="566" font-size="27" font-weight="700" letter-spacing="-0.4" fill="#753CA6" text-anchor="middle">시나리오가 지정한 조건</text>
+<path d="M60 570 V556 H408.5 M710.5 556 H1059 V570" fill="none" stroke="#753CA6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1408.5" y="566" font-size="27" font-weight="700" letter-spacing="-0.4" fill="#02677C" text-anchor="middle">Adaptive DAG가 생성한 값</text>
+<path d="M1077.0 570 V556 H1228.5 M1588.5 556 H1740 V570" fill="none" stroke="#02677C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="590" width="336" height="49" rx="0" fill="#F4EDFB" stroke="none" stroke-width="1"/>
+<text x="228" y="624" font-size="23" font-weight="700" letter-spacing="0" fill="#753CA6" text-anchor="middle">방문일</text>
+<text x="228" y="681" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#753CA6" text-anchor="middle">주말</text>
+<text x="228" y="745" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#753CA6" text-anchor="middle">주말</text>
+<rect x="396" y="590" width="336" height="49" rx="0" fill="#F4EDFB" stroke="none" stroke-width="1"/>
+<text x="564" y="624" font-size="23" font-weight="700" letter-spacing="0" fill="#753CA6" text-anchor="middle">방문 유형</text>
+<path d="M396 590 V767" fill="none" stroke="#CBD7E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="564" y="681" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#753CA6" text-anchor="middle">재방문</text>
+<text x="564" y="745" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#753CA6" text-anchor="middle">재방문</text>
+<rect x="732" y="590" width="336" height="49" rx="0" fill="#F4EDFB" stroke="none" stroke-width="1"/>
+<text x="900" y="624" font-size="23" font-weight="700" letter-spacing="0" fill="#753CA6" text-anchor="middle">운영체제</text>
+<path d="M732 590 V767" fill="none" stroke="#CBD7E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="900" y="681" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#753CA6" text-anchor="middle">코드 3</text>
+<text x="900" y="745" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#753CA6" text-anchor="middle">코드 3</text>
+<rect x="1068" y="590" width="336" height="49" rx="0" fill="#E5F6F6" stroke="none" stroke-width="1"/>
+<text x="1236" y="624" font-size="23" font-weight="700" letter-spacing="0" fill="#02677C" text-anchor="middle">브라우저</text>
+<path d="M1068 590 V767" fill="none" stroke="#A3B4C3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1236" y="681" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#112D48" text-anchor="middle">코드 2</text>
+<text x="1236" y="745" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#112D48" text-anchor="middle">코드 1</text>
+<rect x="1404" y="590" width="336" height="49" rx="0" fill="#E5F6F6" stroke="none" stroke-width="1"/>
+<text x="1572" y="624" font-size="23" font-weight="700" letter-spacing="0" fill="#02677C" text-anchor="middle">지역</text>
+<path d="M1404 590 V767" fill="none" stroke="#CBD7E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1572" y="681" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#112D48" text-anchor="middle">코드 1</text>
+<text x="1572" y="745" font-size="28" font-weight="700" letter-spacing="-0.45" fill="#112D48" text-anchor="middle">코드 1</text>
+<path d="M60 639 H1740 M60 703 H1740" fill="none" stroke="#CBD7E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 590 H1740 M60 767 H1740" fill="none" stroke="#A7B8C6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="notes">
+<text x="60" y="816" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#112D48" text-anchor="start">학습표에서 세 조건을 모두 만족한 행은 0개였다.</text>
+<text x="571" y="816" font-size="25" font-weight="400" letter-spacing="-0.4" fill="#112D48" text-anchor="start">같은 조건으로 생성한 3,000행 중 첫 번째 패턴은 403행, 두 번째 패턴은 307행에서 나타났다.</text>
+<text x="60" y="860" font-size="22" font-weight="400" letter-spacing="0" fill="#52687B" text-anchor="start">화살표는 참조하는 열에서 값을 뽑을 열로 향한다. 그림에는 선택한 열 사이의 연결만 표시했다.</text>
+<text x="1740" y="860" font-size="22" font-weight="400" letter-spacing="0" fill="#52687B" text-anchor="end">Shoppers   /   전체 17개 열 중 5개</text>
+</g></g></svg>
