@@ -27,7 +27,9 @@ Type 2의 저밀도 후보 선택에는 이전 내부 기준을 유지했다. [�
 
 ## 시나리오가 정하는 열과 DAG가 생성하는 열
 
-[Credit의 예시](../assets/scenario-dag/Credit.png)에서는 신용한도와 4·5월 상환 상태가 조건이다. 6월에는 이 세 값을 참조하고, 7월에는 4·5·6월 상환 상태를 참조한다. [Shoppers의 두 유형 비교](../assets/scenario-dag/Comparison.png)에서는 같은 변수 사이의 연결을 유지해도 시나리오에 따라 지정하는 열이 달라진다. [세 표의 부분 그래프와 집계 근거](../assets/scenario-dag/)
+[Credit의 예시](../assets/scenario-dag/Credit.png)에서는 신용한도 10만 대만달러, 5월 청구액 0, 6월 연체를 지정했다. 월별 모형에서 청구액과 납부액을 생성한 뒤 5월 청구액이 0인 행을 남겼다. [Adult의 예시](../assets/scenario-dag/Adult.png)처럼 주 35시간 미만을 지정하면 그 범위 안에서 근로시간을 뽑는다. [Shoppers의 예시](../assets/scenario-dag/Shoppers.png)에서는 방문 월, 방문자 유형, 상품 페이지 수가 같아도 열람 시간이 달라진다.
+
+[Shoppers의 두 유형 비교](../assets/scenario-dag/Comparison.png)에서는 같은 변수 사이의 연결을 유지해도 시나리오에 따라 지정하는 열이 달라진다. [세 표의 부분 그래프와 집계 근거](../assets/scenario-dag/)
 
 ## 시나리오에 따라 바꾼 관계
 
