@@ -1,5 +1,7 @@
 # SJDS
 
+[행동 가설 명세 개선 후 세 실험](research/experiments/2026-12-28-aligned/) · [미관측 명세별 결과](research/experiments/2026-12-28-aligned/results/overview.csv)
+
 [미팅용 연구 설정과 실험 1~3 요약 · 2026년 12월 28일 기준](research/MEETING-2026-12-28.md) · [발표용 UMAP](research/experiments/2026-12-28-common/Joint_UMAP_by_dataset.pdf) · [전체 결과표](research/experiments/2026-12-28-common/REPORT.md)
 
 **관측된 변수 간 관계를 바탕으로 새로운 집단을 제안하고 정형 데이터를 합성하는 방법**

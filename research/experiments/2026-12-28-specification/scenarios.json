@@ -1,0 +1,38 @@
+{
+  "Shoppers": {
+    "source": "신규 방문자가 상품 설명을 이해하는 데 시간이 들 수 있다.",
+    "question": "같은 수의 상품 페이지를 본 신규 방문이 재방문보다 상품 페이지에 오래 머무는가?",
+    "unmeasured": "상품 설명 이해와 방문 목적. 창을 켜 둔 시간도 포함될 수 있다.",
+    "scope": [["ProductRelated", "gt", 0]],
+    "target": ["VisitorType", "in", ["New_Visitor"]],
+    "comparison": ["VisitorType", "in", ["Returning_Visitor"]],
+    "match": "ProductRelated",
+    "measure": ["ProductRelated_Duration","value",null],
+    "forecast": ["Informational","gt",0],
+    "expected": 1, "forecast_direction": 1
+  },
+  "Credit": {
+    "source": "이월을 하면서 일정한 간격으로 일부씩 갚는 고객이 있을 수 있다.",
+    "question": "한도가 같은 6월 이월 고객 중 6월에 납부한 쪽이 미납부한 쪽보다 7월 납부율이 높은가?",
+    "unmeasured": "분할 상환 약정과 상환 의도. 양수 납부만으로 부분 납부를 판별할 수 없다.",
+    "scope": [["PAY_4","in",["revolving credit (minimum paid)"]]],
+    "target": ["PAY_AMT4","gt",0],
+    "comparison": ["PAY_AMT4","in",[0]],
+    "match": "LIMIT_BAL",
+    "measure": ["PAY_AMT3","gt",0],
+    "forecast": ["PAY_AMT2","gt",0],
+    "expected": 1, "forecast_direction": 1
+  },
+  "Adult": {
+    "source": "표준 근로시간 일자리에서도 자격 요건으로 직무가 분리될 수 있다.",
+    "question": "주 40시간 근로자 중 고용 형태가 같을 때 학사 이상에서 관리·전문직 비율이 더 높은가?",
+    "unmeasured": "채용 자격 요건과 이전 직업. 횡단면의 학력·직종만으로 알 수 없다.",
+    "scope": [["hours-per-week","in",[40]], ["workclass","out",["?"]], ["occupation","out",["?"]]],
+    "target": ["education","in",["Bachelors","Masters","Doctorate","Prof-school"]],
+    "comparison": ["education","out",["Bachelors","Masters","Doctorate","Prof-school"]],
+    "match": "workclass",
+    "measure": ["occupation","in",["Exec-managerial","Prof-specialty"]],
+    "forecast": ["relationship","in",["Own-child"]],
+    "expected": 1, "forecast_direction": -1
+  }
+}
