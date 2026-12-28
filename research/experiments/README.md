@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## Type 1이 놓친 실제 사례를 Type 2가 추가로 복원했는지 점검
+
+[결과와 해석](2026-12-28-coverage-views/) · [투영별 UMAP](2026-12-28-coverage-views/Shared_UMAP.pdf) · [가린 집단 15개 비교](2026-12-28-coverage-views/figures/groups.png) · [생성 조건 대조](2026-12-28-coverage-views/results/matching_conditions.csv)
+
+고정한 생성 표본을 사용했다. 세 데이터셋 모두 Type 2가 Type 1의 저밀도 영역에 더 많이 들어갔다. 추가 실측 복원 건수는 15개 분할 중 3개에서 같은 양의 Type 1을 더한 경우보다 많았다. 시나리오와 실측의 조건까지 대조하고 분할당 Type 1을 11만 행으로 늘린 경우도 별도로 기록했다.
+
 ## 시나리오별로 기존 연결 조정과 직접 연결 추가를 검토한 실험
 
 [실험 결과](2026-12-28-edges/) · [방법](2026-12-28-edges/protocol.md) · [변경한 사례](2026-12-28-edges/results/comparison.csv) · [4칸 UMAP](2026-12-28-edges/Joint_UMAP_by_dataset.pdf) · [엑셀](2026-12-28-edges/Results.xlsx)

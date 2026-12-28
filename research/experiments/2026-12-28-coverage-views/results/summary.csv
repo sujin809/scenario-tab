@@ -1,0 +1,4 @@
+dataset,held,missed,extra_1,either,add_a,add_b,both,same_a,same_b,same_condition,only_scenario,missed_after_110k,either_after_110k,low_added_type2,low_added_extra,same_after_20k,same_after_110k,same_a_after_110k,same_b_after_110k,wins,ties,low_type1_extra,low_type2,low_type2a,low_type2b
+Credit,30000,19197,5828,1449,984,599,134,134,3,136,819,2517,45,649,851,79,9,9,0,0,0,0.09742,0.26838,0.195,0.34176
+Adult,48842,43606,3546,2156,1926,299,69,1153,9,1160,1860,28686,832,598,255,976,353,349,4,1,1,0.10162,0.39836,0.19332,0.6034
+Shoppers,12330,7754,1681,1026,580,501,55,107,286,385,674,3401,156,554,239,249,41,21,21,2,0,0.10432,0.36152,0.25824,0.4648

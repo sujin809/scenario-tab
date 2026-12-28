@@ -4,6 +4,13 @@
 
 최신 결정부터 읽는다. 같은 날에는 가장 최근에 합의한 내용을 맨 위에 둔다. 각 실험의 결과가 어떤 주장까지 뒷받침하는지 기록한다.
 
+## 2026-12-28 · UMAP 분리와 실제 추가 복원을 구분한 검증
+
+- **이유**　이전 Credit 그림에서 Type 1과 Type 2가 많이 겹쳐 보였다. 생성기가 놓친 부분과 투영 방식의 영향을 나눠 보려고 Adult와 Shoppers까지 확대했다.
+- **설정**　기존 생성 표본과 분할을 유지했다. [33개 지도 비교](experiments/2026-12-28-coverage-views/Shared_UMAP.pdf)와 [15개 분할별 추가 복원](experiments/2026-12-28-coverage-views/results/groups.csv)을 확인했다. 대표 분할은 기존 실험과 같다.
+- **결과**　투영 전 Type 2 저밀도 비율은 Credit 26.84%, Adult 39.84%, Shoppers 36.15%였다. 같은 양의 Type 1을 더할 때보다 추가 복원이 많은 분할은 0개, 1개, 2개였다. 분할당 Type 1 11만 행이 놓친 실측 중 [생성 조건까지 일치한 2-B 사례](experiments/2026-12-28-coverage-views/results/summary.csv)는 각각 0건, 4건, 21건이었다.
+- **한계와 질문**　[학습표에 없던 33개 명세](experiments/2026-12-28-coverage-views/results/contexts.csv) 중 31개는 별도 Type 1 표본에도 나왔다. 유한 표본의 보완과 모집단 수준의 신규성은 다르다. 숫자 경계에 안정적이면서 Type 1의 주변 빈도가 낮은 가설을 학습표만으로 고를 수 있을까? [상세 결과와 다음 검토안](experiments/2026-12-28-coverage-views/)을 기록했고 미팅용 생성 설정은 유지했다.
+
 ## 2026-12-28 · 미팅용 연구 설정 확정
 
 [시나리오별 Adaptive DAG와 세 실험](experiments/2026-12-28-edges/)을 연구자의 요청에 따라 현재 기준으로 고정했다. [코드와 결과 원본](https://github.com/sujin809/scenario-tab/tree/287edd23e5e6fcc5d08b3e66530e57812df6f1f5/research/experiments/2026-12-28-edges)은 그대로 보존한다. 관측 집단 확장과 미관측 집단 생성을 나눠 보고하며, 미관측 집단에서 고유한 관계를 생성했는지와 예측 효용은 여전히 검증할 과제다. 이번에는 문서만 갱신했다.
