@@ -4,6 +4,8 @@
 
 기존 표에서 관측한 변수 간 관계를 바탕으로, 아직 관측되지 않은 상황을 제안하고 그에 해당하는 데이터를 만들 수 있을까요?
 
+> **Type 2를 군집당 9만 행 생성한 결과**　실측과 다섯 번의 합성 결과를 데이터셋별로 한 지도에 배치했습니다. 실제 군집을 바꿔 가려도 좌표와 축이 같습니다. [그림과 실험 설정](research/experiments/2026-12-29-coherence/scale.md) · [Joint UMAP 3쪽](research/experiments/2026-12-29-coherence/Joint_UMAP_90000.pdf) · [군집별 상세 15쪽](research/experiments/2026-12-29-coherence/Joint_UMAP_by_group.pdf)
+
 > **공유 UMAP에서 한 군집씩 가린 결과**　같은 지도에서 다섯 군집을 하나씩 제외하고 남은 실측으로 다시 생성했습니다. 전체 좌표를 고정해 가린 실측과 Type 2의 위치를 비교했습니다. [결과와 한계](research/experiments/2026-12-29-joint-mask/) · [전체 지도](research/experiments/2026-12-29-joint-mask/Type2_UMAP.pdf) · [군집별 전체 지도 15쪽](research/experiments/2026-12-29-joint-mask/Type2_by_group.pdf)
 
 > **새 비교 실험**　Type 1을 고정하고 Type 2의 3만 행 중 절반에 새 시나리오를 적용했습니다. Type 2만 복원한 실측은 2,326건에서 3,452건으로 늘었습니다. 추가한 시나리오의 조건까지 맞으면서 이전 두 방식이 놓친 실측은 33건이었습니다. [실험과 한계](research/experiments/2026-12-29-diverse/) · [Joint UMAP](research/experiments/2026-12-29-diverse/Joint_UMAP.pdf) · [군집별 UMAP](research/experiments/2026-12-29-diverse/Clustering_UMAP.pdf) · [시나리오 변경 전후](research/experiments/2026-12-29-diverse/Compare_clusters.pdf) · [Type 1도 가린 군집과 겹치는 이유](research/experiments/2026-12-29-diverse/type1.md)

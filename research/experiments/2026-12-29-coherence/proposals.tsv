@@ -1,0 +1,26 @@
+dataset	anchor	context	situation	relation	direction	extra	prediction	reason
+Credit	idle	idle zero unpaid	여러 달 쉬면서 간헐적으로 납부하는 계좌	paid6/paid3	higher	bill2	lower	미사용이 반복되면 초기 납부 여부에 따라 이후 납부 빈도가 갈리고 마지막 달에 청구가 적을 수 있다.
+Credit	full	full idle zero	필요한 달에만 쓰고 전액 정산하는 계좌	bill5/paid3	lower	above2	lower	한 번의 청구가 수개월 뒤의 납부를 잘 설명하지 못하며 높은 잔액이 적을 수 있다.
+Credit	roll	roll positive low	잔액을 남기고 여러 달에 걸쳐 갚는 경우	paid5/amount2	higher	bill2	higher	앞선 납부와 뒤의 큰 납부가 동반되고 청구 잔액이 남을 수 있다.
+Credit	late	roll late unpaid	연체와 부분 상환이 반복되는 경우	paid5/paid3	higher	above2	higher	납부가 밀리는 달이 겹치면서 달 사이의 납부 연관성이 높아지고 잔액이 커질 수 있다.
+Credit	zero	idle zero	정기 사용을 쉬어 청구가 끊긴 경우	bill5/paid2	lower	bill2	lower	이전 청구와 최근 납부의 관계가 약하고 최근 청구도 적을 수 있다.
+Credit	low	roll late positive	낮은 한도에서 잔액을 나누어 갚는 경우	bill6/paid2	higher	above2	lower	이월하는 동안 초기 청구가 나중 납부와 관련되지만 한도 때문에 큰 잔액은 적을 수 있다.
+Credit	high	full idle	한도는 크지만 간헐적으로 전액 정산하는 경우	paid6/amount3	lower	bill2	lower	결제 시점이 일정하지 않아 초기 납부의 설명력이 약하고 미청구 기간이 생길 수 있다.
+Adult	short	education occupation	단시간 일자리를 선택한 사람이 여러 학력대에서 비슷한 직무를 맡는 경우	edu/job	lower	family	higher	근무 가능 시간이 직무를 제한하며 부모와 동거하는 근로자가 포함될 수 있다.
+Adult	gov	occupation marital-status	공공부문에서 근무시간이 직급과 무관하게 정해지는 경우	age/work	lower	family	lower	정해진 시간표가 연령대별 초과 근무 차이를 줄일 수 있다.
+Adult	self	occupation education	자영업을 오래 운영하면서 근무시간을 늘리는 경우	age/work	higher	family	lower	업무를 맡는 범위가 경력에 따라 달라져 장시간 근로의 연령 차이가 커질 수 있다.
+Adult	craft	workclass marital-status	기능직에서 작업 일정에 맞추어 일하는 경우	age/work	lower	family	lower	같은 마감에 맞춰 일한다면 연령별 장시간 근로 차이가 작을 수 있다.
+Adult	farm	workclass marital-status	농림어업 현장에서 같은 기간에 작업을 집중하는 경우	edu/work	lower	family	lower	학력에 관계없이 일이 몰리고 독립 가구에서 일할 수 있다.
+Adult	machine	workclass education	기계 조작 업무의 정해진 교대 근무	age/work	lower	family	higher	교대 시간이 같다면 연령에 따른 차이가 작고 입직 초기 근로자도 있을 수 있다.
+Adult	office	workclass education	사무 지원직에서 마감 책임이 경력에 따라 달라지는 경우	age/work	higher	family	lower	숙련된 직원에게 초과 업무가 더 모이고 독립한 근로자가 많을 수 있다.
+Adult	never	workclass occupation	미혼 근로자가 경력에 따라 장시간 일하는 비중이 달라지는 경우	age/work	higher	family	higher	근속에 따라 책임이 늘 수 있으며 독립 전인 자녀도 포함될 수 있다.
+Adult	married	workclass occupation	배우자와 동거하며 근무 일정에 제약이 있는 경우	age/work	lower	gain	higher	여러 연령대에서 근로 일정이 비슷하고 자산 매각 이익이 있는 가구가 포함될 수 있다.
+Shoppers	new	ProductRelated Administrative Informational	신규 방문자가 여러 상품을 살펴보면서 탐색을 이어가는 경우	time/exit	lower	bounce	lower	상품 체류가 길 때 종료율이 특히 낮고 단일 페이지 이탈도 적을 수 있다.
+Shoppers	return	ProductRelated Administrative	재방문자가 이전에 보던 상품을 빠르게 확인하는 경우	time/exit	higher	bounce	higher	체류가 길어도 비교를 마치고 나가며 한 페이지 방문도 많을 수 있다.
+Shoppers	admin	ProductRelated VisitorType	계정 화면을 거치면서 상품 탐색에 시간을 들이는 경우	time/exit	lower	bounce	lower	탐색 시간이 길수록 종료율이 더 낮고 다른 화면에도 방문할 수 있다.
+Shoppers	noadmin	ProductRelated VisitorType	계정 화면 없이 상품 세부 정보를 짧게 확인하는 경우	time/exit	higher	bounce	higher	바로 상품을 확인하고 나가면 긴 체류와 종료율의 관계가 약해질 수 있다.
+Shoppers	deep	VisitorType Informational	여러 상품을 살펴보며 비교에 시간을 들이는 경우	time/exit	lower	bounce	lower	한꺼번에 여러 페이지를 확인한 방문은 체류가 길수록 종료율이 낮아질 수 있다.
+Shoppers	few	VisitorType Administrative	소수 상품을 확인하고 계정 화면에서 작업을 이어가는 경우	adminTime/exit	lower	bounce	lower	계정 화면에서 시간을 쓰면 종료율이 낮아지고 다른 페이지도 방문할 수 있다.
+Shoppers	weekend	VisitorType ProductRelated	주말에 여러 상품을 집중해서 비교하는 경우	time/exit	lower	bounce	lower	상품에 머무는 시간이 늘면 종료율과 이탈률이 낮아질 수 있다.
+Shoppers	weekday	VisitorType ProductRelated	평일 짧은 시간에 상품 후보를 검토하고 떠나는 경우	time/exit	higher	bounce	higher	시간 제약으로 체류와 종료율의 연관성이 약하고 곧바로 이탈할 수 있다.
+Shoppers	typical	VisitorType Informational	한 가지 상품을 확인한 뒤 더 찾아보지 않는 경우	time/exit	higher	bounce	higher	짧은 확인이 많을 때 체류 시간의 설명력이 낮고 이탈률이 높을 수 있다.

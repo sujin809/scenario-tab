@@ -1,5 +1,9 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
+**[한 군집을 가리고 Type 2를 9만 행씩 생성한 실험](experiments/2026-12-29-coherence/scale.md)** · [데이터셋별 고정 Joint UMAP](experiments/2026-12-29-coherence/Joint_UMAP_90000.pdf) · [군집별 상세 그림](experiments/2026-12-29-coherence/Joint_UMAP_by_group.pdf) · [15개 분할 수치](experiments/2026-12-29-coherence/results/joint_90000.csv)
+
+[행동 가설을 더 엄격히 확인한 3만 행 실험](experiments/2026-12-29-coherence/)을 기준으로 같은 여섯 명세에서 생성량을 늘렸다. 원래 변수에서의 복원율은 Credit 18.76%, Adult 4.16%, Shoppers 32.59%였다. 가린 군집 소속은 이전 지도에서 고정하고, 생성 종료 후에만 전체 실측과 다섯 번의 Type 2를 한 UMAP에 함께 적합했다.
+
 **[Type 2가 학습표와 겹쳐 보이는 이유](experiments/2026-12-29-train-overlap/)** · [같은 행으로 UMAP 두 방식 비교](experiments/2026-12-29-train-overlap/Compare_UMAP.pdf) · [Shoppers 신규 방문 사례](experiments/2026-12-29-train-overlap/Shoppers_example.pdf)
 
 같은 15개 분할의 합성 행을 유지했다. 두 표를 함께 적합한 지도에서 학습 행과 합성 행의 이웃 혼합률이 모든 분할에서 낮아졌다. 원래 변수에서 학습표의 저밀도 영역에 도달한 정도와 실제 가린 사례를 복원한 정도를 별도로 확인했다.

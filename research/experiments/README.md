@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 가린 군집마다 Type 2를 9만 행씩 만들고 하나의 지도에서 비교한 경우
+
+[군집별 실험 설정과 결과](2026-12-29-coherence/scale.md) · [Joint UMAP](2026-12-29-coherence/Joint_UMAP_90000.pdf) · [군집별 대조 15쪽](2026-12-29-coherence/Joint_UMAP_by_group.pdf) · [처음 군집을 정한 지도](2026-12-29-coherence/Original_UMAP_90000.pdf) · [공개 집계](2026-12-29-coherence/results/joint_90000.csv)
+
+[가설과 명세를 개선한 실험 1·2](2026-12-29-coherence/)에서 정한 여섯 명세를 유지했다. 3만 행과 9만 행을 비교해 원래 변수에서 추가로 복원한 실제 사례는 Credit 1,372건, Adult 572건, Shoppers 1,223건이었다.
+
 ## 같은 Type 2가 학습표와 얼마나 다른지 확인한 경우
 
 [두 UMAP 비교](2026-12-29-train-overlap/Compare_UMAP.pdf) · [Shoppers에서 신규 방문 군집을 가린 예시](2026-12-29-train-overlap/Shoppers_example.pdf) · [분할별 수치](2026-12-29-train-overlap/results/folds.csv) · [해석과 한계](2026-12-29-train-overlap/)

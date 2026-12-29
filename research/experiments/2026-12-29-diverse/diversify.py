@@ -8,7 +8,7 @@ from discover import catalog, h
 from diverse_prompts import NAMES, ROOT, HERE
 
 
-def choices(n,t,plans,existing):
+def enumerate_candidates(n,t,plans,existing):
     t=h.clean(n,t)
     c,d=catalog(n,t)
     supported=h.concepts(n,h.lexicon(n,t)[0])
@@ -72,6 +72,11 @@ def choices(n,t,plans,existing):
                                 support=int(support.sum()),condition=' · '.join(c[v][0] for v in u))
         for v in options.values():
             candidates.append(dict(**p,rank=i,x=x,y=y,z=z,**v,options=len(options)))
+    return candidates,old,c
+
+
+def choices(n,t,plans,existing):
+    candidates,old,c=enumerate_candidates(n,t,plans,existing)
     # Prefer new semantic anchors, new column sets and less redundant predicates.
     # A single anchor can supply at most one new scenario. Never inspect test points.
     used=[set(x) for x in old]

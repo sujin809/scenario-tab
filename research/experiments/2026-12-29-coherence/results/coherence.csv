@@ -1,0 +1,7 @@
+stage,dataset,plans,train_ok,relation,extra,both,confirmed_conditions,both_with_real,type1_present,real_not_in_type1,free_evaluated,mean_free_tvd,draws,copies,invalid
+previous,Adult,30,12,22,16,9,13,4,18,4,3,0.2946629833295978,150000,0,0
+previous,Credit,27,13,22,17,14,12,5,25,0,4,0.37270347698040796,150000,0,0
+previous,Shoppers,30,9,14,12,5,10,3,29,0,1,0.5371440699220213,150000,0,0
+coherence,Adult,30,30,30,17,17,12,5,19,4,1,0.1122686496111811,150000,0,0
+coherence,Credit,30,30,30,27,27,14,13,29,0,7,0.3365901749837737,150000,0,0
+coherence,Shoppers,30,30,25,17,14,9,3,25,1,1,0.4861265018828044,150000,0,0
