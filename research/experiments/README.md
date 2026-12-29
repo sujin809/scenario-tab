@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## Shared UMAP에서 실측을 다섯 군집으로 다시 나눈 경우
+
+[실측의 대표 특징](2026-12-29-joint-regions/Profiles.pdf) · [생성 위치와 추가 복원 위치](2026-12-29-joint-regions/Locations.pdf) · [군집별 집계](2026-12-29-joint-regions/Shared_regions.pdf) · [해석과 한계](2026-12-29-joint-regions/)
+
+기존 대표 그림의 좌표와 합성 행은 그대로 두고 실측의 집단별 특성을 비교했다. 군집 경계는 사후에 정했으므로 실제 복원 수는 기존에 가린 실측에만 집계했다.
+
 ## 3만 행에서 Type 2 시나리오를 늘린 경우
 
 [설정과 결과](2026-12-29-diverse/) · [Joint UMAP](2026-12-29-diverse/Joint_UMAP.pdf) · [15개 군집](2026-12-29-diverse/Clustering_UMAP.pdf) · [확대 비교](2026-12-29-diverse/Compare_clusters.pdf) · [Type 1 겹침 분석](2026-12-29-diverse/type1.md)

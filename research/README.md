@@ -1,5 +1,9 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
+**[기존 Shared UMAP에서 실측을 다섯 군집으로 다시 나눈 결과](experiments/2026-12-29-joint-regions/)** · [15개 군집의 특징](experiments/2026-12-29-joint-regions/Profiles.pdf) · [생성 위치와 복원 위치](experiments/2026-12-29-joint-regions/Locations.pdf)
+
+대표 그림의 실측을 다시 나눈 뒤 각 군집에서 자주 관측된 특성과 그 비율을 확인했다. 이 분석에는 기존 대표 그림의 유형별 1만 행을 사용했다. 새 군집을 통째로 가려 학습하는 실험은 검토 중이다.
+
 **[시나리오를 늘리고 유형별 3만 행을 유지한 결과](experiments/2026-12-29-diverse/)** · [Joint UMAP](experiments/2026-12-29-diverse/Joint_UMAP.pdf) · [군집별 UMAP](experiments/2026-12-29-diverse/Clustering_UMAP.pdf) · [같은 군집에서 변경 전후 비교](experiments/2026-12-29-diverse/Compare_clusters.pdf) · [Type 1도 가린 영역을 덮는 이유](experiments/2026-12-29-diverse/type1.md)
 
 대화 중인 LLM이 제안한 가설을 데이터셋별로 공유하고 실제 세 조건은 학습표마다 따로 정했다. Type 1을 고정하고 Type 2 생성량의 절반을 새 시나리오에 배분했다. 가린 실측 중 Type 2만 도달한 수가 1,126건 늘었다. 새 명세와 정확히 일치하면서 이전 두 방식이 모두 놓친 실측을 복원한 수는 33건이다. 과거 결과를 참고한 탐색 실험이며 별도 의미 검증은 보류했다.
