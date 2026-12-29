@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## Shared UMAP의 같은 다섯 군집을 하나씩 제외하고 새로 생성한 경우
+
+[결과와 실제 사례](2026-12-29-joint-mask/) · [전체 지도](2026-12-29-joint-mask/Type2_UMAP.pdf) · [군집별 전체 지도 15쪽](2026-12-29-joint-mask/Type2_by_group.pdf) · [분할과 검증 기준](2026-12-29-joint-mask/protocol.md)
+
+가린 실제 군집과 나머지 네 군집으로 생성한 Type 2 전체를 비교했다. 전체 지도에서 가까운 실측 비율과 원래 변수에서 복원한 비율을 따로 기록했다.
+
 ## Shared UMAP에서 실측을 다섯 군집으로 다시 나눈 경우
 
 [실측의 대표 특징](2026-12-29-joint-regions/Profiles.pdf) · [생성 위치와 추가 복원 위치](2026-12-29-joint-regions/Locations.pdf) · [군집별 집계](2026-12-29-joint-regions/Shared_regions.pdf) · [해석과 한계](2026-12-29-joint-regions/)

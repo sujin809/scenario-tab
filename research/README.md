@@ -1,8 +1,12 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
+**[같은 지도에서 군집을 하나씩 통째로 가린 후 새로 생성한 결과](experiments/2026-12-29-joint-mask/)** · [전체 지도](experiments/2026-12-29-joint-mask/Type2_UMAP.pdf) · [군집별 전체 지도 15쪽](experiments/2026-12-29-joint-mask/Type2_by_group.pdf)
+
+학습에서 뺀 군집과 Type 2 합성 3만 행을 같은 전체 지도에 표시했다. 지도에서 Type 2와 가까운 실측은 Credit 29.7%, Adult 18.6%, Shoppers 67.4%였다. 이전 지도와 LLM 가설을 재사용하고 명세와 DAG는 남은 네 군집으로 다시 구성한 탐색 결과다.
+
 **[기존 Shared UMAP에서 실측을 다섯 군집으로 다시 나눈 결과](experiments/2026-12-29-joint-regions/)** · [15개 군집의 특징](experiments/2026-12-29-joint-regions/Profiles.pdf) · [생성 위치와 복원 위치](experiments/2026-12-29-joint-regions/Locations.pdf)
 
-대표 그림의 실측을 다시 나눈 뒤 각 군집에서 자주 관측된 특성과 그 비율을 확인했다. 이 분석에는 기존 대표 그림의 유형별 1만 행을 사용했다. 새 군집을 통째로 가려 학습하는 실험은 검토 중이다.
+대표 그림의 실측을 다시 나눈 뒤 각 군집에서 자주 관측된 특성과 그 비율을 확인했다. 이 분석에는 기존 대표 그림의 유형별 1만 행을 사용했다. 위의 후속 실험에서 이 군집을 통째로 제외하고 새로 학습했다.
 
 **[시나리오를 늘리고 유형별 3만 행을 유지한 결과](experiments/2026-12-29-diverse/)** · [Joint UMAP](experiments/2026-12-29-diverse/Joint_UMAP.pdf) · [군집별 UMAP](experiments/2026-12-29-diverse/Clustering_UMAP.pdf) · [같은 군집에서 변경 전후 비교](experiments/2026-12-29-diverse/Compare_clusters.pdf) · [Type 1도 가린 영역을 덮는 이유](experiments/2026-12-29-diverse/type1.md)
 

@@ -1,0 +1,4 @@
+dataset,held,actual_trait,one_inside,one_near,one_hit,one_trait,one_inside_trait,one_same_trait,one_map_and_hit,one_unique,two_inside,two_near,two_hit,two_trait,two_inside_trait,two_same_trait,two_map_and_hit,two_unique,both,only,both_missed,only_same_trait,only_map,copies,scenarios,conditions_found,matched,direct,direct_only
+Adult,48842,39134,2721,8454,8495,7133,1729,6344,3122,134762,20381,9101,1840,11704,10625,1087,1179,120422,364,1476,38871,892,7220,0,30,13,223,221,202
+Credit,30000,19240,6203,12581,10877,7889,2975,6460,5947,149903,27909,8922,3447,13889,5251,946,2189,149788,1595,1852,17271,555,5196,0,27,12,389,298,213
+Shoppers,12330,8269,7533,8491,7496,10560,3609,4598,6115,148624,18261,8314,2631,17260,7598,1811,2305,145989,1905,726,4108,570,1980,0,30,10,92,72,9

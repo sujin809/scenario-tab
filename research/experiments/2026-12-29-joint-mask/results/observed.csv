@@ -1,0 +1,61 @@
+dataset,fold,first,second,first_present,second_present,training_rows,generated
+Credit,0,June revolving,August revolving,0,0,11172,13121
+Credit,0,June revolving,August revolving,0,1,2194,2577
+Credit,0,June revolving,August revolving,1,0,3088,3627
+Credit,0,June revolving,August revolving,1,1,9089,10675
+Adult,0,married spouse present,age > 37,0,0,15593,10158
+Adult,0,married spouse present,age > 37,0,1,8967,5841
+Adult,0,married spouse present,age > 37,1,0,7847,5112
+Adult,0,married spouse present,age > 37,1,1,13645,8889
+Shoppers,0,weekend,visited account pages,0,0,2877,9468
+Shoppers,0,weekend,visited account pages,0,1,3815,12555
+Shoppers,0,weekend,visited account pages,1,0,997,3281
+Shoppers,0,weekend,visited account pages,1,1,1427,4696
+Credit,1,June revolving,August revolving,0,0,11127,15570
+Credit,1,June revolving,August revolving,0,1,1475,2064
+Credit,1,June revolving,August revolving,1,0,2945,4121
+Credit,1,June revolving,August revolving,1,1,5892,8245
+Adult,1,private employment,married spouse present,0,0,4273,3616
+Adult,1,private employment,married spouse present,0,1,7597,6430
+Adult,1,private employment,married spouse present,1,0,9530,8066
+Adult,1,private employment,married spouse present,1,1,14046,11888
+Shoppers,1,weekend,visited account pages,0,0,3698,11568
+Shoppers,1,weekend,visited account pages,0,1,3514,10993
+Shoppers,1,weekend,visited account pages,1,0,1040,3253
+Shoppers,1,weekend,visited account pages,1,1,1338,4186
+Credit,2,June revolving,August revolving,0,0,9083,10515
+Credit,2,June revolving,August revolving,0,1,1960,2269
+Credit,2,June revolving,August revolving,1,0,1515,1754
+Credit,2,June revolving,August revolving,1,1,13356,15462
+Adult,2,married spouse present,age > 40,0,0,9255,8026
+Adult,2,married spouse present,age > 40,0,1,5235,4540
+Adult,2,married spouse present,age > 40,1,0,8807,7638
+Adult,2,married spouse present,age > 40,1,1,11295,9796
+Shoppers,2,weekend,visited account pages,0,0,3663,11029
+Shoppers,2,weekend,visited account pages,0,1,4103,12353
+Shoppers,2,weekend,visited account pages,1,0,918,2764
+Shoppers,2,weekend,visited account pages,1,1,1280,3854
+Credit,3,June revolving,August revolving,0,0,6802,9362
+Credit,3,June revolving,August revolving,0,1,1500,2065
+Credit,3,June revolving,August revolving,1,0,1760,2422
+Credit,3,June revolving,August revolving,1,1,11734,16151
+Adult,3,private employment,married spouse present,0,0,7012,6420
+Adult,3,private employment,married spouse present,0,1,1916,1754
+Adult,3,private employment,married spouse present,1,0,19408,17768
+Adult,3,private employment,married spouse present,1,1,4432,4058
+Shoppers,3,weekend,visited account pages,0,0,4292,11839
+Shoppers,3,weekend,visited account pages,0,1,4202,11590
+Shoppers,3,weekend,visited account pages,1,0,1098,3029
+Shoppers,3,weekend,visited account pages,1,1,1284,3542
+Credit,4,June revolving,August revolving,0,0,6504,7710
+Credit,4,June revolving,August revolving,0,1,2363,2801
+Credit,4,June revolving,August revolving,1,0,3084,3656
+Credit,4,June revolving,August revolving,1,1,13357,15833
+Adult,4,private employment,married spouse present,0,0,7017,4527
+Adult,4,private employment,married spouse present,0,1,7903,5098
+Adult,4,private employment,married spouse present,1,0,19409,12520
+Adult,4,private employment,married spouse present,1,1,12176,7855
+Shoppers,4,weekend,visited account pages,0,0,3650,11203
+Shoppers,4,weekend,visited account pages,0,1,4034,12382
+Shoppers,4,weekend,visited account pages,1,0,839,2575
+Shoppers,4,weekend,visited account pages,1,1,1251,3840

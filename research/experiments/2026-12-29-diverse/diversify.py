@@ -80,7 +80,7 @@ def choices(n,t,plans,existing):
     while candidates:
         def priority(v):
             u=set(v['triple'].split('+'))
-            return (v['fields'] in fields, max(len(r&u) for r in used),
+            return (v['fields'] in fields, max((len(r&u) for r in used), default=0),
                     -v['smallest_half'],-v['support'],v['rank'],v['triple'])
         item=min(candidates,key=priority)
         candidates.remove(item)
