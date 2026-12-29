@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 같은 Type 2가 학습표와 얼마나 다른지 확인한 경우
+
+[두 UMAP 비교](2026-12-29-train-overlap/Compare_UMAP.pdf) · [Shoppers에서 신규 방문 군집을 가린 예시](2026-12-29-train-overlap/Shoppers_example.pdf) · [분할별 수치](2026-12-29-train-overlap/results/folds.csv) · [해석과 한계](2026-12-29-train-overlap/)
+
+이전 15개 분할의 합성 행을 바꾸지 않고 투영 방식에 따라 학습 행과 섞이는 정도가 달라지는지 확인했다. 가린 실제 행의 복원율과 합성 행이 실제 복원에 기여한 비율을 분리했다.
+
 ## Shared UMAP의 같은 다섯 군집을 하나씩 제외하고 새로 생성한 경우
 
 [결과와 실제 사례](2026-12-29-joint-mask/) · [전체 지도](2026-12-29-joint-mask/Type2_UMAP.pdf) · [군집별 전체 지도 15쪽](2026-12-29-joint-mask/Type2_by_group.pdf) · [분할과 검증 기준](2026-12-29-joint-mask/protocol.md)

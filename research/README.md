@@ -1,5 +1,9 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
+**[Type 2가 학습표와 겹쳐 보이는 이유](experiments/2026-12-29-train-overlap/)** · [같은 행으로 UMAP 두 방식 비교](experiments/2026-12-29-train-overlap/Compare_UMAP.pdf) · [Shoppers 신규 방문 사례](experiments/2026-12-29-train-overlap/Shoppers_example.pdf)
+
+같은 15개 분할의 합성 행을 유지했다. 두 표를 함께 적합한 지도에서 학습 행과 합성 행의 이웃 혼합률이 모든 분할에서 낮아졌다. 원래 변수에서 학습표의 저밀도 영역에 도달한 정도와 실제 가린 사례를 복원한 정도를 별도로 확인했다.
+
 **[같은 지도에서 군집을 하나씩 통째로 가린 후 새로 생성한 결과](experiments/2026-12-29-joint-mask/)** · [전체 지도](experiments/2026-12-29-joint-mask/Type2_UMAP.pdf) · [군집별 전체 지도 15쪽](experiments/2026-12-29-joint-mask/Type2_by_group.pdf)
 
 학습에서 뺀 군집과 Type 2 합성 3만 행을 같은 전체 지도에 표시했다. 지도에서 Type 2와 가까운 실측은 Credit 29.7%, Adult 18.6%, Shoppers 67.4%였다. 이전 지도와 LLM 가설을 재사용하고 명세와 DAG는 남은 네 군집으로 다시 구성한 탐색 결과다.
