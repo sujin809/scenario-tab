@@ -4,6 +4,13 @@
 
 최신 결정부터 읽는다. 같은 날에는 가장 최근에 합의한 내용을 맨 위에 둔다. 각 실험의 결과가 어떤 주장까지 뒷받침하는지 기록한다.
 
+## 2026-12-29 · 생성량을 유지하고 Type 2의 시나리오를 늘린 경우
+
+- **변경 이유**　같은 시나리오에서 행 수를 늘리는 데 한계가 보여 [직전 비교](experiments/2026-12-29-volume/)의 Type 1을 그대로 사용하고 Type 2의 3만 행 중 절반을 새 명세에 배정했다. [가설 31개](experiments/2026-12-29-diverse/proposals/model.tsv)를 각 표 안에서 공유하고 15개 학습표에 따라 [새 명세 85개](experiments/2026-12-29-diverse/results/selected.csv)를 정했다.
+- **결과**　[유형별 3만 행 비교](experiments/2026-12-29-diverse/)에서 Type 2만 복원한 실측은 Credit 450 → 728건, Adult 547 → 962건, Shoppers 1,329 → 1,762건이다. 1,432건을 새로 얻고 306건을 놓쳤다. [Joint UMAP](experiments/2026-12-29-diverse/Joint_UMAP.pdf)과 [원래 군집 좌표에서의 전후 비교](experiments/2026-12-29-diverse/Compare_clusters.pdf)를 구분했다. [Type 1의 겹침](experiments/2026-12-29-diverse/type1.md)은 일부 열만 고정한 DAG의 재조합과 2차원에서의 근접을 나눠 확인했다.
+- **해석 한계**　기존 결과를 본 대화의 LLM이 가설을 작성했다. 추가 유료 호출이나 분할별 독립적인 새 응답은 없었다. 조건을 정할 때 가린 행은 사용하지 않았다. 새 가설의 행동 설명은 별도 심사를 거치지 않아 보류했다. 새 세 조건을 직접 확인하고 두 기존 방법이 놓친 실측까지 복원한 건수는 [33건](experiments/2026-12-29-diverse/results/totals.csv)이다.
+- **남은 질문**　새로운 학습표마다 가설을 독립적으로 제안하고 조건의 의미를 심사했을 때도 기존 두 방법이 생성하지 못한 상황과 그 내부 관계가 실제로 확인되는가?
+
 ## 2026-12-29 · 생성량에 따른 군집 도달과 Type 2만 도달한 실측
 
 - **변경 이유**　대표 Shared UMAP에 분산돼 보이던 가린 군집을 원래 군집 좌표에서 확인하고, 두 유형이 모두 도달한 실측을 마지막 열에서 제외했다. [대표 좌표 수정본](experiments/2026-12-29-volume/Only_Type2_shared.pdf)과 [원래 군집 좌표의 확대 비교](experiments/2026-12-29-volume/Cluster_zoom.pdf)를 함께 남겼다.

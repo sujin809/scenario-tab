@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 3만 행에서 Type 2 시나리오를 늘린 경우
+
+[설정과 결과](2026-12-29-diverse/) · [Joint UMAP](2026-12-29-diverse/Joint_UMAP.pdf) · [15개 군집](2026-12-29-diverse/Clustering_UMAP.pdf) · [확대 비교](2026-12-29-diverse/Compare_clusters.pdf) · [Type 1 겹침 분석](2026-12-29-diverse/type1.md)
+
+같은 Type 1을 사용하고 기존 Type 2의 절반을 분할마다 5~6개 새 시나리오로 대체했다. Type 2만 도달한 실측이 12개 군집에서 증가했고 2개에서 같았으며 1개에서 감소했다. [분할별 전체 도달](2026-12-29-diverse/results/result.csv)과 [해당 조건으로 직접 복원한 실측](2026-12-29-diverse/results/specific.csv)을 나눠 집계했다.
+
 ## 생성량을 늘렸을 때 Type 2만 도달한 실측
 
 [실험과 해석](2026-12-29-volume/) · [군집 좌표에서 9천 행과 3만 행 비교](2026-12-29-volume/Cluster_zoom.pdf) · [기존 대표 좌표에서 네 번째 열 수정](2026-12-29-volume/Only_Type2_shared.pdf) · [총 생성량을 맞춘 비교](2026-12-29-volume/results/budget.csv)

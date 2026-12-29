@@ -1,0 +1,4 @@
+dataset,hidden,type1,scenarios_old,scenarios_added,type2_old,type2,both,old_only,type2_only,gained,lost,net,retained_only,union,train_copies,old_matched,old_specific,matched,specific,added_matched,added_specific,added_only,added_strict_gain
+Adult,48842,6605,9,30,746,1261,299,547,962,514,99,415,430,7567,0,13,13,44,38,31,25,21,21
+Credit,30000,20043,12,25,2293,3530,2802,450,728,347,69,278,356,20771,0,7,7,26,23,19,16,6,5
+Shoppers,12330,4836,12,30,1975,2992,1230,1329,1762,571,138,433,1114,6598,0,654,611,680,606,34,22,16,7

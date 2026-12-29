@@ -1,0 +1,32 @@
+dataset	anchor	situation	stakes	relation	direction	extra	prediction	reason
+Credit	idle	사용을 쉬었다가 필요한 달에만 결제하면 앞선 청구 내역과 이후 납부가 느슨하게 연결될 수 있다.	사용 재개 안내 시점	bill6/paid3	lower	bill2	lower	휴지기가 반복되면 과거 청구가 다음 납부를 덜 구별하고 최근 청구도 드물 수 있다.
+Credit	full	청구 잔액을 한 번에 정산한 뒤 결제 수단을 바꿔 쓸 수 있다.	정산 후 재이용 안내	paid5/amount2	lower	above2	lower	결제 수단을 바꾸면 앞선 납부와 이후 큰 납부의 연관성이 약하고 최근 청구액도 작을 수 있다.
+Credit	roll	대금을 이월하면서 잔액을 여러 달에 걸쳐 분할 상환할 수 있다.	잔액 상환 일정 안내	paid6/paid2	higher	bill2	higher	반복 상환이라면 초기 납부 여부가 이후 납부와 더 연결되고 잔액 청구가 계속될 수 있다.
+Credit	late	밀린 대금을 한꺼번에 납부하면 월별 납부 일정이 불규칙할 수 있다.	납부 재개 상담	paid4/amount3	lower	above2	higher	미납 후 큰 금액을 낼 수 있어 연속 납부의 연관성이 약해지고 청구 잔액이 클 수 있다.
+Credit	zero	정기 지출이 비는 달과 집중되는 달이 번갈아 나타날 수 있다.	월별 납부 예측 안내	paid5/paid2	lower	bill2	lower	간헐적 사용에서는 앞선 납부로 이후 납부를 구분하기 어렵고 최근에도 청구가 없을 수 있다.
+Credit	low	사용 가능한 한도를 확보하기 위해 수시로 소액을 갚을 수 있다.	결제 여력 알림	paid6/amount3	lower	above2	lower	과거 납부와 이후 큰 납부의 연관성이 약하며 최근 청구 규모도 작을 수 있다.
+Credit	high	큰 지출이 생길 때만 카드를 이용하고 한동안 결제를 멈출 수 있다.	일시 지출 후 상환 안내	bill5/paid2	lower	bill2	lower	한 번의 지출은 수개월 뒤의 납부를 덜 구별하고 최근 청구 빈도도 낮출 수 있다.
+Adult	short	짧은 교대 근무를 선택한 사람이 일정에 맞춰 지원 업무를 맡을 수 있다.	시간제 교육 편성	edu/job	lower	family	higher	근무표의 제약으로 학력과 전문직의 연관성이 작고 가구 내 자녀인 근로자가 많을 수 있다.
+Adult	self	작업 의뢰를 건별로 받아 고객 일정에 맞춰 영업시간을 늘릴 수 있다.	자영업자 상담 시간	edu/work	lower	family	lower	학력에 따른 초과근무 차이가 작고 독립 가구의 비중이 높을 수 있다.
+Adult	gov	근속에 따라 관리 업무에 배치되는 조직이 있을 수 있다.	직무 전환 교육	age/job	higher	family	lower	연령별 관리직 비중 차이가 커지고 부모와 사는 자녀 비중이 낮을 수 있다.
+Adult	sales	고객 방문이 몰리는 시간의 추가 근무가 판매직 근무표를 좌우할 수 있다.	혼잡 시간 인력 배치	edu/work	lower	family	higher	학력에 따른 장시간 근로 차이가 줄고 가족과 동거하는 자녀의 참여가 많을 수 있다.
+Adult	craft	숙련 작업자가 마감 직전에 추가 작업을 맡을 수 있다.	작업장 안전 교육 시간	age/work	higher	family	lower	경력과 연령이 함께 늘면 초과근무의 연령 차이가 크고 가구 내 자녀 비중은 작을 수 있다.
+Adult	service	서비스 수요에 맞춰 임시 교대조를 편성할 수 있다.	주말 교대 편성	age/work	lower	family	higher	노동시간의 연령 차이가 작고 가족과 사는 자녀가 단기 일에 참여할 수 있다.
+Adult	office	사무 지원 업무가 고정된 근무표에 따라 배정될 수 있다.	업무 시간 내 교육	edu/work	lower	family	lower	학력별 초과근무 차이가 작고 독립한 근로자가 일정한 시간에 근무할 수 있다.
+Adult	transport	운행 배차가 연령과 무관하게 긴 근무일을 만들 수 있다.	휴식 시간 배정	age/work	lower	family	lower	배차가 우선하면 연령별 근로시간 차이가 작고 장거리 근무자는 별도 가구를 이룰 수 있다.
+Adult	machine	교대제 생산 현장의 추가 근무가 학력보다 작업 일정에 맞춰질 수 있다.	교대조별 직업 훈련	edu/work	lower	family	higher	학력에 따른 초과근무 차이가 작고 교대제로 일하는 동거 자녀의 참여가 많을 수 있다.
+Adult	tech	기술 지원 업무에서 야간 대기가 자격 취득보다 당직 순번에 따라 정해질 수 있다.	당직자 교육 편성	edu/work	lower	family	higher	초과근무의 학력 차이가 작고 독립 전 경력 초반 근로자가 포함될 수 있다.
+Adult	farm	짧은 작업 적기에 가족 단위의 집중 근로가 이뤄질 수 있다.	계절별 근무 지원	age/work	lower	family	higher	작업 적기는 연령에 따른 초과근무 차이를 줄이고 가구 내 자녀의 참여를 높일 수 있다.
+Adult	overtime	정규 업무 후 팀을 관리하는 일까지 맡으며 근무시간이 길어질 수 있다.	관리자 교육 시간	age/job	higher	family	lower	역할이 누적되는 경우 연령에 따른 관리직 비중 차이가 크고 독립한 근로자 비중이 높을 수 있다.
+Adult	assoc	직업 교육 후 자격으로 전문 업무를 맡은 사람이 있을 수 있다.	직무 자격 인정	age/job	lower	family	higher	입직 시 자격이 중요하면 연령별 직무 차이가 작고 독립 전 자녀도 참여할 수 있다.
+Shoppers	weekend	주말에 탐색을 중단했다가 후보를 다시 검토할 수 있다.	최근 본 상품 저장	time/exit	higher	bounce	higher	길게 살펴봐도 종료할 수 있어 음의 연관성이 약해지고 짧은 이탈도 섞일 수 있다.
+Shoppers	weekday	평일 짧은 틈에 저장해 둔 상품을 확인할 수 있다.	간편 비교 화면	pages/exit	higher	bounce	higher	조회량이 많아도 중단할 수 있어 음의 연관성이 약해지고 바로 이탈할 수 있다.
+Shoppers	new	처음 방문한 사람이 이용 안내를 읽은 후 탐색을 이어갈 수 있다.	처음 방문한 이용자 안내	infoTime/exit	lower	bounce	lower	안내 페이지에 머무른 경우 종료율이 더 낮고 탐색이 이어져 이탈도 적을 수 있다.
+Shoppers	return	이전에 고른 상품을 바로 다시 찾아 필요한 사실만 확인할 수 있다.	재방문 바로가기	pages/exit	higher	bounce	higher	추가 목록 조회의 효과가 약하고 한 페이지만 확인한 뒤 떠날 수도 있다.
+Shoppers	info	배송 조건을 검토하며 상품 비교에 더 오래 머물 수 있다.	배송 안내 배치	time/exit	lower	bounce	lower	비교에 시간을 쓴 경우 종료율이 더 낮아지고 한 페이지 이탈도 줄 수 있다.
+Shoppers	noinfo	상품 상세 화면에서 바로 비교를 마칠 수 있다.	상세 화면 요약	pages/exit	higher	bounce	higher	여러 상품을 열어도 비교가 끝나면 종료할 수 있고 첫 화면에서 끝낼 수도 있다.
+Shoppers	admin	계정 작업을 마친 뒤 상품을 연속해서 살펴볼 수 있다.	계정 업무 후 탐색 동선	pages/exit	lower	bounce	lower	추가 조회가 많으면 종료율이 더 낮고 탐색이 이어져 이탈도 적을 수 있다.
+Shoppers	noadmin	로그인 절차 없이 여러 상품의 조건을 대조할 수 있다.	비회원 비교 기능	time/exit	lower	bounce	lower	상품 비교에 오래 머물수록 종료율이 더 낮고 다른 페이지도 확인할 수 있다.
+Shoppers	deep	여러 후보를 열어 둔 뒤 계정에 저장하고 탐색을 마칠 수 있다.	후보 저장 기능	adminTime/exit	higher	bounce	lower	계정 체류 후 종료할 수 있어 음의 연관성이 약해지고 전체 탐색의 이탈은 드물 수 있다.
+Shoppers	few	상품을 많이 열지 않고 한 상세 설명에 집중할 수 있다.	상세 정보 가독성	time/exit	higher	bounce	higher	오래 읽고 바로 끝낼 수 있어 음의 연관성이 약하고 단일 화면 이탈도 많을 수 있다.
+Shoppers	typical	단일 상품을 찾아온 사람이 안내 문서를 확인한 뒤 탐색을 이어갈 수 있다.	상품별 도움말	infoTime/exit	lower	bounce	lower	안내 체류와 낮은 종료율이 함께 나타나고 단일 화면 이탈이 적을 수 있다.

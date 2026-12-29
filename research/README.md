@@ -1,8 +1,12 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
+**[시나리오를 늘리고 유형별 3만 행을 유지한 결과](experiments/2026-12-29-diverse/)** · [Joint UMAP](experiments/2026-12-29-diverse/Joint_UMAP.pdf) · [군집별 UMAP](experiments/2026-12-29-diverse/Clustering_UMAP.pdf) · [같은 군집에서 변경 전후 비교](experiments/2026-12-29-diverse/Compare_clusters.pdf) · [Type 1도 가린 영역을 덮는 이유](experiments/2026-12-29-diverse/type1.md)
+
+대화 중인 LLM이 제안한 가설을 데이터셋별로 공유하고 실제 세 조건은 학습표마다 따로 정했다. Type 1을 고정하고 Type 2 생성량의 절반을 새 시나리오에 배분했다. 가린 실측 중 Type 2만 도달한 수가 1,126건 늘었다. 새 명세와 정확히 일치하면서 이전 두 방식이 모두 놓친 실측을 복원한 수는 33건이다. 과거 결과를 참고한 탐색 실험이며 별도 의미 검증은 보류했다.
+
 **[군집 좌표에서 생성량을 늘린 결과](experiments/2026-12-29-volume/)** · [9천 행과 3만 행을 같은 범위에서 비교](experiments/2026-12-29-volume/Cluster_zoom.pdf) · [대표 좌표의 네 번째 열 수정본](experiments/2026-12-29-volume/Only_Type2_shared.pdf) · [분할별 집계](experiments/2026-12-29-volume/results/coverage.csv)
 
-현재 군집 비교의 네 번째 열은 가린 실측 중 같은 수의 Type 1은 놓치고 Type 2만 도달한 행을 보여 준다. 기존 시나리오를 고정한 생성량 실험이다. 아래에는 직전 실험과 당시의 그림을 보존했다.
+생성량 비교의 네 번째 열은 가린 실측 중 같은 수의 Type 1은 놓치고 Type 2만 도달한 행을 보여 준다. 기존 시나리오를 고정한 생성량 실험이다. 아래에는 직전 실험과 당시의 그림을 보존했다.
 
 **[대표 Shared UMAP에서 군집 복원 확인](experiments/2026-12-28-shared-masks/)** · [기존 점 위에 가린 실측 추가](experiments/2026-12-28-shared-masks/Overlay_Shared_UMAP.pdf) · [군집별 색상과 도달률](experiments/2026-12-28-shared-masks/Clusters_Shared_UMAP.pdf) · [한 군집씩 가린 결과](experiments/2026-12-28-shared-masks/Five_masks_Shared_UMAP.pdf)
 

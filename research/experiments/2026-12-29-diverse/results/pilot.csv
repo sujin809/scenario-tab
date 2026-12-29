@@ -1,0 +1,97 @@
+dataset,fold,rank,condition,pilot,approved,options
+Adult,0,1,혼인 Married-spouse-absent · 고용 형태 Federal-gov · 주 35시간 미만 근무,3179,True,1
+Adult,0,3,학력 7th-8th · 주당 근로시간 50 · 공공부문 종사,3534,True,27
+Adult,0,8,학력 Assoc-voc · 혼인 Separated · 운송직,3374,True,25
+Adult,0,10,혼인 Separated · 고용 형태 Local-gov · 기술 지원직,3737,True,1
+Adult,0,11,학력 10th · 고용 형태 Self-emp-inc · 농림어업,3507,True,28
+Adult,0,13,준학사 · 이혼 · 주당 근로시간 15,3786,True,12
+Adult,1,3,학력 7th-8th · 주당 근로시간 50 · 공공부문 종사,3383,True,25
+Adult,1,5,기능직 · 혼인 Widowed · 고용 형태 Local-gov,1684,True,30
+Adult,1,6,학력 Assoc-acdm · 고용 형태 Self-emp-inc · 기타 서비스직,2817,True,5
+Adult,1,8,학력 Bachelors · 고용 형태 State-gov · 운송직,3432,True,38
+Adult,1,9,혼인 Widowed · 연령 30 이하 · 기계 조작직,2370,True,12
+Adult,1,13,준학사 · 이혼 · 주당 근로시간 15,3691,True,18
+Adult,2,2,혼인 Married-spouse-absent · 자영업 · 기타 서비스직,2489,True,4
+Adult,2,3,학력 10th · 주당 근로시간 50 · 공공부문 종사,3787,True,43
+Adult,2,8,학력 Assoc-voc · 고용 형태 State-gov · 운송직,3650,True,18
+Adult,2,10,혼인 Separated · 연령 48 초과 · 기술 지원직,1833,True,2
+Adult,2,11,이혼 · 학력 Assoc-acdm · 농림어업,3680,True,28
+Adult,2,13,준학사 · 혼인 Widowed · 고용 형태 Self-emp-not-inc,1931,True,14
+Adult,3,1,혼인 Married-spouse-absent · 고용 형태 Federal-gov · 주 35시간 미만 근무,3578,True,1
+Adult,3,3,학력 7th-8th · 주당 근로시간 50 · 공공부문 종사,3494,True,27
+Adult,3,6,학력 Masters · 고용 형태 State-gov · 기타 서비스직,3571,True,7
+Adult,3,9,혼인 Widowed · 연령 28 이하 · 기계 조작직,3208,True,7
+Adult,3,11,준학사 · 혼인 Widowed · 농림어업,2388,True,25
+Adult,3,13,준학사 · 이혼 · 주당 근로시간 65,3874,True,14
+Adult,4,1,혼인 Married-spouse-absent · 고용 형태 Federal-gov · 주 35시간 미만 근무,3526,True,1
+Adult,4,3,학력 7th-8th · 혼인 Separated · 공공부문 종사,3890,True,27
+Adult,4,5,기능직 · 학력 Assoc-acdm · 고용 형태 Self-emp-inc,3408,True,19
+Adult,4,8,학사 이상 · 혼인 Widowed · 운송직,3301,True,34
+Adult,4,10,혼인 Separated · 고용 형태 Local-gov · 기술 지원직,3939,True,1
+Adult,4,13,준학사 · 이혼 · 주당 근로시간 15,3816,True,15
+Credit,0,1,한도 200000 · 7월 미사용 · 8월 연체,2496,True,32
+Credit,0,2,한도 320000 · 5월 전액 납부 · 6월 미사용,3497,True,49
+Credit,0,3,한도 130000 · 4월 이월 · 6월 청구액 0,100,False,40
+Credit,0,3,한도 280000 · 4월 이월 · 6월 청구액 0,223,True,40
+Credit,0,4,8월 연체 · 7월 이월 · 8월 납부액 0,121,False,56
+Credit,0,4,한도 90000 · 7월 전액 납부 · 5월 연체,3457,True,56
+Credit,0,5,한도 130000 · 4월 이월 · 6월 청구액 0,108,False,86
+Credit,0,5,한도 100000 · 5월 연체 2개월 · 4월 청구액 0,281,True,86
+Credit,1,1,한도 300000 · 7월 미사용 · 4월 이월,2353,True,33
+Credit,1,2,한도 140000 · 6월 전액 납부 · 4월 연체,3692,True,71
+Credit,1,3,한도 240000 · 8월 미사용 · 6월 이월,3619,True,32
+Credit,1,4,한도 120000 · 6월 미사용 · 7월 연체,2258,True,59
+Credit,1,5,한도 200000 · 6월 연체 2개월 · 6월 청구액 0,238,True,72
+Credit,2,1,5월 미사용 · 6월 이월 · 8월 납부액 0,57,False,43
+Credit,2,1,한도 230000 · 8월 미사용 · 6월 이월,3488,True,43
+Credit,2,2,한도 90000 · 7월 전액 납부 · 5월 연체,3479,True,51
+Credit,2,3,한도 130000 · 4월 이월 · 6월 청구액 0,108,False,38
+Credit,2,3,한도 250000 · 6월 미사용 · 7월 이월,2828,True,38
+Credit,2,4,8월 연체 · 7월 이월 · 8월 납부액 0,101,False,55
+Credit,2,4,한도 30000 · 7월 미사용 · 8월 연체,1270,True,55
+Credit,2,5,한도 120000 · 6월 연체 2개월 · 4월 청구액 0,503,True,68
+Credit,3,1,한도 220000 · 7월 미사용 · 8월 연체,2600,True,25
+Credit,3,2,한도 90000 · 7월 전액 납부 · 5월 연체,3489,True,49
+Credit,3,3,한도 210000 · 5월 이월 · 5월 청구액 0,919,True,41
+Credit,3,4,8월 연체 · 7월 이월 · 8월 납부액 0,100,False,46
+Credit,3,4,한도 180000 · 6월 연체 · 6월 청구액 0,502,True,46
+Credit,3,5,한도 230000 · 7월 이월 · 7월 청구액 0,504,True,69
+Credit,4,1,한도 500000 · 6월 미사용 · 7월 이월,1333,True,32
+Credit,4,2,한도 90000 · 7월 전액 납부 · 5월 연체,3481,True,52
+Credit,4,3,한도 130000 · 4월 이월 · 6월 청구액 0,103,False,41
+Credit,4,3,한도 280000 · 4월 이월 · 6월 청구액 0,312,True,41
+Credit,4,4,한도 130000 · 6월 전액 납부 · 4월 연체,3667,True,51
+Credit,4,5,한도 130000 · 4월 이월 · 6월 청구액 0,121,False,79
+Credit,4,5,한도 120000 · 5월 연체 2개월 · 4월 청구액 0,315,True,79
+Credit,4,7,"한도 230,000 초과 · 4월 연체 · 4월 청구액 0",0,False,2
+Credit,4,7,"4월 연체 2개월 · 한도 230,000 초과 · 4월 청구액 0",1,False,2
+Shoppers,0,3,3월 방문 · 계정 페이지 수 8 · 신규 방문,4000,True,32
+Shoppers,0,5,상품 페이지 수 12 · 유입 경로 1 · 정보 페이지 방문,4000,True,29
+Shoppers,0,8,정보 페이지 수 3 · 방문 월 Jul · 계정 페이지 미방문,4000,True,5
+Shoppers,0,9,상품 페이지 다수 열람 (>34) · 브라우저 8 · 신규 방문,4000,True,4
+Shoppers,0,10,10월 방문 · 운영체제 4 · 상품 페이지 소수 열람 (≤7),4000,True,22
+Shoppers,0,11,계정 페이지 방문 · 유입 경로 13 · 상품 페이지 1개 열람,4000,True,12
+Shoppers,1,1,상품 페이지 수 17 · 유입 경로 3 · 주말 방문,4000,True,14
+Shoppers,1,3,계정 페이지 수 5 · 유입 경로 1 · 신규 방문,4000,True,49
+Shoppers,1,5,상품 페이지 수 20 · 정보 페이지 방문 · 주말 방문,4000,True,20
+Shoppers,1,8,10월 방문 · 정보 페이지 수 2 · 계정 페이지 미방문,4000,True,9
+Shoppers,1,10,정보 페이지 수 1 · 유입 경로 10 · 상품 페이지 소수 열람 (≤8),4000,True,22
+Shoppers,1,11,11월 방문 · 유입 경로 4 · 상품 페이지 1개 열람,4000,True,10
+Shoppers,2,1,상품 페이지 수 11 · 유입 경로 1 · 주말 방문,4000,True,51
+Shoppers,2,3,상품 페이지 수 3 · 유입 경로 1 · 신규 방문,4000,True,47
+Shoppers,2,5,브라우저 10 · 상품 페이지 소수 열람 (≤7) · 정보 페이지 방문,4000,True,52
+Shoppers,2,9,상품 페이지 다수 열람 (>36) · 계정 페이지 수 3 · 유입 경로 5,4000,True,5
+Shoppers,2,10,정보 페이지 수 1 · 유입 경로 13 · 상품 페이지 소수 열람 (≤7),4000,True,23
+Shoppers,2,11,계정 페이지 방문 · 방문 월 Feb · 상품 페이지 1개 열람,4000,True,23
+Shoppers,3,1,브라우저 1 · 정보 페이지 수 5 · 주말 방문,4000,True,3
+Shoppers,3,5,유입 경로 13 · 상품 페이지 소수 열람 (≤8) · 정보 페이지 방문,4000,True,32
+Shoppers,3,8,정보 페이지 수 2 · 상품 페이지 수 31 · 계정 페이지 미방문,4000,True,6
+Shoppers,3,9,상품 페이지 다수 열람 (>38) · 계정 페이지 수 1 · 유입 경로 20,4000,True,6
+Shoppers,3,10,계정 페이지 수 3 · 운영체제 4 · 상품 페이지 소수 열람 (≤8),4000,True,23
+Shoppers,3,11,계정 페이지 방문 · 방문 월 Feb · 상품 페이지 1개 열람,4000,True,22
+Shoppers,4,1,상품 페이지 수 9 · 유입 경로 13 · 주말 방문,4000,True,15
+Shoppers,4,3,계정 페이지 수 2 · 상품 페이지 수 4 · 신규 방문,4000,True,65
+Shoppers,4,8,정보 페이지 수 4 · 유입 경로 3 · 계정 페이지 미방문,4000,True,7
+Shoppers,4,9,상품 페이지 다수 열람 (>40) · 계정 페이지 수 3 · 유입 경로 5,4000,True,9
+Shoppers,4,10,정보 페이지 수 1 · 유입 경로 13 · 상품 페이지 소수 열람 (≤7),4000,True,32
+Shoppers,4,11,11월 방문 · 유입 경로 4 · 상품 페이지 1개 열람,4000,True,33

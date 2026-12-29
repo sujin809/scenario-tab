@@ -4,7 +4,9 @@
 
 기존 표에서 관측한 변수 간 관계를 바탕으로, 아직 관측되지 않은 상황을 제안하고 그에 해당하는 데이터를 만들 수 있을까요?
 
-> **현재 실험**　LLM이 각 학습표에서 관측 가능한 시나리오를 제안하고 Adaptive DAG가 Type 1을 생성합니다. Type 2는 기존 시나리오와 생성 행을 유지했습니다. [학습표별 시나리오](research/experiments/2026-12-28-observed/results/scenario_profiles.csv) · [실험 1·2·3 결과](research/experiments/2026-12-28-observed/) · [결과표 다운로드](research/experiments/2026-12-28-observed/Results.xlsx)
+> **새 비교 실험**　Type 1을 고정하고 Type 2의 3만 행 중 절반에 새 시나리오를 적용했습니다. Type 2만 복원한 실측은 2,326건에서 3,452건으로 늘었습니다. 추가한 시나리오의 조건까지 맞으면서 이전 두 방식이 놓친 실측은 33건이었습니다. [실험과 한계](research/experiments/2026-12-29-diverse/) · [Joint UMAP](research/experiments/2026-12-29-diverse/Joint_UMAP.pdf) · [군집별 UMAP](research/experiments/2026-12-29-diverse/Clustering_UMAP.pdf) · [시나리오 변경 전후](research/experiments/2026-12-29-diverse/Compare_clusters.pdf) · [Type 1도 가린 군집과 겹치는 이유](research/experiments/2026-12-29-diverse/type1.md)
+
+> **실험 1·2·3 기준**　LLM이 각 학습표에서 관측 가능한 시나리오를 제안하고 Adaptive DAG가 Type 1을 생성합니다. Type 2는 기존 시나리오와 생성 행을 유지했습니다. [학습표별 시나리오](research/experiments/2026-12-28-observed/results/scenario_profiles.csv) · [실험 1·2·3 결과](research/experiments/2026-12-28-observed/) · [결과표 다운로드](research/experiments/2026-12-28-observed/Results.xlsx)
 
 <p align="center">
   <img src="research/experiments/2026-12-28-observed/figures/Credit.png" alt="Credit 공유 UMAP. 왼쪽은 실제 학습표, 오른쪽은 Type 1과 Type 2를 각각 1만 행씩 생성한 결과" width="95%" />

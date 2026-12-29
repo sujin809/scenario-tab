@@ -1,0 +1,5 @@
+source,rows,female,university,married,female_university,female_married,university_married,female_university_married
+train,25271,13383,9459,9035,4085,3845,2370,0
+hidden,4729,4729,4571,4624,4571,4624,4472,4472
+type1,30000,15875,11236,10712,5921,5693,2802,1495
+hidden_reached,2763,2763,2661,2693,2661,2693,2593,2593
