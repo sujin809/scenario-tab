@@ -18,7 +18,9 @@
 
 <p align="center"><em>바로 위 그림과 좌표와 축이 같습니다. 주황색은 가린 고객, 회색은 학습에 사용한 고객입니다. Type 2가 도달한 277명 중 140명은 Type 1이 놓친 고객이었습니다.</em></p>
 
-[같은 좌표에 가린 군집 겹치기](research/experiments/2026-12-28-shared-masks/Overlay_Shared_UMAP.pdf) · [다섯 군집 위치](research/experiments/2026-12-28-shared-masks/Clusters_Shared_UMAP.pdf) · [실제 도달 여부](research/experiments/2026-12-28-shared-masks/Reference_Shared_UMAP.pdf) · [다섯 군집을 하나씩 가린 결과](research/experiments/2026-12-28-shared-masks/Five_masks_Shared_UMAP.pdf)
+[같은 좌표에 가린 군집 겹치기](research/experiments/2026-12-28-shared-masks/Overlay_Shared_UMAP.pdf) · [다섯 군집 위치](research/experiments/2026-12-28-shared-masks/Clusters_Shared_UMAP.pdf) · [실제 도달 여부](research/experiments/2026-12-28-shared-masks/Reference_Shared_UMAP.pdf) · [Type 2만 도달한 실측을 표시한 다섯 군집 비교](research/experiments/2026-12-29-volume/Only_Type2_shared.pdf)
+
+**[군집을 나눈 좌표에서 생성량 비교](research/experiments/2026-12-29-volume/)** · [주말 재방문 예시](research/experiments/2026-12-29-volume/figures/Shoppers_weekend.png) · [15개 군집별 확대 비교](research/experiments/2026-12-29-volume/Cluster_zoom.pdf)
 
 <details>
 <summary>군집 구성 변수와 전체 공통 변수로 각각 적합한 이전 그림</summary>
@@ -155,15 +157,27 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 
 제안 조건에 관계없이 가린 실측 전체를 살펴봤습니다. 각각 9천 행을 생성했을 때 **15개 군집 중 14개에서 Type 1이 놓친 실측 일부에 Type 2가 도달했습니다.** 군집 전체의 도달 수는 2개에서 Type 2가 더 많았고 12개에서 Type 1이 더 많았습니다. 나머지 한 군집은 두 방식 모두 0건이었습니다.
 
-[가린 군집별 집계](research/experiments/2026-12-28-observed/results/folds.csv) · [같은 좌표의 군집별 비교 3쪽](research/experiments/2026-12-28-shared-masks/Five_masks_Shared_UMAP.pdf) · [군집별 확대 그림 15쪽](research/experiments/2026-12-28-shared-masks/Per_fold_Shared_UMAP.pdf) · [좌표 검산과 해석](research/experiments/2026-12-28-shared-masks/)
+[기존 분할별 집계](research/experiments/2026-12-28-observed/results/folds.csv) · [대표 Shared UMAP에서 Type 2만 도달한 실측 보기](research/experiments/2026-12-29-volume/Only_Type2_shared.pdf) · [대표 좌표 검산](research/experiments/2026-12-28-shared-masks/)
 
-각 줄은 맨 위 Shared UMAP의 좌표를 고정한 채 한 군집씩 가린 결과입니다. 대표 그림은 유형별 1만 행, 군집 비교는 분할마다 유형별 9천 행을 사용했습니다. 마지막 열에서 초록색은 Type 2가 도달한 실측, 주황색은 놓친 실측입니다.
+#### 생성량을 늘리면 Type 1이 놓친 사례에 더 도달할까요?
+
+시나리오를 고정하고 유형별 생성량을 9천 행에서 3만 행으로 늘렸습니다. 다섯 군집을 한 번씩 가린 결과를 합산했습니다.
+
+| 데이터셋 | Type 2가 도달한 실측 비율 | 두 유형을 함께 늘릴 때 Type 2만 도달한 수 | Type 1은 9천 행으로 유지할 때 Type 2만 도달한 수 |
+|---|---:|---:|---:|
+| Credit | 5.29% → 7.64% | 804 → 450 | 804 → 1,202 |
+| Adult | 1.02% → 1.53% | 446 → 547 | 446 → 672 |
+| Shoppers | 11.05% → 16.02% | 1,133 → 1,329 | 1,133 → 1,587 |
+
+아래 그림은 **군집을 나눴던 UMAP**에 유형별 3만 행을 겹쳤습니다. 각 줄은 한 군집을 가린 결과입니다. 마지막 열에는 전체 실제 행을 회색으로 깔고 **Type 1이 놓치고 Type 2만 도달한 실제 행**을 초록색으로 표시했습니다. Shoppers의 주말 재방문 중심 군집에서는 1,760건 중 885건이 이에 해당했습니다. 이 예시는 결과를 확인한 뒤 선택했습니다.
+
+[유형별 9천 행](research/experiments/2026-12-29-volume/Only_Type2_9000.pdf) · [유형별 3만 행](research/experiments/2026-12-29-volume/Only_Type2_30000.pdf) · [같은 배율로 비교한 15쪽](research/experiments/2026-12-29-volume/Cluster_zoom.pdf) · [평가 방법과 총 생성량을 맞춘 비교](research/experiments/2026-12-29-volume/)
 
 <details>
 <summary><strong>Credit</strong> · 다섯 군집을 하나씩 가린 결과</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-shared-masks/figures/Credit_folds.png" alt="Credit에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+  <img src="research/experiments/2026-12-29-volume/figures/Credit_30000.png" alt="Credit에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
 </p>
 
 </details>
@@ -172,7 +186,7 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 <summary><strong>Adult</strong> · 다섯 군집을 하나씩 가린 결과</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-shared-masks/figures/Adult_folds.png" alt="Adult에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+  <img src="research/experiments/2026-12-29-volume/figures/Adult_30000.png" alt="Adult에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
 </p>
 
 </details>
@@ -181,7 +195,7 @@ Credit, Adult, Shoppers의 기존 벤치마크로 분포 재현 성능을 평가
 <summary><strong>Shoppers</strong> · 다섯 군집을 하나씩 가린 결과</summary>
 
 <p align="center">
-  <img src="research/experiments/2026-12-28-shared-masks/figures/Shoppers_folds.png" alt="Shoppers에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
+  <img src="research/experiments/2026-12-29-volume/figures/Shoppers_30000.png" alt="Shoppers에서 한 군집씩 가리고 Type 1과 Type 2의 분포와 실측 도달 결과를 비교한 그림" width="100%" />
 </p>
 
 </details>

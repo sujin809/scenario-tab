@@ -4,6 +4,12 @@
 
 가설을 일관된 집단으로 생성할 수 있는지, 실제 표에서 가린 집단을 포괄하는지, 그 집단에서 필요한 예측에 도움이 되는지를 나눠 기록한다. 아래 표는 최근 실험부터 정리했다.
 
+## 생성량을 늘렸을 때 Type 2만 도달한 실측
+
+[실험과 해석](2026-12-29-volume/) · [군집 좌표에서 9천 행과 3만 행 비교](2026-12-29-volume/Cluster_zoom.pdf) · [기존 대표 좌표에서 네 번째 열 수정](2026-12-29-volume/Only_Type2_shared.pdf) · [총 생성량을 맞춘 비교](2026-12-29-volume/results/budget.csv)
+
+15개 분할의 기존 시나리오를 고정했다. Type 2의 누적 도달 수와 Type 1이 놓치고 Type 2만 도달한 수를 구분했다. 두 유형을 동시에 늘리면 후자는 Credit에서 줄고 Adult와 Shoppers에서 늘었다.
+
 ## 기존 Shared UMAP에 가린 군집 추가
 
 [그림과 좌표 검산](2026-12-28-shared-masks/) · [원래 두 칸에 가린 군집 표시](2026-12-28-shared-masks/Overlay_Shared_UMAP.pdf) · [다섯 군집의 위치](2026-12-28-shared-masks/Clusters_Shared_UMAP.pdf) · [군집별 도달 결과](2026-12-28-shared-masks/Five_masks_Shared_UMAP.pdf)

@@ -1,0 +1,13 @@
+dataset,fold,group,field,subset,rows,matching
+Adult,3,직종과 고용 형태 미기재 중심,직종 미기재,train,46033,0
+Adult,3,직종과 고용 형태 미기재 중심,직종 미기재,hidden,2809,2809
+Adult,3,직종과 고용 형태 미기재 중심,직종 미기재,ordinary,30000,0
+Adult,3,직종과 고용 형태 미기재 중심,직종 미기재,scenario,30000,0
+Shoppers,1,특정 브라우저에 집중된 방문,브라우저 코드 1,train,9729,16
+Shoppers,1,특정 브라우저에 집중된 방문,브라우저 코드 1,hidden,2601,2446
+Shoppers,1,특정 브라우저에 집중된 방문,브라우저 코드 1,ordinary,30000,43
+Shoppers,1,특정 브라우저에 집중된 방문,브라우저 코드 1,scenario,30000,0
+Shoppers,2,주말 재방문 중심,주말 재방문,train,10570,632
+Shoppers,2,주말 재방문 중심,주말 재방문,hidden,1760,1750
+Shoppers,2,주말 재방문 중심,주말 재방문,ordinary,30000,1748
+Shoppers,2,주말 재방문 중심,주말 재방문,scenario,30000,17471

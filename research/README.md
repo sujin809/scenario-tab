@@ -1,5 +1,9 @@
 # 관측되지 않은 집단을 시나리오로 제안하고 생성하기
 
+**[군집 좌표에서 생성량을 늘린 결과](experiments/2026-12-29-volume/)** · [9천 행과 3만 행을 같은 범위에서 비교](experiments/2026-12-29-volume/Cluster_zoom.pdf) · [대표 좌표의 네 번째 열 수정본](experiments/2026-12-29-volume/Only_Type2_shared.pdf) · [분할별 집계](experiments/2026-12-29-volume/results/coverage.csv)
+
+현재 군집 비교의 네 번째 열은 가린 실측 중 같은 수의 Type 1은 놓치고 Type 2만 도달한 행을 보여 준다. 기존 시나리오를 고정한 생성량 실험이다. 아래에는 직전 실험과 당시의 그림을 보존했다.
+
 **[대표 Shared UMAP에서 군집 복원 확인](experiments/2026-12-28-shared-masks/)** · [기존 점 위에 가린 실측 추가](experiments/2026-12-28-shared-masks/Overlay_Shared_UMAP.pdf) · [군집별 색상과 도달률](experiments/2026-12-28-shared-masks/Clusters_Shared_UMAP.pdf) · [한 군집씩 가린 결과](experiments/2026-12-28-shared-masks/Five_masks_Shared_UMAP.pdf)
 
 **[현재 실험 1·2·3](experiments/2026-12-28-observed/)** · [결과표](experiments/2026-12-28-observed/Results.xlsx) · [공유 UMAP](experiments/2026-12-28-observed/Shared_UMAP.pdf) · [가린 군집을 표시한 네 칸 그림](experiments/2026-12-28-observed/Masked_real_UMAP.pdf) · [군집을 나눴던 실측 전용 좌표의 비교](experiments/2026-12-28-observed/Five_masks_UMAP.pdf)
