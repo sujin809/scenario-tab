@@ -1,0 +1,7 @@
+# Verified locally on Python 3.11.7
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.6.1
+# tests
+pytest==7.4.0
